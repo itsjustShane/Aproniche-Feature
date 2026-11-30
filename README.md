@@ -14,7 +14,7 @@ It is a standalone prototype of a feature that will later go into the larger Apr
 | Milestone | Contents | Status |
 |---|---|---|
 | 1 | Skeleton, `config.py`, notebooks 00 (setup check) and 01 (explore FoodOn) | ✅ done |
-| 2 | Notebooks 02 (recipe sample) and 03 (ingredient linking) | not started |
+| 2 | Notebooks 02 (recipe sample) and 03 (ingredient linking) | 🟡 02 done; 03 waiting on Gemini billing |
 | 3 | Notebooks 04–06, `core.py`, hidden-ingredient facts | not started |
 | 4 | Notebook 07 (evaluation), Streamlit app, `HOW_IT_WORKS.md`, `PRESENTATION_NOTES.md` | not started |
 
@@ -28,6 +28,11 @@ It is a standalone prototype of a feature that will later go into the larger Apr
 4. **Gemini API key** from Google AI Studio (https://aistudio.google.com). Copy `.env.example` to `.env` and replace the placeholder with your key. Never paste the key into code; `.env` is git-ignored.
    - If notebook 00 reports *"The Gemini API free tier is not available for this project"*, either enable billing for that Google Cloud project at https://aistudio.google.com/billing, or create a key in a project that still has the free tier.
 5. **RecipeNLG dataset:** go to https://recipenlg.cs.put.poznan.pl/, accept the terms, and download `dataset.zip`. Unzip it and put `full_dataset.csv` (about 2 GB) in `data\raw\`.
+   - If that site is down (it was unreachable on 11/30/26), the identical file (same size, 2,294,981,083 bytes, and same content hash), including the RecipeNLG license and paper, is mirrored at https://huggingface.co/datasets/innovate-data/RecipeNLG. Download it with the command below. The RecipeNLG license allows non-commercial research and educational use only.
+
+     ```powershell
+     curl.exe -L -o data\raw\full_dataset.csv "https://huggingface.co/datasets/innovate-data/RecipeNLG/resolve/main/RecipeNLG_dataset.csv"
+     ```
 
 > **OneDrive note:** if the project folder is inside OneDrive, consider pausing sync while you work (or excluding `.venv`, `data\raw` and `ontology\foodon.owl`). Those are large, and OneDrive can lock files while it uploads.
 
@@ -66,6 +71,8 @@ Run the notebooks **in order**, top to bottom (in VS Code: **Run All**).
 |---|---|
 | `notebooks\00_setup_check.ipynb` | Pre-flight checklist (Python, packages, Java, API key, dataset); downloads FoodOn if missing |
 | `notebooks\01_explore_foodon.ipynb` | Loads FoodOn, searches it, shows family trees, runs a SPARQL query, and demonstrates FoodOn's gaps |
+| `notebooks\02_recipe_sample.ipynb` | Picks the seeded dev (50) and eval (100) recipe sets from RecipeNLG (takes a few minutes) |
+| `notebooks\03_link_ingredients.ipynb` | Links every ingredient name to a FoodOn class (shortlist + Gemini); writes `links.csv` and the review CSV |
 
 To run a notebook from PowerShell instead (with `.venv` activated):
 
