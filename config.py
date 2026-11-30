@@ -75,6 +75,21 @@ LINKING_REVIEW_SIZE = 50
 SUBSTITUTION_REVIEW_SIZE = 30
 SHORTLIST_SIZE = 15
 
+# Every Gemini answer is saved here, so re-running a notebook never pays for
+# (or waits for) the same question twice. One JSON file per kind of question.
+LINKING_CACHE_JSON = CACHE_DIR / "linking.json"
+
+# Ingredient -> FoodOn links and the hand-review file (notebook 03).
+LINKING_REVIEW_CSV = REVIEW_DIR / "linking_review.csv"
+
+# Little words that don't help find a food in FoodOn ("cup OF flour").
+STOPWORDS = [
+    "of", "and", "or", "the", "a", "an", "with", "for", "to", "in", "fresh",
+    "freshly", "chopped", "sliced", "diced", "minced", "large", "small",
+    "medium", "whole", "ground", "dried", "frozen", "canned", "cooked",
+    "boneless", "skinless", "lean", "low", "fat", "free", "light", "optional",
+]
+
 # ---------------------------------------------------------------------------
 # FoodOn "meat roots": anything underneath one of these is non-vegetarian.
 # ---------------------------------------------------------------------------

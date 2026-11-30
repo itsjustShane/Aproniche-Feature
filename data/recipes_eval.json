@@ -1,0 +1,2865 @@
+[
+  {
+    "id": 112214,
+    "title": "Five Pound Beef Brisket",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "5 lb. beef brisket (fresh)",
+      "2 Tbsp. vinegar",
+      "1/2 c. oil",
+      "1 garlic clove",
+      "salt and pepper",
+      "1 bottle Kraft barbecue onion sauce",
+      "1 bottle Kraft smoked barbecue sauce"
+    ],
+    "NER": [
+      "beef brisket",
+      "vinegar",
+      "oil",
+      "garlic",
+      "salt",
+      "onion sauce",
+      "barbecue sauce"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=251662"
+  },
+  {
+    "id": 166020,
+    "title": "Skillet Chicken With Orange And Vegetables",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "broth"
+    ],
+    "ingredients": [
+      "2 tsp. Hollywood safflower oil",
+      "12 oz. boned, skinned chicken breasts, cut in 1/2-inch slices",
+      "8 oz. mushrooms, slices",
+      "3/4 c. thinly sliced carrots",
+      "1 c. canned chicken broth",
+      "1 Tbsp. cornstarch",
+      "1/2 tsp. ground ginger",
+      "1/2 tsp. salt",
+      "1/2 tsp. garlic powder",
+      "4 c. broccoli florets",
+      "1/2 c. orange sections"
+    ],
+    "NER": [
+      "safflower oil",
+      "chicken breasts",
+      "mushrooms",
+      "carrots",
+      "chicken broth",
+      "cornstarch",
+      "ground ginger",
+      "salt",
+      "garlic powder",
+      "broccoli florets",
+      "orange sections"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1020990"
+  },
+  {
+    "id": 166368,
+    "title": "Beef Stroganoff",
+    "group": "keyword",
+    "keywords_found": [
+      "beef",
+      "worcestershire"
+    ],
+    "ingredients": [
+      "1 lb. round steak, cut in 3/4-inch cubes",
+      "1/4 c. all-purpose flour",
+      "1 tsp. salt",
+      "1/8 tsp. pepper",
+      "dash of seasoned salt",
+      "2 Tbsp. vegetable oil",
+      "1/2 c. chopped onions",
+      "1/2 lb. fresh mushrooms or 1 (4 oz.) can",
+      "1 minced garlic clove",
+      "1 (10 oz.) can condensed beef consomme or 1 bouillon cube dissolved in 10 oz. boiling water",
+      "1 Tbsp. Worcestershire sauce",
+      "1/2 c. diced green pepper",
+      "1 c. commercial sour cream",
+      "cooked noodles"
+    ],
+    "NER": [
+      "all-purpose",
+      "salt",
+      "pepper",
+      "salt",
+      "vegetable oil",
+      "onions",
+      "fresh mushrooms",
+      "garlic",
+      "condensed beef",
+      "worcestershire sauce",
+      "green pepper",
+      "sour cream",
+      "noodles"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=463930"
+  },
+  {
+    "id": 175029,
+    "title": "Cheese Soup",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "stock"
+    ],
+    "ingredients": [
+      "1/4 c. butter",
+      "1/2 c. finely diced carrots",
+      "1/4 c. flour",
+      "1 qt. chicken stock",
+      "1/8 tsp. soda",
+      "salt and pepper to taste",
+      "1/2 c. finely diced onion",
+      "1/2 c. finely diced celery",
+      "1 1/2 Tbsp. cornstarch",
+      "1 qt. milk",
+      "1 c. shredded Cheddar cheese",
+      "parsley (optional)"
+    ],
+    "NER": [
+      "butter",
+      "carrots",
+      "flour",
+      "chicken stock",
+      "soda",
+      "salt",
+      "onion",
+      "celery",
+      "cornstarch",
+      "milk",
+      "cheddar cheese",
+      "parsley"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=581622"
+  },
+  {
+    "id": 30492,
+    "title": "Rolled Chicken Breast",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "bacon"
+    ],
+    "ingredients": [
+      "8 boneless, skinless chicken breasts",
+      "8 slices American cheese",
+      "8 slices bacon",
+      "1 can cream of chicken soup",
+      "tenderizer",
+      "garlic salt",
+      "seasoning salt",
+      "bread crumbs"
+    ],
+    "NER": [
+      "chicken breasts",
+      "american cheese",
+      "bacon",
+      "cream of chicken soup",
+      "tenderizer",
+      "garlic",
+      "salt",
+      "bread crumbs"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=865155"
+  },
+  {
+    "id": 218502,
+    "title": "Easy Chicken-Wild Rice Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "1 to 2 lb. chicken breasts, boned and skinless",
+      "1 pkg. Uncle Ben's long grain and wild rice",
+      "1 can golden mushroom soup",
+      "1/2 can white wine",
+      "1/2 can water"
+    ],
+    "NER": [
+      "chicken breasts",
+      "uncle ben's",
+      "golden mushroom soup",
+      "white wine",
+      "water"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=576490"
+  },
+  {
+    "id": 162133,
+    "title": "Coq Au Vin(Chicken In Wine)  ",
+    "group": "keyword",
+    "keywords_found": [
+      "bacon",
+      "chicken",
+      "broth"
+    ],
+    "ingredients": [
+      "8 slices bacon, cut into 1/2-inch pieces",
+      "2 lb. whole boneless chicken breasts, skinned and cut into 2-inch pieces",
+      "1 tsp. finely chopped fresh garlic",
+      "1/4 c. all-purpose flour",
+      "1 (10 1/2 oz.) can chicken broth",
+      "1/4 c. chopped fresh parsley",
+      "1 c. red wine or chicken broth",
+      "8 small new red potatoes, cut in half",
+      "8 medium carrots, cut into 1-inch pieces",
+      "3 medium onions, quartered",
+      "1 (8 oz.) pkg. (2 c.) fresh mushrooms",
+      "1 tsp. coarsely ground pepper",
+      "1 tsp. dried thyme leaves"
+    ],
+    "NER": [
+      "bacon",
+      "chicken breasts",
+      "fresh garlic",
+      "all-purpose",
+      "chicken broth",
+      "fresh parsley",
+      "red wine",
+      "new red potatoes",
+      "carrots",
+      "onions",
+      "fresh mushrooms",
+      "ground pepper",
+      "thyme"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=478357"
+  },
+  {
+    "id": 98941,
+    "title": "French Chicken",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "1 lb. chicken breasts",
+      "2 cans cream of mushroom soup",
+      "1 c. sour cream",
+      "1 pkg. (not box) Ritz crackers"
+    ],
+    "NER": [
+      "chicken breasts",
+      "cream of mushroom soup",
+      "sour cream",
+      "crackers"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=637419"
+  },
+  {
+    "id": 48437,
+    "title": "Shrimp Creole",
+    "group": "keyword",
+    "keywords_found": [
+      "shrimp"
+    ],
+    "ingredients": [
+      "1 c. onion, chopped",
+      "1 c. finely chopped celery",
+      "1 green pepper, chopped",
+      "1/4 c. butter",
+      "1 can tomato sauce (15 oz.)",
+      "1 c. water",
+      "2 Tbsp. minced parsley",
+      "1 tsp. salt",
+      "1/8 tsp. cayenne pepper",
+      "2 bay leaves",
+      "1 lb. shrimp"
+    ],
+    "NER": [
+      "onion",
+      "celery",
+      "green pepper",
+      "butter",
+      "tomato sauce",
+      "water",
+      "parsley",
+      "salt",
+      "cayenne pepper",
+      "bay leaves",
+      "shrimp"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1082951"
+  },
+  {
+    "id": 160968,
+    "title": "Cajun Snack",
+    "group": "keyword",
+    "keywords_found": [
+      "oyster"
+    ],
+    "ingredients": [
+      "12 oz. oyster soup crackers",
+      "1/2 c. vegetable oil",
+      "1/2 tsp. creole seasoning"
+    ],
+    "NER": [
+      "oyster soup crackers",
+      "vegetable oil",
+      "creole seasoning"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=240320"
+  },
+  {
+    "id": 107010,
+    "title": "Peppered Pork Roast",
+    "group": "keyword",
+    "keywords_found": [
+      "pork"
+    ],
+    "ingredients": [
+      "2 to 4 lb. pork roast",
+      "1 to 2 Tbsp. garlic pepper",
+      "1 to 2 tsp. dried rosemary, crushed"
+    ],
+    "NER": [
+      "pork roast",
+      "garlic pepper",
+      "rosemary"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=378411"
+  },
+  {
+    "id": 54101,
+    "title": "Zucchini Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "2 lb. zucchini",
+      "1/4 c. chopped onion",
+      "1 c. shredded carrot",
+      "1 can cream of chicken soup",
+      "1 c. sour cream",
+      "1 (8 oz.) pkg. stuffing mix"
+    ],
+    "NER": [
+      "zucchini",
+      "onion",
+      "carrot",
+      "cream of chicken soup",
+      "sour cream",
+      "stuffing mix"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=722338"
+  },
+  {
+    "id": 92977,
+    "title": "Spinach Dip In French Bread",
+    "group": "keyword",
+    "keywords_found": [
+      "worcestershire"
+    ],
+    "ingredients": [
+      "2 (10 oz.) pkg. frozen spinach, thawed and well drained",
+      "1 (8 oz.) light cream cheese (Neufchatel), cut up",
+      "2 Tbsp. milk",
+      "2 cloves garlic, minced",
+      "1/4 tsp. finely shredded lemon peel",
+      "1 Tbsp. lemon juice",
+      "2 tsp. Worcestershire sauce",
+      "1/4 tsp. bottled hot pepper sauce",
+      "1/4 c. sliced green onion",
+      "1 (16 oz.) round loaf French bread, about 6 inches diameter"
+    ],
+    "NER": [
+      "frozen spinach",
+      "light cream cheese",
+      "milk",
+      "garlic",
+      "lemon peel",
+      "lemon juice",
+      "worcestershire sauce",
+      "pepper sauce",
+      "green onion",
+      "bread"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1050545"
+  },
+  {
+    "id": 175301,
+    "title": "Baked Jarlsberg Dip",
+    "group": "keyword",
+    "keywords_found": [
+      "worcestershire"
+    ],
+    "ingredients": [
+      "1 1/2 lb. grated Jarlsberg cheese (4 c.)",
+      "1 medium onion, chopped or 1/2 c. chopped spring onions",
+      "2 c. mayonnaise",
+      "1 tsp. Grey Poupon mustard",
+      "1 Tbsp. Worcestershire"
+    ],
+    "NER": [
+      "cheese",
+      "onion",
+      "mayonnaise",
+      "mustard",
+      "worcestershire"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=543284"
+  },
+  {
+    "id": 35729,
+    "title": "Pizza Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "pepperoni"
+    ],
+    "ingredients": [
+      "4 oz. pepperoni",
+      "1 medium onion",
+      "1/3 c. margarine",
+      "8 oz. large shells",
+      "1 (8 oz.) can pizza sauce",
+      "4 oz. mushrooms",
+      "1/2 tsp. oregano",
+      "1/2 tsp. basil"
+    ],
+    "NER": [
+      "pepperoni",
+      "onion",
+      "margarine",
+      "large shells",
+      "pizza sauce",
+      "mushrooms",
+      "oregano",
+      "basil"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=248412"
+  },
+  {
+    "id": 25340,
+    "title": "Parmesan Chicken Breasts",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "6 boneless, skinless chicken breast halves (about 2 lb.)",
+      "2 Tbsp. Parkay spread sticks, melted",
+      "1/2 c. (2 oz.) Kraft 100% grated Parmesan cheese",
+      "1/4 c. dry bread crumbs",
+      "1 tsp. dried oregano leaves",
+      "1 tsp. parsley flakes",
+      "1/4 tsp. paprika",
+      "1/4 tsp. salt",
+      "1/4 tsp. black pepper"
+    ],
+    "NER": [
+      "chicken",
+      "sticks",
+      "parmesan cheese",
+      "bread crumbs",
+      "oregano",
+      "parsley flakes",
+      "paprika",
+      "salt",
+      "black pepper"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=857969"
+  },
+  {
+    "id": 273899,
+    "title": "Hot Cheese And Clam Dip",
+    "group": "keyword",
+    "keywords_found": [
+      "clam"
+    ],
+    "ingredients": [
+      "2 jars Old English sharp Cheddar cheese spread",
+      "1 (6 1/2 oz.) can minced clams, drained",
+      "1 green onion, chopped fine"
+    ],
+    "NER": [
+      "cheddar cheese",
+      "clams",
+      "green onion"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=369451"
+  },
+  {
+    "id": 106818,
+    "title": "Nagyanya Kaposzta(Grandmother Cabbage)  ",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "1 large onion, coarsely chopped",
+      "1 medium head cabbage, coarsely chopped",
+      "1 1/2 lb. ground beef",
+      "1 tsp. salt",
+      "1 tsp. paprika (sweet)",
+      "1/2 tsp. black pepper",
+      "4 Tbsp. butter or cooking oil",
+      "2 cans condensed tomato soup, thinned with 1/2 can water"
+    ],
+    "NER": [
+      "onion",
+      "head cabbage",
+      "ground beef",
+      "salt",
+      "paprika",
+      "black pepper",
+      "butter",
+      "tomato soup"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=288297"
+  },
+  {
+    "id": 296692,
+    "title": "Sausage Balls",
+    "group": "keyword",
+    "keywords_found": [
+      "sausage"
+    ],
+    "ingredients": [
+      "1 lb. sausage, hot or mild",
+      "1/2 c. Velveeta cheese",
+      "3 c. Bisquick"
+    ],
+    "NER": [
+      "sausage",
+      "velveeta cheese",
+      "bisquick"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=992416"
+  },
+  {
+    "id": 92937,
+    "title": "Pork And Sauerkraut",
+    "group": "keyword",
+    "keywords_found": [
+      "pork"
+    ],
+    "ingredients": [
+      "pork tenderloin, cut in 2-inch thick slices",
+      "small amount of oil for browning meat",
+      "1 large can sauerkraut",
+      "1 medium onion, sliced",
+      "3 potatoes, cut in thick slices",
+      "6 or 7 whole carrots",
+      "water and sauerkraut juice to make 1 1/2 c. liquid"
+    ],
+    "NER": [
+      "pork tenderloin",
+      "amount of oil for browning meat",
+      "sauerkraut",
+      "onion",
+      "potatoes",
+      "carrots",
+      "water"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=977146"
+  },
+  {
+    "id": 268191,
+    "title": "Sweet And Sour Meatball Bake",
+    "group": "keyword",
+    "keywords_found": [
+      "pork"
+    ],
+    "ingredients": [
+      "1 egg, beaten",
+      "2 Tbsp. wheat germ",
+      "1 Tbsp. soy sauce",
+      "1/4 tsp. garlic powder",
+      "1/8 tsp. pepper",
+      "12 oz. lean pork",
+      "2 medium carrots, julienned",
+      "1/2 tsp. ginger root (grated fresh)",
+      "1 medium onion, wedges",
+      "1 small green pepper (1-inch squares)",
+      "2 c. cooked rice",
+      "1 1/2 c. apple juice",
+      "1 Tbsp. vinegar",
+      "2 tsp. brown sugar",
+      "4 tsp. cornstarch"
+    ],
+    "NER": [
+      "egg",
+      "germ",
+      "soy sauce",
+      "garlic powder",
+      "pepper",
+      "lean pork",
+      "carrots",
+      "ginger root",
+      "onion",
+      "green pepper",
+      "rice",
+      "apple juice",
+      "vinegar",
+      "brown sugar",
+      "cornstarch"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=919499"
+  },
+  {
+    "id": 181651,
+    "title": "Clara Archer'S Creole Tuna(Camp Blanding, Florida 1945)  ",
+    "group": "keyword",
+    "keywords_found": [
+      "fish",
+      "tuna"
+    ],
+    "ingredients": [
+      "3 Tbsp. butter or margarine",
+      "2 Tbsp. green pepper, chopped",
+      "4 Tbsp. flour",
+      "1 1/2 c. milk or 3/4 c. evaporated and 3/4 c. water",
+      "1/2 c. canned tomatoes",
+      "1/2 c. mushrooms, sliced",
+      "3/4 tsp. salt",
+      "dash of pepper",
+      "1 medium size can tuna fish"
+    ],
+    "NER": [
+      "butter",
+      "green pepper",
+      "flour",
+      "milk",
+      "tomatoes",
+      "mushrooms",
+      "salt",
+      "pepper",
+      "tuna fish"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=226313"
+  },
+  {
+    "id": 57122,
+    "title": "Pink Shrimp Dip",
+    "group": "keyword",
+    "keywords_found": [
+      "worcestershire",
+      "shrimp"
+    ],
+    "ingredients": [
+      "2 (3 oz.) pkg. cream cheese",
+      "1/3 c. mayonnaise",
+      "3 Tbsp. ketchup",
+      "2 tsp. lemon juice",
+      "1 Tbsp. minced onion",
+      "1/4 tsp. Worcestershire sauce",
+      "1/2 lb. small frozen shrimp"
+    ],
+    "NER": [
+      "cream cheese",
+      "mayonnaise",
+      "ketchup",
+      "lemon juice",
+      "onion",
+      "worcestershire sauce",
+      "frozen shrimp"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=345264"
+  },
+  {
+    "id": 295968,
+    "title": "Gentlemen Prefer Chicken",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "3 lb. Chicken, cut up",
+      "Salt and Pepper to taste",
+      "1/4 c. Oil",
+      "1 can Lemonade Concentrate, thawed",
+      "3/4 c. crushed Pineapple, drained",
+      "3/4 c. chunk Pineapple, drained",
+      "2 Green Bell Pepper, cut in strips",
+      "1/4 c. Brown Sugar",
+      "1/4 c. A-1 Steak Sauce",
+      "1/2 c. Slivered Almonds"
+    ],
+    "NER": [
+      "chicken",
+      "salt",
+      "oil",
+      "pineapple",
+      "pineapple",
+      "green bell pepper",
+      "brown sugar",
+      "steak sauce"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=8560"
+  },
+  {
+    "id": 57806,
+    "title": "Chicken Stew",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "1 whole chicken (or 8 breasts)",
+      "28 oz. can tomatoes",
+      "3 large potatoes, diced",
+      "1 large onion, chopped",
+      "1/2 lb. sliced okra",
+      "14 oz. can creamed corn",
+      "1/2 c. ketchup",
+      "1/2 c. barbecue sauce"
+    ],
+    "NER": [
+      "chicken",
+      "tomatoes",
+      "potatoes",
+      "onion",
+      "okra",
+      "corn",
+      "ketchup",
+      "barbecue sauce"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=735843"
+  },
+  {
+    "id": 114194,
+    "title": "Day After Thanksgiving Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "turkey"
+    ],
+    "ingredients": [
+      "6 c. turkey stuffing",
+      "1 (16 oz.) can whole berry cranberry sauce",
+      "1/2 c. coarsely chopped walnuts (optional)",
+      "3 c. cubed, cooked turkey",
+      "1 (14 1/4 oz.) can turkey gravy"
+    ],
+    "NER": [
+      "turkey stuffing",
+      "cranberry sauce",
+      "walnuts",
+      "turkey",
+      "turkey gravy"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=68417"
+  },
+  {
+    "id": 3028,
+    "title": "Hot Chicken Salad",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "4 c. cooked chicken, diced",
+      "4 hard-boiled eggs, sliced",
+      "1 can cream of chicken soup (undiluted)",
+      "2 tsp. lemon juice",
+      "1 tsp. salt",
+      "1 c. grated American cheese",
+      "3 c. celery, chopped",
+      "3/4 c. mayonnaise",
+      "1 small jar pimentos, chopped fine",
+      "1 tsp. minced onion",
+      "1 1/2 c. crushed potato chips",
+      "1/2 c. slivered almonds"
+    ],
+    "NER": [
+      "chicken",
+      "eggs",
+      "cream of chicken soup",
+      "lemon juice",
+      "salt",
+      "american cheese",
+      "celery",
+      "mayonnaise",
+      "pimentos",
+      "onion",
+      "potato chips",
+      "almonds"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=176584"
+  },
+  {
+    "id": 243501,
+    "title": "Ranchero Supper Stew",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "2 Tbsp. shortening",
+      "1 1/2 lb. beef cubes",
+      "1 pkg. Lipton onion soup mix",
+      "2 (1 lb. each) cans whole tomatoes",
+      "1 c. water",
+      "2 medium potatoes, diced",
+      "2 Tbsp. chili powder",
+      "2 medium carrots, thinly sliced",
+      "1 small green pepper, chopped",
+      "1/2 c. celery, thinly sliced"
+    ],
+    "NER": [
+      "shortening",
+      "beef cubes",
+      "onion soup",
+      "tomatoes",
+      "water",
+      "potatoes",
+      "chili powder",
+      "carrots",
+      "green pepper",
+      "celery"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=988174"
+  },
+  {
+    "id": 269860,
+    "title": "Marion'S Rice",
+    "group": "keyword",
+    "keywords_found": [
+      "bacon"
+    ],
+    "ingredients": [
+      "1/2 lb. bacon",
+      "1 Tbsp. crushed red pepper",
+      "2 c. cooked rice"
+    ],
+    "NER": [
+      "bacon",
+      "red pepper",
+      "rice"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=507527"
+  },
+  {
+    "id": 297382,
+    "title": "Chili",
+    "group": "keyword",
+    "keywords_found": [
+      "sausage"
+    ],
+    "ingredients": [
+      "1 lb. stew meat",
+      "1 lb. sweet Italian sausage",
+      "1 large onion, chopped",
+      "2 cloves garlic, crushed",
+      "2 Tbsp. chili powder",
+      "2 tsp. each: salt, ground cumin, cocoa, dried oregano leaves",
+      "3 Tbsp. sugar",
+      "1/2 tsp. red pepper sauce",
+      "2 (16 oz.) cans whole tomatoes, undrained",
+      "2 (15 oz.) cans red kidney beans, undrained"
+    ],
+    "NER": [
+      "stew meat",
+      "sweet italian sausage",
+      "onion",
+      "garlic",
+      "chili powder",
+      "salt",
+      "sugar",
+      "red pepper",
+      "tomatoes",
+      "red kidney beans"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=181106"
+  },
+  {
+    "id": 208762,
+    "title": "Broccoli Cranberry Nut Salad",
+    "group": "keyword",
+    "keywords_found": [
+      "bacon"
+    ],
+    "ingredients": [
+      "8 slices crisp bacon, crumbled",
+      "1 1/4 c. cranberries, chopped in half",
+      "1/3 c. sugar",
+      "1 bunch fresh broccoli (tops only), separated",
+      "4 c. shredded red cabbage",
+      "1 c. chopped walnuts",
+      "1 small onion, finely chopped",
+      "1/2 c. raisins",
+      "1 c. mayonnaise",
+      "1/2 c. sugar",
+      "2 tsp. vinegar"
+    ],
+    "NER": [
+      "bacon",
+      "cranberries",
+      "sugar",
+      "fresh broccoli",
+      "shredded red cabbage",
+      "walnuts",
+      "onion",
+      "raisins",
+      "mayonnaise",
+      "sugar",
+      "vinegar"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=900541"
+  },
+  {
+    "id": 121481,
+    "title": "Citrus Chops",
+    "group": "keyword",
+    "keywords_found": [
+      "pork"
+    ],
+    "ingredients": [
+      "4 pork chops (3/4-inch thick)",
+      "1 Tbsp. oil",
+      "1/4 tsp. dried basil",
+      "1/4 tsp. minced onion",
+      "1/2 c. orange juice"
+    ],
+    "NER": [
+      "pork chops",
+      "oil",
+      "dried basil",
+      "onion",
+      "orange juice"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=112760"
+  },
+  {
+    "id": 4692,
+    "title": "Beef And Baked Beans",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "1 lb. ground beef",
+      "1 medium onion, chopped",
+      "1 medium green pepper, chopped",
+      "1 (16 oz.) can baked beans",
+      "1 (4 oz.) can mushroom stems and pieces, drained"
+    ],
+    "NER": [
+      "ground beef",
+      "onion",
+      "green pepper",
+      "beans",
+      "mushroom stems"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=23413"
+  },
+  {
+    "id": 283297,
+    "title": "Broccoli Soup",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "broth"
+    ],
+    "ingredients": [
+      "3 to 4 chicken breasts",
+      "3 chicken bouillon cubes",
+      "6 c. chicken broth",
+      "1 medium onion",
+      "2 Tbsp. oil",
+      "1 tsp. salt",
+      "1/8 tsp. garlic powder",
+      "16 oz. pkg. broccoli",
+      "6 Tbsp. cornstarch",
+      "6 c. milk",
+      "1 lb. Velveeta cheese",
+      "bag of Kluski noodles"
+    ],
+    "NER": [
+      "chicken breasts",
+      "chicken",
+      "chicken broth",
+      "onion",
+      "oil",
+      "salt",
+      "garlic powder",
+      "broccoli",
+      "cornstarch",
+      "milk",
+      "velveeta cheese",
+      "noodles"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=232236"
+  },
+  {
+    "id": 182805,
+    "title": "Three Bean Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "ham"
+    ],
+    "ingredients": [
+      "1 can lima beans",
+      "1 can kidney beans",
+      "2 cans baked beans",
+      "1 c. brown sugar",
+      "1 c. ketchup",
+      "diced ham cubes or precooked hot sausage cubes"
+    ],
+    "NER": [
+      "beans",
+      "kidney beans",
+      "beans",
+      "brown sugar",
+      "ketchup",
+      "ham cubes"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=209615"
+  },
+  {
+    "id": 264056,
+    "title": "Meat Sauce",
+    "group": "keyword",
+    "keywords_found": [
+      "beef",
+      "sausage"
+    ],
+    "ingredients": [
+      "1 lb. ground beef",
+      "1 lb. sweet Italian sausage",
+      "4 lb. can Hunt's tomato sauce",
+      "1 lb. can tomato, crushed, or fresh tomatoes",
+      "2 lb. can tomato paste",
+      "oregano to taste",
+      "Italian seasoning to taste",
+      "salt and pepper to taste",
+      "garlic powder to taste"
+    ],
+    "NER": [
+      "ground beef",
+      "sweet italian sausage",
+      "tomato sauce",
+      "tomato",
+      "tomato paste",
+      "oregano",
+      "italian seasoning",
+      "salt",
+      "garlic"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=196570"
+  },
+  {
+    "id": 127592,
+    "title": "Beef And Macaroni Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "1 c. elbow macaroni",
+      "3/4 c. chopped onion",
+      "2 tsp. Italian spices",
+      "1 c. shredded cheese",
+      "8 oz. can tomato sauce",
+      "1 lb. ground beef",
+      "1 can stewed tomatoes",
+      "1/4 tsp. nutmeg",
+      "salt and pepper to taste"
+    ],
+    "NER": [
+      "elbow macaroni",
+      "onion",
+      "italian spices",
+      "shredded cheese",
+      "tomato sauce",
+      "ground beef",
+      "tomatoes",
+      "nutmeg",
+      "salt"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=141993"
+  },
+  {
+    "id": 297655,
+    "title": "Chicken Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "broth"
+    ],
+    "ingredients": [
+      "1 fryer, cooked and boned",
+      "1 can cream of celery soup",
+      "1 can cream of chicken soup",
+      "1 c. milk",
+      "2 1/2 c. chicken broth",
+      "1 pkg. Pepperidge Farm dressing (clear bag)",
+      "butter (if needed)"
+    ],
+    "NER": [
+      "fryer",
+      "cream of celery soup",
+      "cream of chicken soup",
+      "milk",
+      "chicken broth",
+      "dressing",
+      "butter"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=485338"
+  },
+  {
+    "id": 158836,
+    "title": "Tim'S Chicken Fried Rice(Kao Pael Gai)  ",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "fish",
+      "fish sauce"
+    ],
+    "ingredients": [
+      "1 lb. boned, skinned chicken breast",
+      "1/2 lb. (2 c. sliced) yellow onions",
+      "1 bunch green onions",
+      "2 Tbsp. vegetable oil",
+      "2 Tbsp. fine chopped garlic",
+      "1/4 c. plus 2 Tbsp. fish sauce (nam pla)",
+      "1/4 c. granulated sugar",
+      "6 to 8 eggs",
+      "8 c. steamed rice (day old)",
+      "1 cucumber, sliced diagonally 1/8-inch thick",
+      "6 green onions"
+    ],
+    "NER": [
+      "chicken",
+      "yellow onions",
+      "green onions",
+      "vegetable oil",
+      "garlic",
+      "fish sauce",
+      "granulated sugar",
+      "eggs",
+      "steamed rice",
+      "cucumber",
+      "green onions"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=209931"
+  },
+  {
+    "id": 153446,
+    "title": "Pizza Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "pepperoni"
+    ],
+    "ingredients": [
+      "1 lb. hamburg",
+      "1 medium onion",
+      "1 lb. rotini",
+      "1 qt. spaghetti sauce",
+      "2 c. cheese",
+      "1 c. pepperoni"
+    ],
+    "NER": [
+      "hamburg",
+      "onion",
+      "rotini",
+      "spaghetti sauce",
+      "cheese",
+      "pepperoni"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=490035"
+  },
+  {
+    "id": 19043,
+    "title": "Quebec Tourtiere",
+    "group": "keyword",
+    "keywords_found": [
+      "pork"
+    ],
+    "ingredients": [
+      "pastry for 9-inch pie",
+      "1 lb. pork (lean ground)",
+      "1 onion (medium), chopped",
+      "salt and pepper",
+      "1/2 tsp. savory",
+      "cloves, ground",
+      "1/4 c. water (boiling)"
+    ],
+    "NER": [
+      "pastry",
+      "pork",
+      "onion",
+      "salt",
+      "water"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=129451"
+  },
+  {
+    "id": 113337,
+    "title": "Chicken Spaghetti",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "broth"
+    ],
+    "ingredients": [
+      "1 chicken, boiled, deboned and cut into chunks",
+      "1 (10 oz.) pkg. spaghetti, broken into thirds",
+      "2 cans cream of mushroom soup",
+      "1 jar Cheez Whiz",
+      "1 c. chicken broth or water",
+      "1 medium onion, chopped",
+      "1 bell pepper, chopped"
+    ],
+    "NER": [
+      "chicken",
+      "cream of mushroom soup",
+      "chicken broth",
+      "onion",
+      "bell pepper"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1042617"
+  },
+  {
+    "id": 18424,
+    "title": "Mexican Taco Salad",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "1 1/2 lb. ground beef",
+      "1 onion, chopped",
+      "1 (1.25 oz.) pkg. chili seasoning mix",
+      "salt and pepper to taste",
+      "1 large can tomatoes",
+      "1 (7 oz.) bag yellow rice",
+      "1 can cream of cheddar cheese soup",
+      "1 c. milk",
+      "1 c. shredded cheese",
+      "shredded lettuce",
+      "Fritos",
+      "cubed fresh tomatoes"
+    ],
+    "NER": [
+      "ground beef",
+      "onion",
+      "chili seasoning mix",
+      "salt",
+      "tomatoes",
+      "yellow rice",
+      "cream of cheddar cheese soup",
+      "milk",
+      "shredded cheese",
+      "shredded lettuce",
+      "fritos",
+      "tomatoes"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=275398"
+  },
+  {
+    "id": 176961,
+    "title": "Cabbage Rolls",
+    "group": "keyword",
+    "keywords_found": [
+      "beef",
+      "pork"
+    ],
+    "ingredients": [
+      "1/2 c. dry rice",
+      "1/2 lb. ground beef",
+      "1/2 lb. ground pork",
+      "1 onion, chopped",
+      "2 eggs",
+      "salt and pepper to taste",
+      "1 qt. canned tomatoes, chopped",
+      "1 head cabbage",
+      "water to cover cabbage",
+      "1 Tbsp. dill weed"
+    ],
+    "NER": [
+      "rice",
+      "ground beef",
+      "ground pork",
+      "onion",
+      "eggs",
+      "salt",
+      "tomatoes",
+      "cabbage",
+      "water",
+      "dill weed"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1012046"
+  },
+  {
+    "id": 226047,
+    "title": "Easy Chili",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "1 1/2 lb. ground beef",
+      "green pepper",
+      "pepper",
+      "1 small bottle chili sauce",
+      "chili seasoning",
+      "red pepper seasoning flakes",
+      "onion",
+      "salt",
+      "1 small bottle catsup",
+      "2 cans red kidney beans",
+      "1 catsup bottle water"
+    ],
+    "NER": [
+      "ground beef",
+      "green pepper",
+      "pepper",
+      "chili sauce",
+      "chili seasoning",
+      "red pepper",
+      "onion",
+      "salt",
+      "catsup",
+      "red kidney",
+      "catsup bottle water"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=897800"
+  },
+  {
+    "id": 277538,
+    "title": "Broccoli-Chicken-Rice Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "8 oz. Cheez Whiz",
+      "1 can cream of mushroom soup",
+      "1 can cream of chicken soup",
+      "1 1/2 c. cooked rice",
+      "1/2 stick margarine",
+      "1 small onion, chopped",
+      "1 bell pepper, chopped",
+      "2 stalks celery, chopped",
+      "1 pkg. frozen broccoli",
+      "6 to 8 chicken breasts, boiled and cut up"
+    ],
+    "NER": [
+      "cream of mushroom soup",
+      "cream of chicken soup",
+      "rice",
+      "margarine",
+      "onion",
+      "bell pepper",
+      "stalks celery",
+      "frozen broccoli",
+      "chicken breasts"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=400232"
+  },
+  {
+    "id": 64442,
+    "title": "Barbecue Lover'S Chicken",
+    "group": "keyword",
+    "keywords_found": [
+      "worcestershire"
+    ],
+    "ingredients": [
+      "1 can onion soup",
+      "1 can tomato soup",
+      "2 Tbsp. cornstarch",
+      "1/4 tsp. garlic juice",
+      "1/4 cup vinegar",
+      "5 Tbsp. brown sugar",
+      "1 Tbsp. Worcestershire sauce",
+      "1/8 tsp. hot pepper sauce"
+    ],
+    "NER": [
+      "onion soup",
+      "tomato soup",
+      "cornstarch",
+      "garlic juice",
+      "vinegar",
+      "brown sugar",
+      "worcestershire sauce",
+      "hot pepper sauce"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=114819"
+  },
+  {
+    "id": 220681,
+    "title": "Cheesy Lasagne",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "2 lb. ground beef",
+      "1 (1 lb.) pkg. shredded Mozzarella",
+      "1 (1 lb.) pkg. shredded Cheddar",
+      "16 oz. Ricotta cheese",
+      "1 (32 oz.) jar Ragu chunky",
+      "1 can tomatoes, stewed",
+      "1 c. chopped onions",
+      "1 c. chopped green peppers",
+      "1 tsp. minced garlic",
+      "1 (1 lb.) pkg. lasagne noodles"
+    ],
+    "NER": [
+      "ground beef",
+      "shredded mozzarella",
+      "cheddar",
+      "ricotta cheese",
+      "chunky",
+      "tomatoes",
+      "onions",
+      "green peppers",
+      "garlic",
+      "lasagne noodles"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=548716"
+  },
+  {
+    "id": 151862,
+    "title": "Walnut And Wild Rice Chicken Salad",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "1 c. white and wild rice blend",
+      "1/3 c. plain yogurt",
+      "1/3 c. mayo",
+      "1/2 c. sliced green onions",
+      "3 Tbsp. olive oil",
+      "1/4 tsp. grated lemon peel",
+      "1/2 tsp. salt",
+      "1 1/2 Tbsp. lemon juice",
+      "1/4 tsp. pepper",
+      "2 c. shredded cooked chicken",
+      "1 c. chopped walnuts"
+    ],
+    "NER": [
+      "white",
+      "plain yogurt",
+      "mayo",
+      "green onions",
+      "olive oil",
+      "salt",
+      "lemon juice",
+      "pepper",
+      "chicken",
+      "walnuts"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=139725"
+  },
+  {
+    "id": 82663,
+    "title": "Crab Rangoon",
+    "group": "keyword",
+    "keywords_found": [
+      "crab",
+      "worcestershire"
+    ],
+    "ingredients": [
+      "1 can crab meat or 1/4 lb. fresh",
+      "2 (8 oz.) pkg. cream cheese",
+      "1/4 c. minced green onion",
+      "2 Tbsp. lemon juice",
+      "1/2 Tbsp. black pepper",
+      "1 1/2 tsp. garlic salt",
+      "2 Tbsp. Worcestershire sauce",
+      "3 good shakes Tabasco sauce"
+    ],
+    "NER": [
+      "crab meat",
+      "cream cheese",
+      "green onion",
+      "lemon juice",
+      "black pepper",
+      "garlic salt",
+      "worcestershire sauce",
+      "tabasco sauce"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1027920"
+  },
+  {
+    "id": 239312,
+    "title": "Stuffed Pepper Soup",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "1 1/2 lb. ground beef",
+      "1 chopped onion",
+      "1 large can crushed tomatoes",
+      "1 can tomato soup",
+      "1 c. ketchup",
+      "4 large green peppers, cut up",
+      "6 c. water",
+      "6 beef bouillon cubes",
+      "1 tsp. salt",
+      "1/2 tsp. pepper",
+      "1 1/2 tsp. paprika",
+      "2 c. cooked rice"
+    ],
+    "NER": [
+      "ground beef",
+      "onion",
+      "tomatoes",
+      "tomato soup",
+      "ketchup",
+      "green peppers",
+      "water",
+      "salt",
+      "pepper",
+      "paprika",
+      "rice"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=97722"
+  },
+  {
+    "id": 280696,
+    "title": "Tater Tot Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "turkey"
+    ],
+    "ingredients": [
+      "2 cans cream of mushroom soup",
+      "1/2 can water",
+      "3 lb. hamburg or ground turkey",
+      "1 onion",
+      "2 (8 oz.) shredded Cheddar cheese",
+      "Tater Tots"
+    ],
+    "NER": [
+      "cream of mushroom soup",
+      "water",
+      "ground turkey",
+      "onion",
+      "cheddar cheese",
+      "tater"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=390603"
+  },
+  {
+    "id": 153060,
+    "title": "Swiss Chicken Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "6 chicken breasts, halved, skinned, boned",
+      "6 - 4x4 slices Swiss cheese",
+      "1 - 10 3/4 oz. can cream of chicken soup, undiluted",
+      "1/4 C. milk",
+      "2 C. herb-seasoned stuffing mix (I use Pepperidge Farm, in the bag)",
+      "1/4 C. butter or margarine, melted"
+    ],
+    "NER": [
+      "chicken breasts",
+      "swiss cheese",
+      "cream of chicken soup",
+      "milk",
+      "stuffing mix",
+      "butter"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=52616"
+  },
+  {
+    "id": 100090,
+    "title": "Meat Loaf",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "2 lb. ground beef",
+      "1 c. bread crumbs",
+      "2 Tbsp. chopped onion",
+      "pepper to taste",
+      "1 c. celery, chopped",
+      "1 c. green pepper, chopped",
+      "1 c. mushrooms, chopped",
+      "salt to taste"
+    ],
+    "NER": [
+      "ground beef",
+      "bread crumbs",
+      "onion",
+      "pepper",
+      "celery",
+      "green pepper",
+      "mushrooms",
+      "salt"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=915738"
+  },
+  {
+    "id": 190972,
+    "title": "Greek Boiled Shrimp",
+    "group": "keyword",
+    "keywords_found": [
+      "shrimp"
+    ],
+    "ingredients": [
+      "1 1/2 to 2 lb. shrimp, deveined",
+      "Spanish olive oil",
+      "1/3 c. olive oil",
+      "juice of lemon"
+    ],
+    "NER": [
+      "shrimp",
+      "spanish olive oil",
+      "olive oil",
+      "lemon"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=326804"
+  },
+  {
+    "id": 179349,
+    "title": "Tuna Fish Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "fish",
+      "tuna"
+    ],
+    "ingredients": [
+      "12 oz. egg noodles, cooked and drained",
+      "1/2 c. mayonnaise or salad dressing",
+      "1/2 c. milk",
+      "1 can cream soup (mushroom, celery or shrimp)",
+      "1/4 c. chopped celery",
+      "1/4 c. chopped green pepper",
+      "1/4 c. chopped onion",
+      "1 c. shredded cheese (American or Swiss) *",
+      "1 can tuna fish"
+    ],
+    "NER": [
+      "egg noodles",
+      "mayonnaise",
+      "milk",
+      "cream soup",
+      "celery",
+      "green pepper",
+      "onion",
+      "shredded cheese",
+      "tuna fish"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=214315"
+  },
+  {
+    "id": 24067,
+    "title": "Sonrise Cheese Ball",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "2 (8 oz.) pkg. cream cheese",
+      "1 small can chopped black olives",
+      "1 pkg. Hidden Valley Ranch original dressing mix (the one that requires milk)",
+      "1 pkg. processed beef from the dairy section"
+    ],
+    "NER": [
+      "cream cheese",
+      "black olives",
+      "milk",
+      "beef"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=448833"
+  },
+  {
+    "id": 183343,
+    "title": "Beef With Broccoli",
+    "group": "keyword",
+    "keywords_found": [
+      "beef",
+      "oyster",
+      "oyster sauce"
+    ],
+    "ingredients": [
+      "6 oz. sirloin beef",
+      "1 tsp. cornstarch",
+      "3 Tbsp. water",
+      "2 thin slices ginger",
+      "2 gloves garlic",
+      "1/4 or less c. vegetable oil",
+      "1 or 2 c. vegetables",
+      "1/2 tsp. m.s.g.",
+      "1/2 tsp. sugar",
+      "2 Tbsp. oyster sauce",
+      "1 Tbsp. soy sauce",
+      "4 Tbsp. water"
+    ],
+    "NER": [
+      "sirloin beef",
+      "cornstarch",
+      "water",
+      "thin slices ginger",
+      "garlic",
+      "vegetable oil",
+      "vegetables",
+      "sugar",
+      "oyster sauce",
+      "soy sauce",
+      "water"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=181441"
+  },
+  {
+    "id": 69248,
+    "title": "Pickled Fish",
+    "group": "keyword",
+    "keywords_found": [
+      "fish"
+    ],
+    "ingredients": [
+      "2 c. olive oil",
+      "1 c. vinegar",
+      "2 bay leaves",
+      "12 peppercorns",
+      "1/2 tsp. salt",
+      "1 1/2 lb. onions, peeled and sliced",
+      "3 lb. firm fleshed fish, cut in 1-inch slices",
+      "juice of 1 lime",
+      "1/4 c. flour",
+      "2 large cloves garlic, crushed",
+      "4 1/2 tsp. salt",
+      "1 c. oil"
+    ],
+    "NER": [
+      "olive oil",
+      "vinegar",
+      "bay leaves",
+      "peppercorns",
+      "salt",
+      "onions",
+      "firm fleshed fish",
+      "lime",
+      "flour",
+      "garlic",
+      "salt",
+      "oil"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=855767"
+  },
+  {
+    "id": 23969,
+    "title": "Polynesian Pork",
+    "group": "keyword",
+    "keywords_found": [
+      "pork"
+    ],
+    "ingredients": [
+      "6 pork chops",
+      "1 (4 3/4 oz.) jar strained plum baby food",
+      "1/4 c. flaked coconut",
+      "2 Tbsp. water",
+      "1 Tbsp. vinegar",
+      "1 Tbsp. cooking oil",
+      "2 tsp. soy sauce",
+      "1/2 tsp. salt",
+      "1/2 tsp. ground ginger",
+      "1/2 tsp. grated lemon peel",
+      "pepper to taste",
+      "1 Tbsp. cooking oil"
+    ],
+    "NER": [
+      "pork chops",
+      "baby food",
+      "flaked coconut",
+      "water",
+      "vinegar",
+      "cooking oil",
+      "soy sauce",
+      "salt",
+      "ground ginger",
+      "pepper",
+      "cooking oil"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=713705"
+  },
+  {
+    "id": 186748,
+    "title": "Porcupines",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "1 lb. ground beef",
+      "2/3 c. rice, uncooked",
+      "3 Tbsp. chopped onion",
+      "2 Tbsp. green pepper",
+      "1 tsp. salt",
+      "1/4 tsp. pepper",
+      "1/4 tsp. paprika",
+      "1 c. water",
+      "2 cans tomato sauce"
+    ],
+    "NER": [
+      "ground beef",
+      "rice",
+      "onion",
+      "green pepper",
+      "salt",
+      "pepper",
+      "paprika",
+      "water",
+      "tomato sauce"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=425142"
+  },
+  {
+    "id": 70767,
+    "title": "Terry'S Chicken Salad",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "4 chicken breasts, chopped",
+      "2 Tbsp. celery, chopped",
+      "2 Tbsp. onion, chopped",
+      "1 c. mayo",
+      "1 small can pineapple tidbits",
+      "little bit of cream cheese",
+      "pecans"
+    ],
+    "NER": [
+      "chicken breasts",
+      "celery",
+      "onion",
+      "mayo",
+      "pineapple",
+      "cream cheese",
+      "pecans"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=97138"
+  },
+  {
+    "id": 21314,
+    "title": "Shrimp And Mushroom Ramekins A La Lance",
+    "group": "keyword",
+    "keywords_found": [
+      "shrimp",
+      "chicken",
+      "broth"
+    ],
+    "ingredients": [
+      "3/4 lb. medium-size shrimp, shelled and deveined",
+      "1/4 lb. mushrooms, sliced",
+      "2 Tbsp. all-purpose flour",
+      "1/3 c. regular strength chicken broth",
+      "2 Tbsp. dry sherry",
+      "1/2 c. shredded Swiss cheese",
+      "2 Tbsp. chopped green onion",
+      "1/8 tsp. Dijon mustard",
+      "1/4 c. whipping cream",
+      "salt and pepper",
+      "4 Tbsp. butter or margarine"
+    ],
+    "NER": [
+      "shrimp",
+      "mushrooms",
+      "flour",
+      "regular strength chicken broth",
+      "sherry",
+      "swiss cheese",
+      "green onion",
+      "mustard",
+      "whipping cream",
+      "salt",
+      "butter"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=834321"
+  },
+  {
+    "id": 249930,
+    "title": "Cindy'S Taco Soup",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "2 lb. lean ground beef",
+      "2 c. chopped onion",
+      "2 Tbsp. cooking oil",
+      "1 (1.25 oz.) pkg. taco mix",
+      "1 (.4 oz.) original Ranch dressing mix",
+      "4 (16 oz.) cans tomatoes, diced",
+      "1 (16 oz.) can pinto beans, undrained",
+      "1 (16 oz.) can kidney beans, undrained",
+      "1 (16 oz.) can whole kernel corn, drained",
+      "1 (4 oz.) can green chilies, drained and chopped",
+      "1/2 tsp. salt"
+    ],
+    "NER": [
+      "lean ground beef",
+      "onion",
+      "cooking oil",
+      "taco mix",
+      "dressing mix",
+      "tomatoes",
+      "pinto beans",
+      "kidney beans",
+      "whole kernel corn",
+      "green chilies",
+      "salt"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=50970"
+  },
+  {
+    "id": 89995,
+    "title": "Italian Pork Chops",
+    "group": "keyword",
+    "keywords_found": [
+      "pork"
+    ],
+    "ingredients": [
+      "4 pork chops (1 1/2-inch thick)",
+      "reduced-calorie Caesar or Italian salad dressing",
+      "Progresso bread crumbs"
+    ],
+    "NER": [
+      "pork chops",
+      "italian salad dressing",
+      "bread crumbs"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=555400"
+  },
+  {
+    "id": 154779,
+    "title": "Chili Beans",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "1 lb. ground beef",
+      "1 medium onion, sliced",
+      "1/2 c. green pepper",
+      "1 qt. tomatoes",
+      "2 c. undrained kidney beans",
+      "8 oz. tomato sauce",
+      "1 tsp. salt",
+      "2 to 2 1/2 tsp. chili powder",
+      "1 1/2 tsp. prepared or dry mustard",
+      "1/8 tsp. garlic powder"
+    ],
+    "NER": [
+      "ground beef",
+      "onion",
+      "green pepper",
+      "tomatoes",
+      "kidney beans",
+      "tomato sauce",
+      "salt",
+      "chili powder",
+      "mustard",
+      "garlic powder"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=540013"
+  },
+  {
+    "id": 229442,
+    "title": "Fried Fish",
+    "group": "keyword",
+    "keywords_found": [
+      "fish"
+    ],
+    "ingredients": [
+      "1 1/2 lb. fish fillets",
+      "1 egg",
+      "2 Tbsp. milk",
+      "12 to 15 saltine crackers"
+    ],
+    "NER": [
+      "fish fillets",
+      "egg",
+      "milk",
+      "crackers"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=843913"
+  },
+  {
+    "id": 215743,
+    "title": "Baked Beans",
+    "group": "keyword",
+    "keywords_found": [
+      "pork",
+      "worcestershire",
+      "bacon"
+    ],
+    "ingredients": [
+      "1 large can pork and beans",
+      "1 medium onion, chopped",
+      "1 tsp. mustard",
+      "1 c. ketchup",
+      "1/2 c. brown sugar",
+      "1 small can mushrooms",
+      "1 1/2 tsp. Worcestershire sauce",
+      "1 1/2 tsp. liquid smoke",
+      "1/2 lb. bacon or ham, cut up"
+    ],
+    "NER": [
+      "pork",
+      "onion",
+      "mustard",
+      "ketchup",
+      "brown sugar",
+      "mushrooms",
+      "worcestershire sauce",
+      "liquid smoke",
+      "bacon"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=231539"
+  },
+  {
+    "id": 138509,
+    "title": "Chicken Tetrazzini",
+    "group": "keyword",
+    "keywords_found": [
+      "broth",
+      "chicken"
+    ],
+    "ingredients": [
+      "8 oz. cooked spaghetti",
+      "1 can cream of mushroom soup",
+      "1 can cream of celery soup",
+      "2 1/2 c. broth or milk",
+      "2 c. chicken",
+      "1/4 c. green pepper",
+      "2 Tbsp. onion",
+      "salt and pepper to taste",
+      "2 c. cheese"
+    ],
+    "NER": [
+      "cream of mushroom soup",
+      "cream of celery soup",
+      "broth",
+      "chicken",
+      "green pepper",
+      "onion",
+      "salt",
+      "cheese"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=460388"
+  },
+  {
+    "id": 249969,
+    "title": "Mustard Short Ribs",
+    "group": "keyword",
+    "keywords_found": [
+      "beef"
+    ],
+    "ingredients": [
+      "4 lb. beef short ribs, cut into pieces",
+      "1/3 c. prepared mustard",
+      "1 Tbsp. sugar",
+      "2 Tbsp. lemon juice",
+      "1 tsp. salt",
+      "1/2 tsp. pepper"
+    ],
+    "NER": [
+      "beef short ribs",
+      "mustard",
+      "sugar",
+      "lemon juice",
+      "salt",
+      "pepper"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=624754"
+  },
+  {
+    "id": 273850,
+    "title": "Chicken Divan",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "3 to 4 chicken breasts",
+      "1 (16 oz.) pkg. broccoli",
+      "1 can cream of mushroom soup",
+      "1 c. Hellmann's mayonnaise",
+      "3/4 c. ReaLemon juice",
+      "1/2 c. milk",
+      "1/2 stick butter",
+      "3/4 c. chopped onion",
+      "1 tsp. garlic powder",
+      "1 1/2 c. shredded Cheddar cheese"
+    ],
+    "NER": [
+      "chicken breasts",
+      "broccoli",
+      "cream of mushroom soup",
+      "mayonnaise",
+      "realemon juice",
+      "milk",
+      "butter",
+      "onion",
+      "garlic powder",
+      "cheddar cheese"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=900055"
+  },
+  {
+    "id": 235312,
+    "title": "Party Chicken",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "beef",
+      "bacon"
+    ],
+    "ingredients": [
+      "chicken breasts",
+      "1 jar dried beef",
+      "strip uncooked bacon",
+      "1 can cream of mushroom soup",
+      "8 oz. sour cream"
+    ],
+    "NER": [
+      "chicken breasts",
+      "beef",
+      "bacon",
+      "cream of mushroom soup",
+      "sour cream"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=128966"
+  },
+  {
+    "id": 174712,
+    "title": "San Antonio Chicken",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "3 lb. chicken legs",
+      "4 Tbsp. flour",
+      "1 tsp. paprika",
+      "dash of salt",
+      "dash of black pepper",
+      "fresh sage leaves or 1 tsp. dried sage leaves",
+      "2 Tbsp. butter or margarine",
+      "1 medium onion, chopped",
+      "1 c. tomato juice",
+      "2 Tbsp. tomato paste",
+      "fresh sage leaves for garnish (optional)"
+    ],
+    "NER": [
+      "chicken legs",
+      "flour",
+      "paprika",
+      "salt",
+      "black pepper",
+      "sage",
+      "butter",
+      "onion",
+      "tomato juice",
+      "tomato paste",
+      "sage"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1052308"
+  },
+  {
+    "id": 133522,
+    "title": "Potato Soup",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "broth",
+      "bacon"
+    ],
+    "ingredients": [
+      "3 c. diced potatoes",
+      "1/2 c. diced celery",
+      "1/2 c. diced onion",
+      "1/2 c. diced carrots",
+      "1 1/2 c. chicken broth",
+      "2 cloves garlic, crushed",
+      "1/4 tsp. salt",
+      "generous dash of red pepper",
+      "2 c. cream (half and half)",
+      "1 (8 oz.) carton French onion dip",
+      "1 Tbsp. flour",
+      "bacon, cooked crisp"
+    ],
+    "NER": [
+      "potatoes",
+      "celery",
+      "onion",
+      "carrots",
+      "chicken broth",
+      "garlic",
+      "salt",
+      "generous",
+      "cream",
+      "onion",
+      "flour",
+      "bacon"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1047943"
+  },
+  {
+    "id": 234694,
+    "title": "Pumpkin (Squash) Soup",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "bouillon"
+    ],
+    "ingredients": [
+      "1 medium tart apple, peeled, cored, and cubed",
+      "1 large onion, chopped",
+      "4 chicken bouillon cubes",
+      "3 cups water or chicken broth",
+      "2 cups cubed pumpkin",
+      "1 bay leaf",
+      "1 tsp. curry",
+      "1/8 tsp. nutmeg",
+      "salt and pepper to taste",
+      "1/3 cup milk"
+    ],
+    "NER": [
+      "apple",
+      "onion",
+      "chicken bouillon cubes",
+      "water",
+      "pumpkin",
+      "bay leaf",
+      "curry",
+      "nutmeg",
+      "salt",
+      "milk"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=80639"
+  },
+  {
+    "id": 249504,
+    "title": "Special Meat Loaf",
+    "group": "keyword",
+    "keywords_found": [
+      "bacon"
+    ],
+    "ingredients": [
+      "2 1/2 lb. ground chuck",
+      "1 Tbsp. minced onion",
+      "1 Tbsp. minced garlic",
+      "2 eggs",
+      "1/2 pkg. crushed crackers",
+      "9 strips fried bacon (fried crisp)",
+      "1/2 lb. shredded Mozzarella cheese",
+      "1/2 jar spaghetti sauce"
+    ],
+    "NER": [
+      "ground chuck",
+      "onion",
+      "garlic",
+      "eggs",
+      "crackers",
+      "bacon",
+      "mozzarella cheese",
+      "spaghetti sauce"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=231980"
+  },
+  {
+    "id": 157174,
+    "title": "Sarah'S Company Chicken",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken",
+      "beef"
+    ],
+    "ingredients": [
+      "6 chicken breasts, separated into 12 filets",
+      "pepper",
+      "12 strips Sizzlean",
+      "2 cans cream of chicken soup",
+      "1 large pkg. dried beef",
+      "2 c. sour cream",
+      "8 oz. cream cheese",
+      "hot rice"
+    ],
+    "NER": [
+      "chicken breasts",
+      "pepper",
+      "cream of chicken soup",
+      "beef",
+      "sour cream",
+      "cream cheese",
+      "hot rice"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=568960"
+  },
+  {
+    "id": 58252,
+    "title": "Tex-Mex Turkey Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "turkey",
+      "chicken"
+    ],
+    "ingredients": [
+      "4 c. turkey or chicken, cubed",
+      "15 oz. can black beans, rinsed and drained",
+      "1 pkg. corn tortillas",
+      "2 cans cream of chicken soup",
+      "1 c. skim milk",
+      "1/2 c. salsa",
+      "1 c. cheddar cheese, grated"
+    ],
+    "NER": [
+      "turkey",
+      "black beans",
+      "corn tortillas",
+      "cream of chicken soup",
+      "milk",
+      "salsa",
+      "cheddar cheese"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=99265"
+  },
+  {
+    "id": 221220,
+    "title": "Chicken Salad",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "1 large chicken",
+      "1 1/2 c. sweet pickles, chopped",
+      "1 1/2 c. celery, diced",
+      "1/2 to 3/4 c. J.F.G. salad dressing",
+      "1/2 c. vinegar from pickles",
+      "black pepper",
+      "salt to taste",
+      "4 hard-boiled eggs"
+    ],
+    "NER": [
+      "chicken",
+      "sweet pickles",
+      "celery",
+      "j.f.g. salad dressing",
+      "vinegar from pickles",
+      "black pepper",
+      "salt",
+      "eggs"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=389323"
+  },
+  {
+    "id": 143718,
+    "title": "Broccoli-Rice-Cheese Casserole",
+    "group": "keyword",
+    "keywords_found": [
+      "chicken"
+    ],
+    "ingredients": [
+      "1 1/2 to 2 c. (more if desired) cooked rice",
+      "1 pkg. frozen broccoli, cut up",
+      "1 can cream of chicken soup",
+      "1 lb. Velveeta, cut in pieces (more for top)",
+      "1/2 stick oleo",
+      "Italian bread crumbs",
+      "1/2 c. chopped onion",
+      "1 c. chopped celery"
+    ],
+    "NER": [
+      "rice",
+      "frozen broccoli",
+      "cream of chicken soup",
+      "velveeta",
+      "oleo",
+      "italian bread crumbs",
+      "onion",
+      "celery"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=761826"
+  },
+  {
+    "id": 74809,
+    "title": "Webb Stew",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1 lb. hamburg",
+      "5 potatoes, diced",
+      "1 medium onion, diced",
+      "1 can tomato soup",
+      "salt and pepper to taste"
+    ],
+    "NER": [
+      "hamburg",
+      "potatoes",
+      "onion",
+      "tomato soup",
+      "salt"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=429252"
+  },
+  {
+    "id": 156834,
+    "title": "Cranberry Salad",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "12 oz. cranberries",
+      "1 apple",
+      "1 orange",
+      "1/2 c. crushed nuts",
+      "sugar to taste",
+      "1 large pkg. Jell-O (strawberry, cherry or raspberry)"
+    ],
+    "NER": [
+      "cranberries",
+      "apple",
+      "orange",
+      "nuts",
+      "sugar",
+      "jell-o"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=839362"
+  },
+  {
+    "id": 57927,
+    "title": "Boiled Custard(My Grandmother'S Recipe)  ",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1 qt. milk",
+      "1 large can milk",
+      "10 eggs, separated",
+      "3/4 c. sugar",
+      "1/4 tsp. salt",
+      "4 Tbsp. cornstarch",
+      "1 tsp. vanilla"
+    ],
+    "NER": [
+      "milk",
+      "milk",
+      "eggs",
+      "sugar",
+      "salt",
+      "cornstarch",
+      "vanilla"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=858436"
+  },
+  {
+    "id": 40105,
+    "title": "Spinach Momma'S Way",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1 (10 oz.) pkg. frozen chopped spinach",
+      "1/2 c. chopped onion",
+      "1 c. grated Monterey Jack cheese",
+      "1 c. sliced mushrooms"
+    ],
+    "NER": [
+      "spinach",
+      "onion",
+      "grated monterey",
+      "mushrooms"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=658116"
+  },
+  {
+    "id": 10214,
+    "title": "Baked Acorn Squash",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "acorn squash",
+      "melted butter",
+      "1 Tbsp. brown sugar",
+      "1 tsp. sherry wine"
+    ],
+    "NER": [
+      "acorn squash",
+      "butter",
+      "brown sugar",
+      "sherry wine"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=226343"
+  },
+  {
+    "id": 155960,
+    "title": "Caramel-Chocolate Pecan Pie",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1 c. pecan pieces",
+      "1 (9-inch) unbaked pastry shell",
+      "1 c. semi-sweet chocolate pieces",
+      "1/2 c. caramel ice cream topping",
+      "8 oz. softened cream cheese",
+      "8 oz. low-fat sour cream",
+      "1/2 c. sugar",
+      "3 eggs",
+      "unsweetened cocoa powder",
+      "1 tsp. vanilla"
+    ],
+    "NER": [
+      "pecan",
+      "pastry shell",
+      "semi-sweet chocolate pieces",
+      "caramel ice cream topping",
+      "cream cheese",
+      "low-fat sour cream",
+      "sugar",
+      "eggs",
+      "cocoa powder",
+      "vanilla"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=569515"
+  },
+  {
+    "id": 115102,
+    "title": "Corn Bread Casserole",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "2 lb. hamburger",
+      "1 c. chopped onions",
+      "1/3 c. barbecue sauce",
+      "1 can tomatoes",
+      "1 can pinto beans",
+      "2 Tbsp. sugar",
+      "1 pkg. Martha White corn meal mix"
+    ],
+    "NER": [
+      "hamburger",
+      "onions",
+      "barbecue sauce",
+      "tomatoes",
+      "pinto beans",
+      "sugar"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1056591"
+  },
+  {
+    "id": 202661,
+    "title": "Pass The Mustard Salad Dressing",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1/4 c. wine vinegar",
+      "1/4 c. prepared mustard",
+      "2 tsp. coarse ground black pepper",
+      "1 tsp. garlic powder",
+      "1/4 c. honey",
+      "3 Tbsp. sugar",
+      "1/2 tsp. salt",
+      "1 - 1/4 c. oil"
+    ],
+    "NER": [
+      "wine vinegar",
+      "prepared mustard",
+      "coarse ground black pepper",
+      "garlic powder",
+      "honey",
+      "sugar",
+      "salt",
+      "oil"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=20430"
+  },
+  {
+    "id": 194920,
+    "title": "Oatmeal Fudge Cookies",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1 stick margarine or butter",
+      "1/2 c. milk",
+      "4 Tbsp. cocoa",
+      "2 c. sugar",
+      "1/2 c. peanut butter",
+      "3 c. quick cooking oats"
+    ],
+    "NER": [
+      "margarine",
+      "milk",
+      "cocoa",
+      "sugar",
+      "peanut butter",
+      "cooking oats"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1085150"
+  },
+  {
+    "id": 244050,
+    "title": "Pecan Pie Bars",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1 pkg. yellow cake mix (reserve 2/3 c.)",
+      "1/2 c. melted oleo",
+      "1 egg",
+      "2/3 c. reserved cake mix",
+      "2/3 c. brown sugar",
+      "3 eggs",
+      "1 tsp. vanilla",
+      "1 c. white corn syrup"
+    ],
+    "NER": [
+      "yellow cake",
+      "oleo",
+      "egg",
+      "reserved cake",
+      "brown sugar",
+      "eggs",
+      "vanilla",
+      "white corn syrup"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=295391"
+  },
+  {
+    "id": 187504,
+    "title": "Forgotten Cookies",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1/8 tsp. salt",
+      "2 egg whites",
+      "2/3 c. sugar",
+      "1 c. nuts",
+      "1 c. chocolate chips or substitute Chinese noodles, Spanish peanuts, etc."
+    ],
+    "NER": [
+      "salt",
+      "egg whites",
+      "sugar",
+      "nuts",
+      "chocolate chips"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=279291"
+  },
+  {
+    "id": 273267,
+    "title": "Hot Buttered Lemonade(Antifreeze For Cold Winter Days)  ",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "4 1/2 c. boiling water",
+      "3/4 c. sugar",
+      "3/4 c. lemon juice",
+      "1 1/2 tsp. grated lemon peel"
+    ],
+    "NER": [
+      "boiling water",
+      "sugar",
+      "lemon juice"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=629598"
+  },
+  {
+    "id": 143027,
+    "title": "Wheat Muffins",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "2 c. flour",
+      "1 1/2 tsp. salt",
+      "6 tsp. baking powder",
+      "2 c. wheat flour",
+      "1/2 c. sugar",
+      "2 eggs",
+      "2 c. milk",
+      "6 tsp. shortening or oleo, melted"
+    ],
+    "NER": [
+      "flour",
+      "salt",
+      "baking powder",
+      "flour",
+      "sugar",
+      "eggs",
+      "milk",
+      "shortening"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=426826"
+  },
+  {
+    "id": 220393,
+    "title": "Cream Cheese Brownies",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1 box Betty Crocker SuperMoist German chocolate cake mix",
+      "1 pkg. cream cheese, softened",
+      "1 egg",
+      "1/2 c. sugar",
+      "1/2 c. milk chocolate chips"
+    ],
+    "NER": [
+      "chocolate cake",
+      "cream cheese",
+      "egg",
+      "sugar",
+      "milk chocolate chips"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=1008393"
+  },
+  {
+    "id": 226972,
+    "title": "Fruit Dip",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "8 oz. cream cheese, softened",
+      "7 oz. Marshmallow Creme",
+      "2 to 3 tsp. fresh orange rind, grated",
+      "dash of ginger to taste"
+    ],
+    "NER": [
+      "cream cheese",
+      "marshmallow creme",
+      "orange rind",
+      "ginger"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=953326"
+  },
+  {
+    "id": 13947,
+    "title": "Pumpkin Bread",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "3 1/2 c. flour",
+      "2 tsp. soda",
+      "1/2 tsp. baking powder",
+      "1 1/2 tsp. salt",
+      "2 tsp. pumpkin pie seasoning",
+      "3 1/2 c. sugar",
+      "1 c. vegetable oil",
+      "4 eggs",
+      "2 c. pumpkin"
+    ],
+    "NER": [
+      "flour",
+      "soda",
+      "baking powder",
+      "salt",
+      "pumpkin pie seasoning",
+      "sugar",
+      "vegetable oil",
+      "eggs",
+      "pumpkin"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=365379"
+  },
+  {
+    "id": 112189,
+    "title": "Peanut Butter Thumbprints",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1/2 c. all-vegetable shortening",
+      "3/4 c. creamy peanut butter",
+      "1 1/4 c. firmly packed light brown sugar",
+      "3 Tbsp. milk",
+      "1 Tbsp. vanilla",
+      "1 egg",
+      "1 3/4 c. all-purpose flour",
+      "3/4 tsp. salt",
+      "3/4 tsp. baking soda",
+      "1/2 c. strawberry jam"
+    ],
+    "NER": [
+      "all-vegetable shortening",
+      "peanut butter",
+      "brown sugar",
+      "milk",
+      "vanilla",
+      "egg",
+      "flour",
+      "salt",
+      "baking soda",
+      "strawberry jam"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=520813"
+  },
+  {
+    "id": 251078,
+    "title": "Souper Gravy",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1 can condensed cream of mushroom soup *",
+      "1/4 to 1/3 c. water",
+      "2 to 4 Tbsp. drippings"
+    ],
+    "NER": [
+      "condensed cream",
+      "water",
+      "drippings"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=941938"
+  },
+  {
+    "id": 203223,
+    "title": "Vitamin Salad",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "2 pkg. strawberry Jell-O",
+      "2 c. hot water",
+      "1 1/2 c. cold water",
+      "4 Tbsp. lemon juice",
+      "4 sliced bananas",
+      "1 c. grated carrots",
+      "1 c. celery, cut fine",
+      "1 c. crushed pineapple, drained"
+    ],
+    "NER": [
+      "strawberry jell-o",
+      "water",
+      "cold water",
+      "lemon juice",
+      "bananas",
+      "carrots",
+      "celery",
+      "pineapple"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=672365"
+  },
+  {
+    "id": 276466,
+    "title": "Cranberry Salad",
+    "group": "control",
+    "keywords_found": [],
+    "ingredients": [
+      "1 can whole cranberries",
+      "1 can crushed pineapple",
+      "1 1/2 c. celery, diced",
+      "2 to 3 c. apples, diced",
+      "1 c. nuts (optional)",
+      "1 large box dark cherry jello",
+      "2 c. hot water",
+      "1 1/3 c. cold water"
+    ],
+    "NER": [
+      "cranberries",
+      "pineapple",
+      "celery",
+      "apples",
+      "nuts",
+      "cherry jello",
+      "water",
+      "cold water"
+    ],
+    "link": "www.cookbooks.com/Recipe-Details.aspx?id=595032"
+  }
+]
