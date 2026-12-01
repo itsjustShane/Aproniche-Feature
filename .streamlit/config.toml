@@ -1,0 +1,26 @@
+# Streamlit theme for the Aproniche demo app ("fresh & natural" palette).
+# Streamlit reads this file automatically when you run `streamlit run app\app.py`
+# from the project folder. Colors:
+#   deep green  #2F6B3B  (primary: buttons, links, highlights)
+#   sage        #E3ECDD  (sidebar and secondary panels)
+#   warm cream  #FBF8F1  (page background)
+#   tomato red  #D64933  (non-vegetarian warnings; used in app.py)
+#   charcoal    #1E2B22  (text)
+
+[theme]
+base = "light"
+primaryColor = "#2F6B3B"
+backgroundColor = "#FBF8F1"
+secondaryBackgroundColor = "#EEF3EA"
+textColor = "#1E2B22"
+borderColor = "#D5DECF"
+linkColor = "#2F6B3B"
+font = "sans-serif"
+baseRadius = "medium"
+
+[theme.sidebar]
+backgroundColor = "#E3ECDD"
+secondaryBackgroundColor = "#F4F8F1"
+
+[browser]
+gatherUsageStats = false

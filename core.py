@@ -878,6 +878,22 @@ def explain(ingredient_individual) -> str:
     return " → ".join(steps)
 
 
+def uses_hidden_fact(ingredient_individual) -> bool:
+    """
+    In plain English: is this ingredient non-vegetarian because of one of OUR
+    hidden-ingredient facts (something FoodOn's family tree alone would miss)?
+    We can tell from its explanation chain: "contains ..." or "listed as
+    non-vegetarian" steps come from hidden_ingredients.csv.
+
+    Example: uses_hidden_fact(chicken_broth) -> True
+             uses_hidden_fact(bacon)         -> False  (FoodOn's tree already says meat)
+    """
+    if not is_non_vegetarian(ingredient_individual):
+        return False
+    chain = explain(ingredient_individual)
+    return "→ contains " in chain or "listed as non-vegetarian" in chain
+
+
 def read_links() -> dict:
     """
     In plain English: reads data/links.csv into a dict from each recipe

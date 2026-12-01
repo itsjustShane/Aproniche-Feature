@@ -14,18 +14,18 @@
 
 **Before class:** activate `.venv` and run `streamlit run app\app.py`. The first load takes about 10 seconds (the reasoner runs once). Keep notebook 06 open in a second tab as a backup.
 
-1. **Chicken Cacciatore (⭐ first in the dropdown): obvious meat.**
-   - Point out 🔴 *chicken* with its FoodOn class, and the red "Not vegetarian" badge.
+1. **Chicken Cacciatore (⭐ first in the results): obvious meat.**
+   - Point out the red *Not vegetarian* badge and the 🔴 *chicken* row with its FoodOn class.
    - Open **Why?**: `chicken meat food product → is a poultry meat food product → non-vegetarian`. *"The reasoner worked this out from FoodOn's family tree."*
-   - Click **Make it vegetarian**: chicken → **firm tofu**, 1:1 by weight, green badge.
-2. **Broccoli Chowder: the hidden ingredient (the key slide).**
-   - Nothing in the list *says* meat. Point at 🔴 *chicken broth*.
+   - Click **Make it vegetarian**: Original and Vegetarian version appear side by side, chicken → **firm tofu** (1:1 by weight), then the green *verified* banner.
+2. **Broccoli Chowder: the hidden ingredient (the key slide).** Type **chowder** in the sidebar's *Recipe title* box (press Enter), or flip on *Only recipes with a hidden ingredient* to show the filter.
+   - Note the orange **Hidden ingredient** badge. Nothing in the list *says* meat; point at 🔴 *chicken broth*.
    - **Why?**: `chicken broth → contains chicken meat food product → is a poultry meat food product → non-vegetarian`.
    - *"FoodOn files chicken broth under 'soup'. It doesn't know it contains chicken. That 'contains' fact is ours. This layer of hidden-ingredient facts is the project's main contribution."*
    - Click: chicken broth → **vegetable broth**, which the reasoner verified (it linked to FoodOn's *vegetable stock*).
 3. **Crazy Cheese Straws: the control.**
    - Parmesan and egg are 🟢. *"They're animal products, but vegetarian. The definition points at meat roots, not 'animal food product'."* (Be ready for the rennet question; see Q&A.)
-4. **(Optional) any recipe with ⚪.** Pick one marked "unknown". *"It found nothing non-vegetarian, but couldn't identify an ingredient, so it won't promise. That's the open-world assumption."*
+4. **(Optional) search by ingredient.** Type **worcestershire** in *Contains ingredient* to show 11 recipes with the anchovy-containing sauce, or set the *Verdict* filter to **Unknown**. *"It found nothing non-vegetarian, but couldn't identify an ingredient, so it won't promise. That's the open-world assumption."*
 5. **(Optional, notebook 05)** Show the ❌ REJECTED cell: the planted *chicken bouillon cube* plus Gemini's own *cream of celery soup* suggestion, both rejected by the reasoner.
 
 ---

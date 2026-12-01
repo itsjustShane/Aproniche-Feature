@@ -32,6 +32,7 @@ It is a standalone prototype of a feature that will later go into the larger Apr
 | 8 Gemini-suggested hidden facts approved by Shane (cream of chicken soup, hamburger sandwich, ...); "cream soup" left out | Without them, e.g. recipes with cream of chicken soup were called vegetarian. "cream soup" was too broad: it would also have covered cream of mushroom soup. |
 | Notebook 04 prints how many kinds of food each hidden fact reaches | A fact on a broad class applies to everything beneath it, so broad rows must stand out |
 | `st.cache_resource` is applied as a function call, not with `@` decorator syntax | The style rules forbid decorators; the behaviour is identical |
+| The app has a custom theme, logo, search and filters | Shane's request after milestone 4 (the original spec ruled out styling work) |
 | Linker: `config.SEARCH_SYNONYMS` (e.g. broth → stock, seitan → wheat gluten) and a "fair turn" shortlist | FoodOn says "vegetable stock", never "vegetable broth", so good substitutes couldn't be verified; the fair turn stops one common word ("smoked") crowding out the key word ("paprika") |
 | Cached link answers are reused only if the shortlist is the same | If the shortlist changes, it's a different question for Gemini |
 
@@ -104,7 +105,13 @@ Notebooks 04–07 take about 1–2 minutes each once the Gemini caches are fille
 streamlit run app\app.py
 ```
 
-Your browser opens at http://localhost:8501. The first load takes about 10 seconds while the reasoner runs; after that, every click is instant. Pick a recipe (the three ⭐ showcases are first), check the 🟢/🔴/⚪ labels, open **Why?**, and click **Make it vegetarian**. Stop it with Ctrl+C in the terminal.
+Your browser opens at http://localhost:8501. The first load takes about 10 seconds while the reasoner runs; after that, every click is instant.
+
+- **Sidebar:** search by recipe title or ingredient (press Enter), filter by verdict, or switch on "Only recipes with a hidden ingredient". The three ⭐ showcases come first in the results. "How it works" explains the pipeline.
+- **Main area:** the recipe card (verdict, hidden-ingredient and showcase badges, a link to the source), the ingredients with 🟢/🔴/⚪ dots and their FoodOn classes, and **Why?** with the reasoner's explanation chains.
+- **Make it vegetarian** shows the original and the vegetarian version side by side, the swap summary and the final verdict. **Reset** hides it again.
+
+Stop it with Ctrl+C in the terminal. The colors (deep green, sage, warm cream, tomato red) live in `.streamlit\config.toml`, and the logo files are in `app\assets\`.
 
 ### Files you can edit by hand
 
@@ -158,7 +165,10 @@ Aproniche-Feature/
 ├── core.py                # shared functions: Gemini, linker, class copier, query-time checks
 ├── notebooks/             # 00-07, run in order
 ├── app/
-│   └── app.py             # Streamlit demo
+│   ├── app.py             # Streamlit demo
+│   └── assets/            # logo.svg and icon.svg
+├── .streamlit/
+│   └── config.toml        # the app's color theme
 ├── data/
 │   ├── raw/               # full_dataset.csv goes here (not committed)
 │   ├── recipes_dev.json   # 50 recipes for building and debugging
