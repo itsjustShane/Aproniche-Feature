@@ -11,3 +11,11 @@ FOODON_03305811,suet (raw),non_vegetarian,,,Suet is raw beef or mutton fat
 FOODON_03315281,gelatin product,non_vegetarian,,,Gelatin is made from animal skin and bones
 FOODON_03309462,broth,non_vegetarian,,,"Unspecified 'broth' is usually meat-based; treated as non-vegetarian to be cautious (Shane's decision, 11/30/26)"
 FOODON_00001668,broth or stock food product,non_vegetarian,,,"Unspecified broth or stock; FoodOn groups it with meat stocks and gravies (vegetable stock is NOT under it); treated as non-vegetarian to be cautious (Shane's decision, 11/30/26)"
+FOODON_03305127,cream of chicken soup,contains,FOODON_00001040,chicken meat food product,"Gemini suggestion approved by Shane (11/30/26): Cream of chicken soup typically contains chicken broth and chicken meat, making it non-vegetarian."
+FOODON_00002068,onion soup food product,contains,FOODON_00001134,bovine meat food product,Gemini suggestion approved by Shane (11/30/26): Commercial prepared onion soup and soup mixes are traditionally prepared using a beef broth or beef stock base.
+FOODON_03310560,cream of celery soup,contains,FOODON_00001040,chicken meat food product,Gemini suggestion approved by Shane (11/30/26): Commercially prepared cream of celery soup standardly contains chicken broth or chicken stock as an ingredient.
+FOODON_03307759,hamburger sandwich,contains,FOODON_00001134,bovine meat food product,Gemini suggestion approved by Shane (11/30/26): A hamburger sandwich by definition features a patty made from ground beef.
+FOODON_03542147,21470 - fresh bulk sausages (efsa foodex2),contains,FOODON_00001038,pork meat food product,"Gemini suggestion approved by Shane (11/30/26): Fresh bulk sausages are typically made from minced meat, most commonly pork."
+FOODON_03307204,stuffing for turkey,contains,FOODON_00001131,poultry meat food product,"Gemini suggestion approved by Shane (11/30/26): Turkey stuffing is traditionally prepared using poultry or turkey stock, broth, or fat."
+FOODON_03315430,dripping from food,non_vegetarian,,,Gemini suggestion approved by Shane (11/30/26): Drippings are animal fat and juices rendered from meat during cooking.
+FOODON_03310702,bread stuffing mix,contains,FOODON_00001040,chicken meat food product,Gemini suggestion approved by Shane (11/30/26): boxed bread stuffing mixes usually contain chicken broth

@@ -798,6 +798,12 @@
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03305127">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001728"/>
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_03305129"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#contains"/>
+      <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001040"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream of chicken soup</rdfs:label>
 </owl:Class>
 
@@ -1830,6 +1836,12 @@
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_00002068">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002069"/>
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002335"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#contains"/>
+      <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001134"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">onion soup food product</rdfs:label>
 </owl:Class>
 
@@ -1856,6 +1868,12 @@
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03310560">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002335"/>
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_03305129"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#contains"/>
+      <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001040"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream of celery soup</rdfs:label>
 </owl:Class>
 
@@ -1942,6 +1960,12 @@
 
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03307759">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001699"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#contains"/>
+      <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001134"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hamburger sandwich</rdfs:label>
 </owl:Class>
 
@@ -2186,6 +2210,12 @@
 
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03310702">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002351"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#contains"/>
+      <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001040"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bread stuffing mix</rdfs:label>
 </owl:Class>
 
@@ -2566,6 +2596,12 @@
 
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03542147">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_03542144"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#contains"/>
+      <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001038"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21470 - fresh bulk sausages (efsa foodex2)</rdfs:label>
 </owl:Class>
 
@@ -3319,6 +3355,12 @@
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03307204">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001868"/>
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002351"/>
+  <rdfs:subClassOf>
+    <owl:Restriction>
+      <owl:onProperty rdf:resource="#contains"/>
+      <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001131"/>
+    </owl:Restriction>
+  </rdfs:subClassOf>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">stuffing for turkey</rdfs:label>
 </owl:Class>
 
@@ -4120,6 +4162,7 @@
 
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03315430">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_03302001"/>
+  <rdfs:subClassOf rdf:resource="#NonVegetarianIngredient"/>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dripping from food</rdfs:label>
 </owl:Class>
 
@@ -4429,6 +4472,62 @@
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">artichoke heart</rdfs:label>
 </owl:Class>
 
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_00005747">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001775"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream (liquid)</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03302330">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00005747"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream (pasteurized)</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03310795">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_03302330"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">heavy cream</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_00004634">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00004633"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">brown lentil (cooked)</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_00004518">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002889"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">black turtle bean (canned)</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03400927">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_03400874"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">50180000 - bread/bakery products (gs1 gpc)</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03400936">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_03400927"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">50182100 - biscuits/cookies (gs1 gpc)</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03400942">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_03400936"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10000166 - dried breads (shelf stable) (gs1 gpc)</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_00001709">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001093"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cereal food product</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_00001759">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001189"/>
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001709"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">common oat cereal food product</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03307110">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001759"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rolled oats</rdfs:label>
+</owl:Class>
+
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_00001209">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001264"/>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pulse food product</rdfs:label>
@@ -4479,11 +4578,6 @@
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">jackfruit (canned)</rdfs:label>
 </owl:Class>
 
-<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_00004634">
-  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00004633"/>
-  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">brown lentil (cooked)</rdfs:label>
-</owl:Class>
-
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_00002369">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001144"/>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">yeast food product</rdfs:label>
@@ -4528,6 +4622,11 @@
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03306832">
   <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00003141"/>
   <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">heart of palm (canned)</rdfs:label>
+</owl:Class>
+
+<owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03301754">
+  <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001185"/>
+  <rdfs:label rdf:datatype="http://www.w3.org/2001/XMLSchema#string">wild rice food product</rdfs:label>
 </owl:Class>
 
 <owl:Class rdf:about="http://purl.obolibrary.org/obo/FOODON_03303514">
@@ -4597,8 +4696,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_00002340">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002340"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cold water</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">water</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cold water</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_02010012">
@@ -4622,9 +4721,9 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_03301453">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03301453"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">tomatoes</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fresh tomatoes</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">tomato</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">tomatoes</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sun-dried tomatoes</ingredient_name>
 </owl:NamedIndividual>
 
@@ -4644,8 +4743,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_00001274">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001274"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">egg</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">eggs</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">egg</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00001061">
@@ -4659,6 +4758,7 @@
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002069"/>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">onions</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">caramelized onions</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00001895">
@@ -4672,8 +4772,8 @@
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001935"/>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">green pepper</ingredient_name>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">green bell pepper</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">green peppers</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">green bell pepper</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00001282">
@@ -4710,8 +4810,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_03305127">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03305127"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream of chicken</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream of chicken soup</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream of chicken</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03310351">
@@ -4723,22 +4823,22 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_03301889">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03301889"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream cheese</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">light cream cheese</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream cheese</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03301440">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03301440"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mayo</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mayonnaise</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mayo</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03305428">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03305428"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">realemon juice</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lemon juice</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">realemon juice</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03305128">
@@ -4770,8 +4870,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_00002434">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002434"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mushrooms</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fresh mushrooms</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mushrooms</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03303004">
@@ -4803,8 +4903,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_03302458">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03302458"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cheddar cheese</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cheddar</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cheddar cheese</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00003459">
@@ -4852,8 +4952,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_03301460">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03301460"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">catsup</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ketchup</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">catsup</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00001666">
@@ -4866,22 +4966,22 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_03301826">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03301826"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">spanish olive oil</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">olive oil</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">spanish olive oil</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03544109">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03544109"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">barbecue sauce</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">steak sauce</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">barbecue sauce</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00001038">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00001038"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lean pork</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pork</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lean pork</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00002239">
@@ -4992,6 +5092,7 @@
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002711"/>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oyster soup crackers</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">crackers</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">crushed crackers</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03301364">
@@ -5028,8 +5129,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_00003802">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00003802"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bay leaves</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bay leaf</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bay leaves</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03311003">
@@ -5071,8 +5172,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_00003699">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00003699"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pecan</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pecans</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pecan</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00002073">
@@ -5084,9 +5185,9 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_00002191">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002191"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">red bell peppers</ingredient_name>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">red bell pepper</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">red pepper</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">red bell pepper</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">red bell peppers</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03307846">
@@ -5219,8 +5320,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_00002084">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002084"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fresh parsley</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">parsley</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fresh parsley</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03000480">
@@ -5233,6 +5334,7 @@
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03310702"/>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">stuffing mix</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">vegetarian herb stuffing mix</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00002320">
@@ -5526,8 +5628,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_00005804">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00005804"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">puffy pastry</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pastry</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">puffy pastry</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00002667">
@@ -5593,8 +5695,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_00002071">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00002071"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">orange sections</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">orange</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">orange sections</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03301313">
@@ -5738,8 +5840,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_03309779">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03309779"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">red kidney beans</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">red kidney</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">red kidney beans</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_00002922">
@@ -5969,8 +6071,8 @@
 <owl:NamedIndividual rdf:about="#ing_FOODON_03310760">
   <rdf:type rdf:resource="#Ingredient"/>
   <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03310760"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sherry</ingredient_name>
   <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sherry wine</ingredient_name>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sherry</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#ing_FOODON_03317387">
@@ -8305,6 +8407,26 @@
   <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Holds its shape well when grilled or sautéed without melting.</note>
 </owl:NamedIndividual>
 
+<owl:NamedIndividual rdf:about="#sub_FOODON_03305127_1">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03305127"/>
+  <replaced_by rdf:resource="#ing_FOODON_03305128"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream of mushroom soup</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">liquid base</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Provides a similar rich texture and deep savory flavor in casseroles.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03305127_3">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03305127"/>
+  <replaced_by rdf:resource="#ing_FOODON_03302515"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sour cream</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">binder/gelling</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adds richness and body, though you may want to add extra poultry seasoning or herbs for flavor.</note>
+</owl:NamedIndividual>
+
 <owl:NamedIndividual rdf:about="#sub_FOODON_03305003_1">
   <rdf:type rdf:resource="#Substitution"/>
   <replaces rdf:resource="#ing_FOODON_03305003"/>
@@ -8531,6 +8653,104 @@
   <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thinly slice and pre-roast with oil and chili flakes to replicate the savory bite of pepperoni.</note>
 </owl:NamedIndividual>
 
+<owl:NamedIndividual rdf:about="#sub_FOODON_00002068_1">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_00002068"/>
+  <replaced_by rdf:resource="#ing_FOODON_03315835"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">vegetable broth</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">liquid base</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Combine with sautéed onions to closely replicate the savory depth of canned onion soup.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_00002068_2">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_00002068"/>
+  <replaced_by rdf:resource="#ing_FOODON_00002069"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">caramelized onions</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1/2 cup per 1 cup condensed soup called for</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">umami/seasoning</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Delivers concentrated sweet and savory onion flavor when simmered with liquid.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03310560_1">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03310560"/>
+  <replaced_by rdf:resource="#ing_FOODON_03305128"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cream of mushroom soup</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">liquid base</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Provides the same condensed consistency and rich body with an earthy, savory flavor.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03310560_2">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03310560"/>
+  <replaced_by rdf:resource="#ing_FOODON_03310795"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">heavy cream</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4 cup per 10.5 oz can</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">liquid base</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Delivers rich creaminess, though seasoning with celery salt will help replicate the original flavor.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ing_FOODON_03310795">
+  <rdf:type rdf:resource="#Ingredient"/>
+  <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03310795"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">heavy cream</ingredient_name>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03310560_3">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03310560"/>
+  <replaced_by rdf:resource="#ing_FOODON_03302515"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sour cream</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">binder/gelling</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Creates a thick, creamy binder in baked casseroles while contributing a pleasant, mild tang.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03307759_1">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03307759"/>
+  <replaced_by rdf:resource="#ing_FOODON_03311469"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">textured vegetable protein</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume (rehydrated)</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">protein</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rehydrate in warm vegetable broth before cooking to replicate the chewy texture of ground meat.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03307759_2">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03307759"/>
+  <replaced_by rdf:resource="#ing_FOODON_00004634"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cooked brown lentils</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by weight</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">protein</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">They hold their shape well in sauces and chili while providing a rich, earthy flavor.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ing_FOODON_00004634">
+  <rdf:type rdf:resource="#Ingredient"/>
+  <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00004634"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cooked brown lentils</ingredient_name>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03307759_3">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03307759"/>
+  <replaced_by rdf:resource="#ing_FOODON_00004518"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">canned black beans</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by weight</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">protein</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rinse, drain, and lightly mash them to achieve a cohesive texture for patties or fillings.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ing_FOODON_00004518">
+  <rdf:type rdf:resource="#Ingredient"/>
+  <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00004518"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">canned black beans</ingredient_name>
+</owl:NamedIndividual>
+
 <owl:NamedIndividual rdf:about="#sub_FOODON_02000425_1">
   <rdf:type rdf:resource="#Substitution"/>
   <replaces rdf:resource="#ing_FOODON_02000425"/>
@@ -8559,6 +8779,48 @@
   <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by weight (finely chopped)</ratio>
   <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">umami/seasoning</role>
   <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Finely mince and cook down to recreate the rich savory flavor and texture.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03310702_1">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03310702"/>
+  <replaced_by rdf:resource="#ing_FOODON_03400942"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dried bread cubes</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">binder/gelling</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Add dried sage, thyme, garlic powder, and salt to replicate the pre-packaged savory seasoning.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ing_FOODON_03400942">
+  <rdf:type rdf:resource="#Ingredient"/>
+  <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03400942"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dried bread cubes</ingredient_name>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03310702_2">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03310702"/>
+  <replaced_by rdf:resource="#ing_FOODON_00002711"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">crushed crackers</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">binder/gelling</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Provides a buttery, savory crunch and acts as an effective binder in casseroles or loaves.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03310702_3">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03310702"/>
+  <replaced_by rdf:resource="#ing_FOODON_03307110"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rolled oats</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3/4 cup per 1 cup stuffing mix</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">binder/gelling</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Works best as a binding agent in baked loaves or patties, absorbing extra liquid as it cooks.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ing_FOODON_03307110">
+  <rdf:type rdf:resource="#Ingredient"/>
+  <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03307110"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rolled oats</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#sub_FOODON_00002320_1">
@@ -8709,12 +8971,6 @@
   <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cook until tender but still firm to retain a meat-like bite in sauces and fillings.</note>
 </owl:NamedIndividual>
 
-<owl:NamedIndividual rdf:about="#ing_FOODON_00004634">
-  <rdf:type rdf:resource="#Ingredient"/>
-  <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_00004634"/>
-  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cooked brown lentils</ingredient_name>
-</owl:NamedIndividual>
-
 <owl:NamedIndividual rdf:about="#sub_FOODON_00002930_3">
   <rdf:type rdf:resource="#Substitution"/>
   <replaces rdf:resource="#ing_FOODON_00002930"/>
@@ -8753,6 +9009,36 @@
   <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by weight</ratio>
   <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">protein</role>
   <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Keep caps whole to serve as the main hearty centerpiece in traditional braised recipes like osso buco.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03542147_1">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03542147"/>
+  <replaced_by rdf:resource="#ing_FOODON_03304999"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">tempeh</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by weight</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">protein</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crumble finely and sauté with fennel seeds, sage, and garlic to match the texture and flavor profile of cooked sausage.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03542147_2">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03542147"/>
+  <replaced_by rdf:resource="#ing_FOODON_03311469"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">textured vegetable protein</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume (rehydrated)</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">protein</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rehydrate in warm broth or water before cooking, then season heavily with traditional sausage herbs like sage and red pepper flakes.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03542147_3">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03542147"/>
+  <replaced_by rdf:resource="#ing_FOODON_00003463"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cremini mushrooms</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.5:1 by weight</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">umami/seasoning</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Finely chop and brown thoroughly in oil with Italian sausage spices to replicate the savory richness and bite of crumbled meat.</note>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#sub_FOODON_03310591_1">
@@ -9024,6 +9310,22 @@
   <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by weight</ratio>
   <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">protein</role>
   <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Press well to remove excess moisture and cube before sautéing or adding to sauce.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03307204_2">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03307204"/>
+  <replaced_by rdf:resource="#ing_FOODON_03301754"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cooked wild rice blend</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">other</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Provides a hearty, nutty base with excellent absorbency for pan juices and herbs.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#ing_FOODON_03301754">
+  <rdf:type rdf:resource="#Ingredient"/>
+  <rdf:type rdf:resource="http://purl.obolibrary.org/obo/FOODON_03301754"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cooked wild rice blend</ingredient_name>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#sub_FOODON_00005591_1">
@@ -9455,6 +9757,26 @@
   <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by weight</ratio>
   <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">protein</role>
   <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Freeze, thaw, and squeeze out excess moisture before crumbling to get a meat-like texture.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03315430_1">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03315430"/>
+  <replaced_by rdf:resource="#ing_FOODON_03310351"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">butter</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fat</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Browning the butter slightly provides a rich, nutty flavor similar to roasted meat juices.</note>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#sub_FOODON_03315430_2">
+  <rdf:type rdf:resource="#Substitution"/>
+  <replaces rdf:resource="#ing_FOODON_03315430"/>
+  <replaced_by rdf:resource="#ing_FOODON_03315835"/>
+  <ingredient_name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">vegetable broth</ingredient_name>
+  <ratio rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1:1 by volume</ratio>
+  <role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">liquid base</role>
+  <note rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Use a rich or dark vegetable stock to mimic the body and color in gravies.</note>
 </owl:NamedIndividual>
 
 <owl:NamedIndividual rdf:about="#sub_FOODON_00001589_1">

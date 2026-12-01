@@ -1,9 +1,6 @@
 foodon_id,label,fact_type,target_id,target_label,source_note
-FOODON_03305127,cream of chicken soup,contains,FOODON_00001040,chicken meat food product,"Gemini suggestion: Cream of chicken soup typically contains chicken broth and chicken meat, making it non-vegetarian."
-FOODON_00002068,onion soup food product,contains,FOODON_00001134,bovine meat food product,Gemini suggestion: Commercial prepared onion soup and soup mixes are traditionally prepared using a beef broth or beef stock base.
-FOODON_03310560,cream of celery soup,contains,FOODON_00001040,chicken meat food product,Gemini suggestion: Commercially prepared cream of celery soup standardly contains chicken broth or chicken stock as an ingredient.
-FOODON_03307759,hamburger sandwich,contains,FOODON_00001134,bovine meat food product,Gemini suggestion: A hamburger sandwich by definition features a patty made from ground beef.
-FOODON_03542147,21470 - fresh bulk sausages (efsa foodex2),contains,FOODON_00001038,pork meat food product,"Gemini suggestion: Fresh bulk sausages are typically made from minced meat, most commonly pork."
-FOODON_03307204,stuffing for turkey,contains,FOODON_00001131,poultry meat food product,"Gemini suggestion: Turkey stuffing is traditionally prepared using poultry or turkey stock, broth, or fat."
-FOODON_03305129,cream soup,contains,FOODON_00001040,chicken meat food product,Gemini suggestion: Commercially prepared cream soups typically use a base of chicken stock or chicken broth.
-FOODON_03315430,dripping from food,non_vegetarian,,,Gemini suggestion: Drippings are animal fat and juices rendered from meat during cooking.
+FOODON_03544109,41090 - barbecue or steak sauces (efsa foodex2),contains,FOODON_00001589,anchovy food product,Gemini suggestion: Steak sauces frequently contain anchovies or Worcestershire sauce derived from anchovies as a flavoring ingredient.
+FOODON_03302493,"bread stuffing (unprepared, seasoned with herbs)",contains,FOODON_00001040,chicken meat food product,"Gemini suggestion: Commercial prepared and unprepared bread stuffing mixes frequently contain chicken broth, chicken fat, or turkey fat for flavor."
+FOODON_03307145,yellow rice mix,contains,FOODON_00001040,chicken meat food product,"Gemini suggestion: Commercially packaged yellow rice mixes frequently include chicken broth, chicken fat, or chicken bouillon powder for flavoring."
+FOODON_03305129,cream soup,contains,FOODON_00001131,poultry meat food product,Gemini suggestion: Prepared and canned cream soups regularly use chicken stock or poultry broth as a foundational ingredient.
+FOODON_03306648,curry (dish),contains,FOODON_00001040,chicken meat food product,"Gemini suggestion: Standard prepared curry dishes typically contain meat such as chicken, lamb, or beef broth unless explicitly designated as vegetarian."

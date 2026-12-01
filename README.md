@@ -16,7 +16,9 @@ It is a standalone prototype of a feature that will later go into the larger Apr
 | 1 | Skeleton, `config.py`, notebooks 00 (setup check) and 01 (explore FoodOn) | ✅ done |
 | 2 | Notebooks 02 (recipe sample) and 03 (ingredient linking) | ✅ done (93.3% of ingredient occurrences linked) |
 | 3 | Notebooks 04–06, `core.py`, hidden-ingredient facts | ✅ done (all test cases pass; bad substitute rejected; 3 showcases work) |
-| 4 | Notebook 07 (evaluation), Streamlit app, `HOW_IT_WORKS.md`, `PRESENTATION_NOTES.md` | not started |
+| 4 | Notebook 07 (evaluation), Streamlit app, `HOW_IT_WORKS.md`, `PRESENTATION_NOTES.md` | ✅ done; review-based metrics wait for the 3 review CSVs |
+
+**Start here:** [HOW_IT_WORKS.md](HOW_IT_WORKS.md) (plain-English explainer, glossary, design decisions) and [PRESENTATION_NOTES.md](PRESENTATION_NOTES.md) (pitch, demo script, results, Q&A).
 
 ### Changes from the build spec (and why)
 
@@ -27,6 +29,9 @@ It is a standalone prototype of a feature that will later go into the larger Apr
 | 3 extra meat roots: *piece of animal*, *piece(s) of animal*, *animal* | FoodOn files butcher's cuts (beef tenderloin, pork roast), animal pieces (crab meat, ground turkey) and "turkey" outside the spec's 4 roots; without these they counted as vegetarian. No egg, dairy or honey class is under them. |
 | SPARQL uses `?x a/rdfs:subClassOf* ex:NonVegetarianIngredient` instead of `?x a ex:NonVegetarianIngredient` | In owlready2, `a` only matches *direct* types, so the spec's query missed ordinary meat (e.g. chicken) and only caught hidden-ingredient items. Notebook 06 demonstrates this and cross-checks all 150 recipes. |
 | Two extra hidden facts: generic *broth* and *broth or stock food product* are non-vegetarian | Shane's decision to treat unspecified broth cautiously (vegetable stock is not affected) |
+| 8 Gemini-suggested hidden facts approved by Shane (cream of chicken soup, hamburger sandwich, ...); "cream soup" left out | Without them, e.g. recipes with cream of chicken soup were called vegetarian. "cream soup" was too broad: it would also have covered cream of mushroom soup. |
+| Notebook 04 prints how many kinds of food each hidden fact reaches | A fact on a broad class applies to everything beneath it, so broad rows must stand out |
+| `st.cache_resource` is applied as a function call, not with `@` decorator syntax | The style rules forbid decorators; the behaviour is identical |
 | Linker: `config.SEARCH_SYNONYMS` (e.g. broth → stock, seitan → wheat gluten) and a "fair turn" shortlist | FoodOn says "vegetable stock", never "vegetable broth", so good substitutes couldn't be verified; the fair turn stops one common word ("smoked") crowding out the key word ("paprika") |
 | Cached link answers are reused only if the shortlist is the same | If the shortlist changes, it's a different question for Gemini |
 
@@ -88,8 +93,18 @@ Run the notebooks **in order**, top to bottom (in VS Code: **Run All**).
 | `notebooks\04_build_project_ontology.ipynb` | Builds our small ontology (FoodOn extract + hidden-ingredient facts + recipes), runs the HermiT reasoner, checks the test cases, saves `ontology\aproniche.owl`; writes Gemini's hidden-fact suggestions for review |
 | `notebooks\05_substitutions.ipynb` | Gemini proposes vegetarian substitutes; each is linked to FoodOn and checked by the reasoner; non-vegetarian ones are rejected (including a planted bad candidate) |
 | `notebooks\06_vegetarianize.ipynb` | End-to-end demo on the three showcase recipes, using the query-time functions in `core.py` |
+| `notebooks\07_evaluation.ipynb` | Compares an LLM-only baseline with our system on the 100 held-out recipes; writes `results\summary.csv`, 3 charts and `violations_review.csv`. Runs before the reviews are filled in (shows "not yet reviewed") |
 
-Notebooks 04–06 take about 1–2 minutes each once the Gemini caches are filled (the committed caches already are).
+Notebooks 04–07 take about 1–2 minutes each once the Gemini caches are filled (the committed caches already are). Notebook 02 takes about 6 minutes. With the committed caches, notebooks 03–07 make **zero** Gemini calls; only notebook 00's one-word connectivity test calls Gemini.
+
+### The demo app
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+streamlit run app\app.py
+```
+
+Your browser opens at http://localhost:8501. The first load takes about 10 seconds while the reasoner runs; after that, every click is instant. Pick a recipe (the three ⭐ showcases are first), check the 🟢/🔴/⚪ labels, open **Why?**, and click **Make it vegetarian**. Stop it with Ctrl+C in the terminal.
 
 ### Files you can edit by hand
 
@@ -99,6 +114,9 @@ Notebooks 04–06 take about 1–2 minutes each once the Gemini caches are fille
 | `data\review\hidden_suggestions.csv` | Gemini's suggested extra facts. Copy any row you agree with into `hidden_ingredients.csv`. Never applied automatically. |
 | `data\review\linking_review.csv` | 50 links to mark correct (y/n), for notebook 07 |
 | `data\review\substitution_review.csv` | 30 substitutions to score 1–5, for notebook 07 |
+| `data\review\violations_review.csv` | Every violation the ontology flagged in the evaluation outputs, plus 20 random unflagged outputs: mark y/n, for notebook 07 |
+
+After filling in the review files, re-run notebook 07 to update `results\summary.csv` and the charts. Review files are never overwritten by re-running a notebook.
 
 To run a notebook from PowerShell instead (with `.venv` activated):
 
@@ -132,12 +150,15 @@ owlready2.JAVA_EXE = r"C:\Program Files\Eclipse Adoptium\jdk-21...\bin\java.exe"
 ```
 Aproniche-Feature/
 ├── README.md              # this file
+├── HOW_IT_WORKS.md        # plain-English explainer, glossary, design decisions
+├── PRESENTATION_NOTES.md  # pitch, demo script, results, likely Q&A
 ├── requirements.txt       # pinned Python packages
 ├── .env.example           # copy to .env and add your Gemini key
 ├── config.py              # every path and setting, in one place
 ├── core.py                # shared functions: Gemini, linker, class copier, query-time checks
 ├── notebooks/             # 00-07, run in order
-├── app/                   # Streamlit demo (milestone 4)
+├── app/
+│   └── app.py             # Streamlit demo
 ├── data/
 │   ├── raw/               # full_dataset.csv goes here (not committed)
 │   ├── recipes_dev.json   # 50 recipes for building and debugging
@@ -149,7 +170,7 @@ Aproniche-Feature/
 ├── ontology/
 │   ├── foodon.owl         # downloaded by notebook 00 (not committed)
 │   └── aproniche.owl      # our small project ontology
-└── results/               # evaluation tables and charts (milestone 4)
+└── results/               # summary.csv and charts from notebook 07
 ```
 
 ## 6. References

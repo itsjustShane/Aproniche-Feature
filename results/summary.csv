@@ -1,0 +1,16 @@
+metric,value,note
+Eval recipes,100,80 with meat keywords + 20 controls
+Original recipes flagged not vegetarian,79.0%,starting point
+LLM-only baseline: auto-flagged violation rate,14.0%,judged by our ontology (biased; see notebook)
+Our system: auto-flagged violation rate,0.0%,judged by our ontology (near 0 by construction)
+LLM-only baseline: confirmed violation rate,not yet reviewed,Shane's confirmation of flagged rows
+Our system: confirmed violation rate,not yet reviewed,Shane's confirmation of flagged rows
+Misses found in random unflagged outputs,not yet reviewed,Shane's spot check
+Hidden-ingredient recipes,30,"broth, Worcestershire, gelatin, ..."
+  baseline violation rate (hidden recipes),46.7%,auto-flagged
+  our violation rate (hidden recipes),0.0%,auto-flagged
+False alarms on 20 controls,2 of 20,controls flagged not vegetarian
+Linking accuracy,not yet reviewed,50 sampled links
+Substitute quality (avg 1-5),not yet reviewed,30 sampled substitutions
+Our system: unknown rate,46.0%,open-world: unidentified ingredient
+Our system: vegetarian after,54.0%,fully verified vegetarian

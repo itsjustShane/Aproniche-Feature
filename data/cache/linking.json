@@ -164,6 +164,31 @@
       "FOODON_03411862"
     ]
   },
+  "amount of oil for browning": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "amount of oil for browning",
+      "reason": "None of the candidate classes represent generic edible cooking oil for human consumption."
+    },
+    "shortlist": [
+      "FOODON_03541194",
+      "FOODON_03541240",
+      "FOODON_03541734",
+      "FOODON_03302707",
+      "FOODON_03450026",
+      "FOODON_03544070",
+      "FOODON_03000592",
+      "FOODON_03000593",
+      "FOODON_03450016",
+      "FOODON_03450017",
+      "FOODON_03543279",
+      "FOODON_03541239",
+      "FOODON_03301474",
+      "FOODON_03306123",
+      "FOODON_03420297"
+    ]
+  },
   "amount of oil for browning meat": {
     "response": {
       "chosen_id": "NONE",
@@ -262,6 +287,31 @@
       "FOODON_03301134",
       "FOODON_00003626",
       "FOODON_00005305"
+    ]
+  },
+  "artichoke hearts": {
+    "response": {
+      "chosen_id": "FOODON_03301188",
+      "confidence": "high",
+      "ingredient": "artichoke hearts",
+      "reason": "FOODON_03301188 is the exact general class for artichoke heart."
+    },
+    "shortlist": [
+      "FOODON_03301188",
+      "FOODON_03310965",
+      "FOODON_03301208",
+      "FOODON_03306086",
+      "FOODON_00003151",
+      "FOODON_00003573",
+      "FOODON_03411466",
+      "FOODON_00004410",
+      "FOODON_03304593",
+      "FOODON_02021148",
+      "FOODON_00003706",
+      "FOODON_00004116",
+      "FOODON_03304771",
+      "FOODON_02021297",
+      "FOODON_00001617"
     ]
   },
   "baby food": {
@@ -1264,6 +1314,31 @@
       "FOODON_00001617"
     ]
   },
+  "canned black beans": {
+    "response": {
+      "chosen_id": "FOODON_00004518",
+      "confidence": "high",
+      "ingredient": "canned black beans",
+      "reason": "FOODON_00004518 represents canned black turtle beans, which is the standard canned black bean used in cooking."
+    },
+    "shortlist": [
+      "FOODON_00004518",
+      "FOODON_03303421",
+      "FOODON_03309936",
+      "FOODON_03311286",
+      "FOODON_00002889",
+      "FOODON_03303700",
+      "FOODON_03302044",
+      "FOODON_03315637",
+      "FOODON_03411588",
+      "FOODON_03302054",
+      "FOODON_00002807",
+      "FOODON_00004519",
+      "FOODON_00005287",
+      "FOODON_03301675",
+      "FOODON_03310782"
+    ]
+  },
   "canned chickpeas": {
     "response": {
       "chosen_id": "FOODON_03315784",
@@ -1405,6 +1480,31 @@
       "FOODON_03306772",
       "FOODON_03302881",
       "FOODON_03315889"
+    ]
+  },
+  "caramelized onions": {
+    "response": {
+      "chosen_id": "FOODON_00002069",
+      "confidence": "medium",
+      "ingredient": "caramelized onions",
+      "reason": "Caramelized onions are a prepared onion item, best matching the general onion food product class as no specific caramelized onion class exists."
+    },
+    "shortlist": [
+      "FOODON_03316347",
+      "FOODON_00002069",
+      "FOODON_00003516",
+      "FOODON_03306529",
+      "FOODON_03316173",
+      "FOODON_03304740",
+      "FOODON_03304821",
+      "FOODON_03301704",
+      "FOODON_03411300",
+      "FOODON_00003714",
+      "FOODON_00003172",
+      "FOODON_00003518",
+      "FOODON_03301845",
+      "FOODON_00003517",
+      "FOODON_00004824"
     ]
   },
   "carrot": {
@@ -1805,6 +1905,31 @@
       "FOODON_03304184",
       "FOODON_03411713",
       "FOODON_03304185"
+    ]
+  },
+  "chickpeas": {
+    "response": {
+      "chosen_id": "FOODON_03306811",
+      "confidence": "high",
+      "ingredient": "chickpeas",
+      "reason": "FOODON_03306811 is the most direct general class for chickpeas."
+    },
+    "shortlist": [
+      "FOODON_03306811",
+      "FOODON_00001199",
+      "FOODON_03000123",
+      "FOODON_03304537",
+      "FOODON_00002918",
+      "FOODON_03601058",
+      "FOODON_00002789",
+      "FOODON_03315784",
+      "FOODON_03315134",
+      "FOODON_00005264",
+      "FOODON_03000206",
+      "FOODON_03401484",
+      "FOODON_03401370",
+      "FOODON_00001896",
+      "FOODON_03541100"
     ]
   },
   "chili beans": {
@@ -2346,6 +2471,31 @@
       "FOODON_03309463"
     ]
   },
+  "cooked wild rice blend": {
+    "response": {
+      "chosen_id": "FOODON_03301754",
+      "confidence": "medium",
+      "ingredient": "cooked wild rice blend",
+      "reason": "FOODON_03301754 is the general food product class for wild rice, preferred over specific preparations per rule 2."
+    },
+    "shortlist": [
+      "FOODON_00005623",
+      "FOODON_00004320",
+      "FOODON_03301754",
+      "FOODON_03411375",
+      "FOODON_03000252",
+      "FOODON_00003889",
+      "FOODON_00004177",
+      "FOODON_03304682",
+      "FOODON_03304068",
+      "FOODON_03000253",
+      "FOODON_03306030",
+      "FOODON_03414245",
+      "FOODON_00004677",
+      "FOODON_03309580",
+      "FOODON_03414247"
+    ]
+  },
   "cooking oats": {
     "response": {
       "chosen_id": "FOODON_00001189",
@@ -2444,6 +2594,31 @@
       "FOODON_03317386",
       "FOODON_03311180",
       "FOODON_00005447"
+    ]
+  },
+  "cornbread stuffing mix": {
+    "response": {
+      "chosen_id": "FOODON_03310702",
+      "confidence": "medium",
+      "ingredient": "cornbread stuffing mix",
+      "reason": "Cornbread stuffing mix is a specific type of bread stuffing mix, making this the closest matching candidate class."
+    },
+    "shortlist": [
+      "FOODON_03303198",
+      "FOODON_03310702",
+      "FOODON_03302343",
+      "FOODON_00001870",
+      "FOODON_03304621",
+      "FOODON_03307204",
+      "FOODON_03311132",
+      "FOODON_03302368",
+      "FOODON_03540173",
+      "FOODON_03302493",
+      "FOODON_03530090",
+      "FOODON_03305786",
+      "FOODON_03317068",
+      "FOODON_03315571",
+      "FOODON_03303776"
     ]
   },
   "cornstarch": {
@@ -2871,6 +3046,31 @@
       "FOODON_03542908"
     ]
   },
+  "crushed crackers": {
+    "response": {
+      "chosen_id": "FOODON_00002711",
+      "confidence": "high",
+      "ingredient": "crushed crackers",
+      "reason": "Cracker is the general food product class matching crushed crackers."
+    },
+    "shortlist": [
+      "FOODON_00002711",
+      "FOODON_03303213",
+      "FOODON_03302871",
+      "FOODON_03309529",
+      "FOODON_03317675",
+      "FOODON_03305648",
+      "FOODON_03317229",
+      "FOODON_03301203",
+      "FOODON_03301487",
+      "FOODON_03306054",
+      "FOODON_03304285",
+      "FOODON_03302571",
+      "FOODON_03306783",
+      "FOODON_03305260",
+      "FOODON_03306785"
+    ]
+  },
   "cucumber": {
     "response": {
       "chosen_id": "FOODON_00003415",
@@ -3044,6 +3244,31 @@
       "FOODON_00004662",
       "FOODON_03000233",
       "FOODON_03401585"
+    ]
+  },
+  "dried bread cubes": {
+    "response": {
+      "chosen_id": "FOODON_03400942",
+      "confidence": "medium",
+      "ingredient": "dried bread cubes",
+      "reason": "Dried bread cubes are a type of shelf-stable dried bread product."
+    },
+    "shortlist": [
+      "FOODON_03400941",
+      "FOODON_03400942",
+      "FOODON_03000288",
+      "FOODON_03312035",
+      "FOODON_00001183",
+      "FOODON_03316445",
+      "FOODON_03301469",
+      "FOODON_03304184",
+      "FOODON_03301432",
+      "FOODON_03304185",
+      "FOODON_03316069",
+      "FOODON_03301431",
+      "FOODON_03309771",
+      "FOODON_03311472",
+      "FOODON_03302708"
     ]
   },
   "drippings": {
@@ -4515,6 +4740,31 @@
       "FOODON_02021148"
     ]
   },
+  "heavy cream": {
+    "response": {
+      "chosen_id": "FOODON_03310795",
+      "confidence": "high",
+      "ingredient": "heavy cream",
+      "reason": "FOODON_03310795 is an exact label match for heavy cream."
+    },
+    "shortlist": [
+      "FOODON_03310795",
+      "FOODON_03420161",
+      "FOODON_00001216",
+      "FOODON_03306778",
+      "FOODON_00004500",
+      "FOODON_03306410",
+      "FOODON_00001948",
+      "FOODON_03400224",
+      "FOODON_03311493",
+      "FOODON_00003200",
+      "FOODON_03303640",
+      "FOODON_03311177",
+      "FOODON_00002846",
+      "FOODON_03305129",
+      "FOODON_03305258"
+    ]
+  },
   "herb stuffing": {
     "response": {
       "chosen_id": "FOODON_03302493",
@@ -4813,6 +5063,25 @@
       "FOODON_03544145",
       "FOODON_03544146",
       "FOODON_03303887"
+    ]
+  },
+  "jackfruit": {
+    "response": {
+      "chosen_id": "FOODON_00003457",
+      "confidence": "high",
+      "ingredient": "jackfruit",
+      "reason": "FOODON_00003457 is the direct label match for the ingredient jackfruit."
+    },
+    "shortlist": [
+      "FOODON_00003457",
+      "FOODON_00003456",
+      "FOODON_03411545",
+      "FOODON_00003087",
+      "FOODON_00003086",
+      "FOODON_03305850",
+      "FOODON_03401716",
+      "FOODON_03541780",
+      "FOODON_03544294"
     ]
   },
   "joes": {
@@ -6811,6 +7080,231 @@
       "FOODON_03307445"
     ]
   },
+  "plant-based beef": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based beef",
+      "reason": "None of the candidate classes represent a plant-based beef substitute."
+    },
+    "shortlist": [
+      "FOODON_03302092",
+      "FOODON_03316626",
+      "FOODON_02000203",
+      "FOODON_03302097",
+      "FOODON_03305350",
+      "FOODON_02020979",
+      "FOODON_03311317",
+      "FOODON_00003301",
+      "FOODON_02020915",
+      "FOODON_03304929",
+      "FOODON_03304779",
+      "FOODON_03311508",
+      "FOODON_03316638",
+      "FOODON_02020911",
+      "FOODON_03302091"
+    ]
+  },
+  "plant-based beef cubes": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based beef cubes",
+      "reason": "None of the candidate classes represent plant-based meat substitutes or beef analogue cubes."
+    },
+    "shortlist": [
+      "FOODON_03301432",
+      "FOODON_03301434",
+      "FOODON_03544075",
+      "FOODON_03302092",
+      "FOODON_03316626",
+      "FOODON_03316445",
+      "FOODON_03301469",
+      "FOODON_02000203",
+      "FOODON_03304184",
+      "FOODON_03302097",
+      "FOODON_03304185",
+      "FOODON_03305350",
+      "FOODON_03301431",
+      "FOODON_02020979",
+      "FOODON_03311472"
+    ]
+  },
+  "plant-based chicken": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based chicken",
+      "reason": "None of the candidate classes represent a plant-based chicken alternative."
+    },
+    "shortlist": [
+      "FOODON_03411457",
+      "FOODON_02020149",
+      "FOODON_00001040",
+      "FOODON_03316061",
+      "FOODON_03305091",
+      "FOODON_03411713",
+      "FOODON_02020223",
+      "FOODON_03307577",
+      "FOODON_02020222",
+      "FOODON_03310822",
+      "FOODON_03310338",
+      "FOODON_02020220",
+      "FOODON_03601018",
+      "FOODON_02020221",
+      "FOODON_03310589"
+    ]
+  },
+  "plant-based chicken breasts": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based chicken breasts",
+      "reason": "None of the candidate classes represent plant-based or vegan meat alternatives; they all refer to actual poultry."
+    },
+    "shortlist": [
+      "FOODON_00002703",
+      "FOODON_03303012",
+      "FOODON_00004308",
+      "FOODON_03311140",
+      "FOODON_02020231",
+      "FOODON_02020250",
+      "FOODON_03000385",
+      "FOODON_02020233",
+      "FOODON_02020232",
+      "FOODON_02020235",
+      "FOODON_02020339",
+      "FOODON_02022271",
+      "FOODON_02020257",
+      "FOODON_02020234",
+      "FOODON_02020275"
+    ]
+  },
+  "plant-based chicken substitute": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based chicken substitute",
+      "reason": "None of the candidate classes represent a plant-based chicken or meat substitute."
+    },
+    "shortlist": [
+      "FOODON_03411457",
+      "FOODON_02020149",
+      "FOODON_00001040",
+      "FOODON_03316061",
+      "FOODON_03305091",
+      "FOODON_03311714",
+      "FOODON_03316317",
+      "FOODON_03305408",
+      "FOODON_03303092",
+      "FOODON_03303647",
+      "FOODON_03411713",
+      "FOODON_03305131",
+      "FOODON_02020223",
+      "FOODON_03315170",
+      "FOODON_03307577"
+    ]
+  },
+  "plant-based chops": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based chops",
+      "reason": "None of the candidate classes represent plant-based or vegetarian chop alternatives."
+    },
+    "shortlist": [
+      "FOODON_02020979",
+      "FOODON_03301513",
+      "FOODON_00004489",
+      "FOODON_00004490",
+      "FOODON_02021386",
+      "FOODON_02020870",
+      "FOODON_02010317",
+      "FOODON_02000296",
+      "FOODON_02021038",
+      "FOODON_02000294",
+      "FOODON_00001049",
+      "FOODON_00005391",
+      "FOODON_00005385",
+      "FOODON_02020980",
+      "FOODON_03311091"
+    ]
+  },
+  "plant-based ground beef": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based ground beef",
+      "reason": "None of the candidate classes represent plant-based ground beef or meat substitutes."
+    },
+    "shortlist": [
+      "FOODON_00001282",
+      "FOODON_03317337",
+      "FOODON_03301886",
+      "FOODON_02000425",
+      "FOODON_03301882",
+      "FOODON_03310753",
+      "FOODON_02000427",
+      "FOODON_02000428",
+      "FOODON_02000429",
+      "FOODON_03304663",
+      "FOODON_02000426",
+      "FOODON_03304998",
+      "FOODON_03302101",
+      "FOODON_03309571",
+      "FOODON_02000422"
+    ]
+  },
+  "plant-based ground meat": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based ground meat",
+      "reason": "All candidate options are animal-derived ground meats, whereas plant-based ground meat is a plant-based substitute."
+    },
+    "shortlist": [
+      "FOODON_02021429",
+      "FOODON_02020112",
+      "FOODON_02022293",
+      "FOODON_02021095",
+      "FOODON_03311593",
+      "FOODON_03307979",
+      "FOODON_02021718",
+      "FOODON_02021351",
+      "FOODON_02020856",
+      "FOODON_02010223",
+      "FOODON_02020577",
+      "FOODON_02021024",
+      "FOODON_02020311",
+      "FOODON_02021778",
+      "FOODON_02020718"
+    ]
+  },
+  "plant-based ground pork": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based ground pork",
+      "reason": "None of the candidates represent a plant-based pork substitute."
+    },
+    "shortlist": [
+      "FOODON_02021718",
+      "FOODON_02021719",
+      "FOODON_03000395",
+      "FOODON_03000403",
+      "FOODON_03000407",
+      "FOODON_03000409",
+      "FOODON_03309969",
+      "FOODON_03000399",
+      "FOODON_02021725",
+      "FOODON_00004520",
+      "FOODON_00001038",
+      "FOODON_00003845",
+      "FOODON_00005450",
+      "FOODON_02000283",
+      "FOODON_00004490"
+    ]
+  },
   "plant-based pepperoni": {
     "response": {
       "chosen_id": "NONE",
@@ -6826,6 +7320,56 @@
       "FOODON_03311810",
       "FOODON_03311808",
       "FOODON_03542161"
+    ]
+  },
+  "plant-based pork chops": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based pork chops",
+      "reason": "The ingredient is a plant-based meat substitute, whereas all candidate classes represent actual pork products."
+    },
+    "shortlist": [
+      "FOODON_00004490",
+      "FOODON_00001049",
+      "FOODON_03311076",
+      "FOODON_02000300",
+      "FOODON_03311467",
+      "FOODON_02021763",
+      "FOODON_00005409",
+      "FOODON_02000290",
+      "FOODON_02000301",
+      "FOODON_02021764",
+      "FOODON_02000302",
+      "FOODON_02000291",
+      "FOODON_00005410",
+      "FOODON_02000303",
+      "FOODON_00001038"
+    ]
+  },
+  "plant-based pork tenderloin": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based pork tenderloin",
+      "reason": "The candidate classes all represent real pork and animal meat products rather than plant-based meat substitutes."
+    },
+    "shortlist": [
+      "FOODON_02000306",
+      "FOODON_03309967",
+      "FOODON_03530217",
+      "FOODON_00001038",
+      "FOODON_00003845",
+      "FOODON_00005423",
+      "FOODON_00005450",
+      "FOODON_00003302",
+      "FOODON_02000283",
+      "FOODON_00005429",
+      "FOODON_00004490",
+      "FOODON_02000279",
+      "FOODON_00005408",
+      "FOODON_02000433",
+      "FOODON_02000344"
     ]
   },
   "plant-based sausage": {
@@ -6851,6 +7395,156 @@
       "FOODON_03317294",
       "FOODON_03309492",
       "FOODON_03306506"
+    ]
+  },
+  "plant-based short ribs": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based short ribs",
+      "reason": "None of the candidate classes represent a plant-based meat alternative for short ribs."
+    },
+    "shortlist": [
+      "FOODON_00002882",
+      "FOODON_02000089",
+      "FOODON_02000187",
+      "FOODON_02000223",
+      "FOODON_02000090",
+      "FOODON_02000188",
+      "FOODON_02000091",
+      "FOODON_02000092",
+      "FOODON_03530026",
+      "FOODON_02000203",
+      "FOODON_03530028",
+      "FOODON_02000272",
+      "FOODON_03413976",
+      "FOODON_02000354",
+      "FOODON_03306412"
+    ]
+  },
+  "plant-based shrimp": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based shrimp",
+      "reason": "None of the candidate classes represent a plant-based shrimp analogue."
+    },
+    "shortlist": [
+      "FOODON_03411237",
+      "FOODON_00002239",
+      "FOODON_03308807",
+      "FOODON_03412233",
+      "FOODON_03412575",
+      "FOODON_03308572",
+      "FOODON_03305506",
+      "FOODON_03413618",
+      "FOODON_03412464",
+      "FOODON_03000003",
+      "FOODON_03412480",
+      "FOODON_03413619",
+      "FOODON_03413622",
+      "FOODON_03301837",
+      "FOODON_03308573"
+    ]
+  },
+  "plant-based stew meat": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based stew meat",
+      "reason": "None of the candidate classes represent plant-based meat substitutes or plant-based stew meat."
+    },
+    "shortlist": [
+      "FOODON_00004696",
+      "FOODON_02000466",
+      "FOODON_03317594",
+      "FOODON_03317303",
+      "FOODON_03317309",
+      "FOODON_03317310",
+      "FOODON_03317595",
+      "FOODON_03317592",
+      "FOODON_03317599",
+      "FOODON_03543850",
+      "FOODON_03317597",
+      "FOODON_00003140",
+      "FOODON_03310671",
+      "FOODON_03304779",
+      "FOODON_00005738"
+    ]
+  },
+  "plant-based sweet italian sausage": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based sweet italian sausage",
+      "reason": "No candidate represents a plant-based or vegetarian Italian sausage analogue."
+    },
+    "shortlist": [
+      "FOODON_03317294",
+      "FOODON_03317279",
+      "FOODON_03303884",
+      "FOODON_00004841",
+      "FOODON_03542145",
+      "FOODON_00004842",
+      "FOODON_00004840",
+      "FOODON_03316428",
+      "FOODON_00003561",
+      "FOODON_03315904",
+      "FOODON_03316299",
+      "FOODON_03317646",
+      "FOODON_03311405",
+      "FOODON_00001007",
+      "FOODON_00005580"
+    ]
+  },
+  "plant-based tuna": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based tuna",
+      "reason": "Plant-based tuna is a vegan alternative made from plant sources, so none of the actual fish tuna classes represent it."
+    },
+    "shortlist": [
+      "FOODON_03411269",
+      "FOODON_00002320",
+      "FOODON_03308731",
+      "FOODON_03601059",
+      "FOODON_03305444",
+      "FOODON_03308735",
+      "FOODON_00002987",
+      "FOODON_03411069",
+      "FOODON_03411930",
+      "FOODON_03413990",
+      "FOODON_00002742",
+      "FOODON_00002397",
+      "FOODON_00002985",
+      "FOODON_03411120",
+      "FOODON_03411787"
+    ]
+  },
+  "plant-based turkey substitute": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based turkey substitute",
+      "reason": "None of the candidate classes represent a plant-based turkey substitute or meat substitute."
+    },
+    "shortlist": [
+      "FOODON_02020418",
+      "FOODON_02020403",
+      "FOODON_00001286",
+      "FOODON_02020406",
+      "FOODON_02020434",
+      "FOODON_03311714",
+      "FOODON_03316317",
+      "FOODON_03305408",
+      "FOODON_03303092",
+      "FOODON_03303647",
+      "FOODON_03310971",
+      "FOODON_03305131",
+      "FOODON_00003327",
+      "FOODON_03315170",
+      "FOODON_03307578"
     ]
   },
   "pork": {
@@ -7603,6 +8297,31 @@
       "FOODON_03303508"
     ]
   },
+  "rolled oats": {
+    "response": {
+      "chosen_id": "FOODON_03307110",
+      "confidence": "high",
+      "ingredient": "rolled oats",
+      "reason": "FOODON_03307110 is an exact match for rolled oats."
+    },
+    "shortlist": [
+      "FOODON_03307110",
+      "FOODON_00004362",
+      "FOODON_03540314",
+      "FOODON_03540315",
+      "FOODON_03540316",
+      "FOODON_00001570",
+      "FOODON_00003429",
+      "FOODON_03540318",
+      "FOODON_00001189",
+      "FOODON_03540317",
+      "FOODON_00003774",
+      "FOODON_03540319",
+      "FOODON_00005793",
+      "FOODON_03540320",
+      "FOODON_00004515"
+    ]
+  },
   "rosemary": {
     "response": {
       "chosen_id": "FOODON_00002212",
@@ -7828,6 +8547,31 @@
       "FOODON_03310360",
       "FOODON_03460750",
       "FOODON_03302200"
+    ]
+  },
+  "seitan roast": {
+    "response": {
+      "chosen_id": "FOODON_03310809",
+      "confidence": "high",
+      "ingredient": "seitan roast",
+      "reason": "Seitan is made from hydrated wheat gluten, making wheat gluten the most accurate match."
+    },
+    "shortlist": [
+      "FOODON_03310809",
+      "FOODON_03544168",
+      "FOODON_03420177",
+      "FOODON_00001141",
+      "FOODON_00004472",
+      "FOODON_00004477",
+      "FOODON_00004479",
+      "FOODON_00004480",
+      "FOODON_03302804",
+      "FOODON_03310808",
+      "FOODON_00002734",
+      "FOODON_03304608",
+      "FOODON_03302452",
+      "FOODON_00004481",
+      "FOODON_03301595"
     ]
   },
   "semi-sweet chocolate pieces": {
@@ -8909,6 +9653,56 @@
       "FOODON_03401588"
     ]
   },
+  "tofu": {
+    "response": {
+      "chosen_id": "FOODON_00004697",
+      "confidence": "high",
+      "ingredient": "tofu",
+      "reason": "FOODON_00004697 is an exact match for general tofu."
+    },
+    "shortlist": [
+      "FOODON_00004697",
+      "FOODON_03309664",
+      "FOODON_00005540",
+      "FOODON_00005539",
+      "FOODON_00005438",
+      "FOODON_00005541",
+      "FOODON_03301839",
+      "FOODON_00005486",
+      "FOODON_00004698",
+      "FOODON_00005544",
+      "FOODON_00005543",
+      "FOODON_00005542",
+      "FOODON_03311480",
+      "FOODON_03543841",
+      "FOODON_00004699"
+    ]
+  },
+  "tofu fillets": {
+    "response": {
+      "chosen_id": "FOODON_00004697",
+      "confidence": "high",
+      "ingredient": "tofu fillets",
+      "reason": "Tofu fillets are a shape or cut of tofu, best represented by the general class for tofu."
+    },
+    "shortlist": [
+      "FOODON_00004697",
+      "FOODON_03309664",
+      "FOODON_00005540",
+      "FOODON_00005539",
+      "FOODON_00002709",
+      "FOODON_00002679",
+      "FOODON_00002735",
+      "FOODON_00002742",
+      "FOODON_00005438",
+      "FOODON_02010016",
+      "FOODON_00005541",
+      "FOODON_02020416",
+      "FOODON_03301839",
+      "FOODON_00002669",
+      "FOODON_00005486"
+    ]
+  },
   "tomato": {
     "response": {
       "chosen_id": "FOODON_03301453",
@@ -9284,12 +10078,62 @@
       "FOODON_02021290"
     ]
   },
+  "vegan shrimp": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "vegan shrimp",
+      "reason": "None of the candidate classes represent a plant-based or vegan shrimp substitute."
+    },
+    "shortlist": [
+      "FOODON_03411237",
+      "FOODON_00002239",
+      "FOODON_03308807",
+      "FOODON_03412233",
+      "FOODON_03412575",
+      "FOODON_03510199",
+      "FOODON_03308572",
+      "FOODON_03305506",
+      "FOODON_03413618",
+      "FOODON_03412464",
+      "FOODON_03000003",
+      "FOODON_03412480",
+      "FOODON_03413619",
+      "FOODON_03413622",
+      "FOODON_03301837"
+    ]
+  },
   "vegetable bouillon cube": {
     "response": {
       "chosen_id": "FOODON_03301435",
       "confidence": "high",
       "ingredient": "vegetable bouillon cube",
       "reason": "FOODON_03301435 represents vegetable protein bouillon cube, which matches the ingredient."
+    },
+    "shortlist": [
+      "FOODON_03301435",
+      "FOODON_03301469",
+      "FOODON_03301432",
+      "FOODON_03301431",
+      "FOODON_03301434",
+      "FOODON_03302115",
+      "FOODON_03544076",
+      "FOODON_00003816",
+      "FOODON_00001261",
+      "FOODON_03316610",
+      "FOODON_03301433",
+      "FOODON_03305263",
+      "FOODON_00003572",
+      "FOODON_03544072",
+      "FOODON_00003650"
+    ]
+  },
+  "vegetable bouillon cubes": {
+    "response": {
+      "chosen_id": "FOODON_03544076",
+      "confidence": "high",
+      "ingredient": "vegetable bouillon cubes",
+      "reason": "FOODON_03544076 matches vegetable stock cubes (also known as vegetable bouillon cubes)."
     },
     "shortlist": [
       "FOODON_03301435",
@@ -9384,6 +10228,31 @@
       "FOODON_03315165"
     ]
   },
+  "vegetable stock": {
+    "response": {
+      "chosen_id": "FOODON_03315835",
+      "confidence": "high",
+      "ingredient": "vegetable stock",
+      "reason": "FOODON_03315835 is an exact match for vegetable stock."
+    },
+    "shortlist": [
+      "FOODON_03315835",
+      "FOODON_03544076",
+      "FOODON_00003816",
+      "FOODON_03306329",
+      "FOODON_00001261",
+      "FOODON_03308515",
+      "FOODON_03316610",
+      "FOODON_03420170",
+      "FOODON_03305263",
+      "FOODON_03304184",
+      "FOODON_00003572",
+      "FOODON_03304185",
+      "FOODON_00003650",
+      "FOODON_00001668",
+      "FOODON_03304911"
+    ]
+  },
   "vegetables": {
     "response": {
       "chosen_id": "FOODON_00003816",
@@ -9409,6 +10278,248 @@
       "FOODON_03316513"
     ]
   },
+  "vegetarian bacon": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "vegetarian bacon",
+      "reason": "None of the candidate classes represent vegetarian bacon or a meat alternative for bacon."
+    },
+    "shortlist": [
+      "FOODON_00001061",
+      "FOODON_00003150",
+      "FOODON_03301961",
+      "FOODON_03315865",
+      "FOODON_03316638",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_03301955",
+      "FOODON_03510199",
+      "FOODON_00005531",
+      "FOODON_03311588"
+    ]
+  },
+  "vegetarian beef": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "vegetarian beef",
+      "reason": "None of the candidate classes represent vegetarian or plant-based beef substitute."
+    },
+    "shortlist": [
+      "FOODON_03302092",
+      "FOODON_03316626",
+      "FOODON_02000203",
+      "FOODON_03302097",
+      "FOODON_03305350",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_02020979",
+      "FOODON_03510199",
+      "FOODON_03311317",
+      "FOODON_00003301"
+    ]
+  },
+  "vegetarian cherry jello": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "vegetarian cherry jello",
+      "reason": "No candidate class specifically represents cherry jello or cherry gelatin dessert."
+    },
+    "shortlist": [
+      "FOODON_00003478",
+      "FOODON_00001717",
+      "FOODON_03301252",
+      "FOODON_00001720",
+      "FOODON_03307308",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_00003534",
+      "FOODON_03510199",
+      "FOODON_03301240",
+      "FOODON_03303055"
+    ]
+  },
+  "vegetarian chicken breasts": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "vegetarian chicken breasts",
+      "reason": "None of the candidate classes represent vegetarian or mock chicken breast products."
+    },
+    "shortlist": [
+      "FOODON_00002703",
+      "FOODON_03303012",
+      "FOODON_00004308",
+      "FOODON_03311140",
+      "FOODON_02020231",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_02020250",
+      "FOODON_03510199",
+      "FOODON_03000385",
+      "FOODON_02020233"
+    ]
+  },
+  "vegetarian cream of mushroom soup": {
+    "response": {
+      "chosen_id": "FOODON_03305128",
+      "confidence": "high",
+      "ingredient": "vegetarian cream of mushroom soup",
+      "reason": "FOODON_03305128 represents cream of mushroom soup, which directly matches the core food item."
+    },
+    "shortlist": [
+      "FOODON_03305128",
+      "FOODON_03305129",
+      "FOODON_00002049",
+      "FOODON_03304940",
+      "FOODON_03304249",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03308378",
+      "FOODON_03304910",
+      "FOODON_03306435",
+      "FOODON_03304912",
+      "FOODON_03310321",
+      "FOODON_03317304"
+    ]
+  },
+  "vegetarian gravy": {
+    "response": {
+      "chosen_id": "FOODON_03310820",
+      "confidence": "medium",
+      "ingredient": "vegetarian gravy",
+      "reason": "No specific class exists for vegetarian gravy, so the broader general class for gravy is chosen."
+    },
+    "shortlist": [
+      "FOODON_03310820",
+      "FOODON_03310598",
+      "FOODON_03305313",
+      "FOODON_03302442",
+      "FOODON_03316464",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_03303038",
+      "FOODON_03510199",
+      "FOODON_03305312",
+      "FOODON_03317314"
+    ]
+  },
+  "vegetarian ham cubes": {
+    "response": {
+      "chosen_id": "FOODON_03306435",
+      "confidence": "medium",
+      "ingredient": "vegetarian ham cubes",
+      "reason": "FOODON_03306435 represents a ham-style vegetarian food product, which matches the ingredient closely despite the shape difference."
+    },
+    "shortlist": [
+      "FOODON_03306435",
+      "FOODON_00005591",
+      "FOODON_00002502",
+      "FOODON_03306821",
+      "FOODON_03316626",
+      "FOODON_03316445",
+      "FOODON_00003177",
+      "FOODON_03301469",
+      "FOODON_00002133",
+      "FOODON_03304184",
+      "FOODON_00003194",
+      "FOODON_03301432",
+      "FOODON_00003936",
+      "FOODON_03304185",
+      "FOODON_03317304"
+    ]
+  },
+  "vegetarian herb stuffing mix": {
+    "response": {
+      "chosen_id": "FOODON_03310702",
+      "confidence": "high",
+      "ingredient": "vegetarian herb stuffing mix",
+      "reason": "Bread stuffing mix is the generic food product class that matches a vegetarian herb stuffing mix."
+    },
+    "shortlist": [
+      "FOODON_03310702",
+      "FOODON_03302493",
+      "FOODON_00001870",
+      "FOODON_00003042",
+      "FOODON_03304621",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003814",
+      "FOODON_03307204",
+      "FOODON_00003936",
+      "FOODON_03301333",
+      "FOODON_03302368",
+      "FOODON_03530090",
+      "FOODON_03306435"
+    ]
+  },
+  "vegetarian jell-o": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "vegetarian jell-o",
+      "reason": "None of the candidate classes represent a vegetarian gelatin dessert or jell-o."
+    },
+    "shortlist": [
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_03510199"
+    ]
+  },
+  "vegetarian onion soup": {
+    "response": {
+      "chosen_id": "FOODON_00002068",
+      "confidence": "medium",
+      "ingredient": "vegetarian onion soup",
+      "reason": "Onion soup food product is the most appropriate general food category for vegetarian onion soup, as no specific vegetarian onion soup term exists."
+    },
+    "shortlist": [
+      "FOODON_03304821",
+      "FOODON_00002068",
+      "FOODON_03309457",
+      "FOODON_03304951",
+      "FOODON_03304907",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_03544008",
+      "FOODON_03510199",
+      "FOODON_03543993",
+      "FOODON_03303032"
+    ]
+  },
   "vegetarian oyster sauce": {
     "response": {
       "chosen_id": "FOODON_03307060",
@@ -9432,6 +10543,201 @@
       "FOODON_03317304",
       "FOODON_03414185",
       "FOODON_03304006"
+    ]
+  },
+  "vegetarian pepperoni": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "vegetarian pepperoni",
+      "reason": "None of the candidate classes represent vegetarian pepperoni or a plant-based substitute for pepperoni."
+    },
+    "shortlist": [
+      "FOODON_03311003",
+      "FOODON_03306973",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_03311811",
+      "FOODON_00003936",
+      "FOODON_03304112",
+      "FOODON_03306435",
+      "FOODON_03311810",
+      "FOODON_03317304",
+      "FOODON_03311808",
+      "FOODON_03510199",
+      "FOODON_03542161"
+    ]
+  },
+  "vegetarian sausage": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "vegetarian sausage",
+      "reason": "None of the candidate classes represent vegetarian sausage."
+    },
+    "shortlist": [
+      "FOODON_03315904",
+      "FOODON_03317646",
+      "FOODON_00001007",
+      "FOODON_03317293",
+      "FOODON_00002958",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_03306331",
+      "FOODON_03510199",
+      "FOODON_00002729",
+      "FOODON_03316919"
+    ]
+  },
+  "vegetarian strawberry jello": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "vegetarian strawberry jello",
+      "reason": "None of the candidate classes represent strawberry gelatin dessert or jello."
+    },
+    "shortlist": [
+      "FOODON_00003443",
+      "FOODON_00002282",
+      "FOODON_03301124",
+      "FOODON_03307643",
+      "FOODON_03412761",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_03302416",
+      "FOODON_03510199",
+      "FOODON_03301722",
+      "FOODON_00004224"
+    ]
+  },
+  "vegetarian stuffing": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "vegetarian stuffing",
+      "reason": "None of the candidate classes specifically represent vegetarian stuffing."
+    },
+    "shortlist": [
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_03310702",
+      "FOODON_03307204",
+      "FOODON_03302368",
+      "FOODON_00003936",
+      "FOODON_03540173",
+      "FOODON_03306435",
+      "FOODON_03302493",
+      "FOODON_03317304",
+      "FOODON_03510199"
+    ]
+  },
+  "vegetarian worcestershire": {
+    "response": {
+      "chosen_id": "FOODON_03305003",
+      "confidence": "high",
+      "ingredient": "vegetarian worcestershire",
+      "reason": "Vegetarian Worcestershire is a dietary variation of Worcestershire sauce."
+    },
+    "shortlist": [
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_03305003",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_03510199"
+    ]
+  },
+  "vegetarian worcestershire sauce": {
+    "response": {
+      "chosen_id": "FOODON_03305003",
+      "confidence": "high",
+      "ingredient": "vegetarian worcestershire sauce",
+      "reason": "Vegetarian worcestershire sauce is a vegetarian version of worcestershire sauce, making FOODON_03305003 the best matching class."
+    },
+    "shortlist": [
+      "FOODON_03305003",
+      "FOODON_03311146",
+      "FOODON_03304132",
+      "FOODON_03304006",
+      "FOODON_03310799",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_03317304",
+      "FOODON_03317197",
+      "FOODON_03510199",
+      "FOODON_03311870",
+      "FOODON_00004312"
+    ]
+  },
+  "veggie bacon": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "veggie bacon",
+      "reason": "None of the candidate classes represent vegetarian or plant-based bacon alternatives."
+    },
+    "shortlist": [
+      "FOODON_00001061",
+      "FOODON_00003150",
+      "FOODON_03301961",
+      "FOODON_03315865",
+      "FOODON_03316638",
+      "FOODON_00003886",
+      "FOODON_03543947",
+      "FOODON_03301955",
+      "FOODON_00005531",
+      "FOODON_03311588",
+      "FOODON_03310564",
+      "FOODON_00003149",
+      "FOODON_03301960",
+      "FOODON_00004524",
+      "FOODON_03309992"
+    ]
+  },
+  "veggie ground": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "veggie ground",
+      "reason": "None of the candidate classes represent vegetarian ground meat."
+    },
+    "shortlist": [
+      "FOODON_00003886",
+      "FOODON_03543947"
+    ]
+  },
+  "veggie pepperoni": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "veggie pepperoni",
+      "reason": "None of the candidate classes represent a vegetarian or vegan pepperoni alternative."
+    },
+    "shortlist": [
+      "FOODON_03311003",
+      "FOODON_00003886",
+      "FOODON_03306973",
+      "FOODON_03311811",
+      "FOODON_03304112",
+      "FOODON_03543947",
+      "FOODON_03311810",
+      "FOODON_03311808",
+      "FOODON_03542161"
     ]
   },
   "velveeta cheese": {

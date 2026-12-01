@@ -454,6 +454,11 @@ class SubstituteList(BaseModel):
     substitutes: List[SubstituteIdea]
 
 
+class RewrittenIngredientList(BaseModel):
+    # Notebook 07's LLM-only baseline: the whole new ingredient list.
+    ingredients: List[str]
+
+
 # ===========================================================================
 # Part 3: copying a FoodOn class into our small project ontology
 # ===========================================================================
@@ -496,6 +501,30 @@ def copy_foodon_class(foodon_class, project):
     if len(foodon_class.label) > 0:
         new_class.label = [str(foodon_class.label.first())]
     return new_class
+
+
+def get_or_create_ingredient(project, foodon_obo, class_id: str, everyday_name: str):
+    """
+    In plain English: finds the ingredient individual ing_<class_id> in our
+    ontology, or makes it (copying the class from FoodOn first) if it isn't
+    there yet. Also remembers the everyday name it was called by.
+    Used by notebook 05 (new substitutes) and notebook 07 (evaluation outputs).
+
+    Input:  the project ontology, FoodOn's OBO namespace (from the FoodOn
+            World), a FoodOn ID, and the name a cook would use.
+    Output: the ingredient individual.
+
+    Example: get_or_create_ingredient(project, foodon_obo, "FOODON_03315835", "vegetable broth")
+             -> aproniche.ing_FOODON_03315835
+    """
+    individual = project.world[config.PROJECT_IRI + "ing_" + class_id]
+    if individual is None:
+        food_class = copy_foodon_class(foodon_obo[class_id], project)
+        individual = project.Ingredient("ing_" + class_id, namespace=project)
+        individual.is_a.append(food_class)
+    if everyday_name not in individual.ingredient_name:
+        individual.ingredient_name.append(everyday_name)
+    return individual
 
 
 # ===========================================================================

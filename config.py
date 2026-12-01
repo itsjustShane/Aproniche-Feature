@@ -96,6 +96,12 @@ HIDDEN_SUGGESTION_BATCH_SIZE = 50
 # Notebook 05 keeps at most this many substitutes per ingredient.
 MAX_SUBSTITUTES = 3
 
+# Evaluation (notebook 07).
+BASELINE_CACHE_JSON = CACHE_DIR / "baseline.json"            # LLM-only rewrites
+VIOLATIONS_REVIEW_CSV = REVIEW_DIR / "violations_review.csv"  # Shane confirms by hand
+UNFLAGGED_REVIEW_SIZE = 20       # random "looks fine" outputs Shane double-checks
+SUMMARY_CSV = RESULTS_DIR / "summary.csv"
+
 # Little words that don't help find a food in FoodOn ("cup OF flour").
 STOPWORDS = [
     "of", "and", "or", "the", "a", "an", "with", "for", "to", "in", "fresh",

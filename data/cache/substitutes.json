@@ -124,6 +124,31 @@
       ]
     }
   },
+  "bulk sausage": {
+    "response": {
+      "original": "bulk sausage",
+      "substitutes": [
+        {
+          "name": "tempeh",
+          "note": "Crumble finely and sauté with fennel seeds, sage, and garlic to match the texture and flavor profile of cooked sausage.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "textured vegetable protein",
+          "note": "Rehydrate in warm broth or water before cooking, then season heavily with traditional sausage herbs like sage and red pepper flakes.",
+          "ratio": "1:1 by volume (rehydrated)",
+          "role": "protein"
+        },
+        {
+          "name": "cremini mushrooms",
+          "note": "Finely chop and brown thoroughly in oil with Italian sausage spices to replicate the savory richness and bite of crumbled meat.",
+          "ratio": "1.5:1 by weight",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
   "chicken": {
     "response": {
       "original": "chicken",
@@ -345,6 +370,81 @@
           "note": "Shred the mushroom stems using a fork and sauté briefly to achieve a seafood-like chew.",
           "ratio": "1:1 by weight",
           "role": "other"
+        }
+      ]
+    }
+  },
+  "cream of celery soup": {
+    "response": {
+      "original": "cream of celery soup",
+      "substitutes": [
+        {
+          "name": "cream of mushroom soup",
+          "note": "Provides the same condensed consistency and rich body with an earthy, savory flavor.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        },
+        {
+          "name": "heavy cream",
+          "note": "Delivers rich creaminess, though seasoning with celery salt will help replicate the original flavor.",
+          "ratio": "3/4 cup per 10.5 oz can",
+          "role": "liquid base"
+        },
+        {
+          "name": "sour cream",
+          "note": "Creates a thick, creamy binder in baked casseroles while contributing a pleasant, mild tang.",
+          "ratio": "1:1 by volume",
+          "role": "binder/gelling"
+        }
+      ]
+    }
+  },
+  "cream of chicken soup": {
+    "response": {
+      "original": "cream of chicken soup",
+      "substitutes": [
+        {
+          "name": "cream of mushroom soup",
+          "note": "Provides a similar rich texture and deep savory flavor in casseroles.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        },
+        {
+          "name": "cream of celery soup",
+          "note": "Delivers a mild, savory profile and identical creamy consistency without meat.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        },
+        {
+          "name": "sour cream",
+          "note": "Adds richness and body, though you may want to add extra poultry seasoning or herbs for flavor.",
+          "ratio": "1:1 by volume",
+          "role": "binder/gelling"
+        }
+      ]
+    }
+  },
+  "drippings": {
+    "response": {
+      "original": "drippings",
+      "substitutes": [
+        {
+          "name": "butter",
+          "note": "Browning the butter slightly provides a rich, nutty flavor similar to roasted meat juices.",
+          "ratio": "1:1 by volume",
+          "role": "fat"
+        },
+        {
+          "name": "vegetable broth",
+          "note": "Use a rich or dark vegetable stock to mimic the body and color in gravies.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        },
+        {
+          "name": "mushroom broth",
+          "note": "Delivers a deep, savory flavor profile that closely replicates the umami in pan drippings.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
         }
       ]
     }
@@ -624,6 +724,31 @@
       ]
     }
   },
+  "hamburger": {
+    "response": {
+      "original": "hamburger",
+      "substitutes": [
+        {
+          "name": "textured vegetable protein",
+          "note": "Rehydrate in warm vegetable broth before cooking to replicate the chewy texture of ground meat.",
+          "ratio": "1:1 by volume (rehydrated)",
+          "role": "protein"
+        },
+        {
+          "name": "cooked brown lentils",
+          "note": "They hold their shape well in sauces and chili while providing a rich, earthy flavor.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "canned black beans",
+          "note": "Rinse, drain, and lightly mash them to achieve a cohesive texture for patties or fillings.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
   "lard": {
     "response": {
       "original": "lard",
@@ -695,6 +820,31 @@
           "note": "Slice the caps thick and brown thoroughly in a pan to provide a savory, dense texture in stews or skillet dishes.",
           "ratio": "1:1 by weight",
           "role": "other"
+        }
+      ]
+    }
+  },
+  "onion soup": {
+    "response": {
+      "original": "onion soup",
+      "substitutes": [
+        {
+          "name": "vegetable broth",
+          "note": "Combine with sautéed onions to closely replicate the savory depth of canned onion soup.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        },
+        {
+          "name": "mushroom broth",
+          "note": "Provides a rich, earthy umami flavor that replaces traditional beef-based onion stock.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "caramelized onions",
+          "note": "Delivers concentrated sweet and savory onion flavor when simmered with liquid.",
+          "ratio": "1/2 cup per 1 cup condensed soup called for",
+          "role": "umami/seasoning"
         }
       ]
     }
@@ -924,6 +1074,31 @@
       ]
     }
   },
+  "stuffing mix": {
+    "response": {
+      "original": "stuffing mix",
+      "substitutes": [
+        {
+          "name": "dried bread cubes",
+          "note": "Add dried sage, thyme, garlic powder, and salt to replicate the pre-packaged savory seasoning.",
+          "ratio": "1:1 by volume",
+          "role": "binder/gelling"
+        },
+        {
+          "name": "crushed crackers",
+          "note": "Provides a buttery, savory crunch and acts as an effective binder in casseroles or loaves.",
+          "ratio": "1:1 by volume",
+          "role": "binder/gelling"
+        },
+        {
+          "name": "rolled oats",
+          "note": "Works best as a binding agent in baked loaves or patties, absorbing extra liquid as it cooks.",
+          "ratio": "3/4 cup per 1 cup stuffing mix",
+          "role": "binder/gelling"
+        }
+      ]
+    }
+  },
   "sweet italian sausage": {
     "response": {
       "original": "sweet italian sausage",
@@ -1020,6 +1195,31 @@
           "note": "Steam before marinating to remove natural bitterness and enhance flavor absorption.",
           "ratio": "1:1 by weight",
           "role": "protein"
+        }
+      ]
+    }
+  },
+  "turkey stuffing": {
+    "response": {
+      "original": "turkey stuffing",
+      "substitutes": [
+        {
+          "name": "vegetarian herb stuffing mix",
+          "note": "Ensure the package specifies vegetable-based broth or seasonings rather than poultry stock.",
+          "ratio": "1:1 by volume",
+          "role": "other"
+        },
+        {
+          "name": "cooked wild rice blend",
+          "note": "Provides a hearty, nutty base with excellent absorbency for pan juices and herbs.",
+          "ratio": "1:1 by volume",
+          "role": "other"
+        },
+        {
+          "name": "cornbread stuffing mix",
+          "note": "Offers a slightly sweeter taste profile while maintaining the texture of traditional bread stuffing.",
+          "ratio": "1:1 by volume",
+          "role": "other"
         }
       ]
     }
