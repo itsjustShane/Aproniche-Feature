@@ -1,0 +1,1102 @@
+{
+  "anchovy food product": {
+    "response": {
+      "original": "anchovy food product",
+      "substitutes": [
+        {
+          "name": "miso paste",
+          "note": "Provides a rich, salty, and savory umami depth suitable for dressings and sauces.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "capers",
+          "note": "Adds a sharp, salty, and brine-forward flavor profile similar to cured anchovies.",
+          "ratio": "1:1 by volume (finely chopped)",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "soy sauce",
+          "note": "Delivers a concentrated burst of salty umami taste to cooked sauces and braises.",
+          "ratio": "1 tsp per 1 anchovy fillet",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
+  "bacon": {
+    "response": {
+      "original": "bacon",
+      "substitutes": [
+        {
+          "name": "tempeh",
+          "note": "Slice thinly and pan-fry with soy sauce and liquid smoke to mimic bacon texture.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "shiitake mushrooms",
+          "note": "Thinly slice and roast with oil until crispy to emulate bacon bits.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "smoked paprika",
+          "note": "Adds the signature smoky flavor of bacon to dishes without providing texture.",
+          "ratio": "1/4 tsp per strip of bacon",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
+  "beef brisket": {
+    "response": {
+      "original": "beef brisket",
+      "substitutes": [
+        {
+          "name": "seitan",
+          "note": "Dense and chewy, it holds up extremely well in long braises and absorbs rich sauces.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "young green jackfruit",
+          "note": "Simmer low-and-slow to achieve a tender, shredded texture ideal for barbecue brisket dishes.",
+          "ratio": "1:1 by weight",
+          "role": "other"
+        },
+        {
+          "name": "king oyster mushrooms",
+          "note": "Slice thick or shred with a fork to provide a meaty, savory bite in stews and roasts.",
+          "ratio": "1:1 by weight",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
+  "beef short ribs": {
+    "response": {
+      "original": "beef short ribs",
+      "substitutes": [
+        {
+          "name": "king oyster mushrooms",
+          "note": "Slice into thick chunks to hold up during long braising or stewing.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Sear large pieces in oil first to create a savory crust before simmering in sauce.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "young green jackfruit",
+          "note": "Use canned jackfruit in brine and braise until tender enough to absorb rich juices.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "broth": {
+    "response": {
+      "original": "broth",
+      "substitutes": [
+        {
+          "name": "vegetable broth",
+          "note": "Provides a savory, well-rounded flavor profile suitable for most soup and sauce recipes.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        },
+        {
+          "name": "mushroom broth",
+          "note": "Imparts a deep, earthy umami richness ideal for stews and darker sauces.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "water",
+          "note": "Serves as a neutral liquid substitute, though extra seasoning may be required to build flavor.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        }
+      ]
+    }
+  },
+  "chicken": {
+    "response": {
+      "original": "chicken",
+      "substitutes": [
+        {
+          "name": "firm tofu",
+          "note": "Press out excess moisture and season well before cooking to absorb flavors.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Ideal for dishes requiring a dense, chewy texture similar to poultry.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "paneer",
+          "note": "Holds its shape well when cooked in hot sauces and curries without melting.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "chicken bouillon cubes": {
+    "response": {
+      "original": "chicken bouillon cubes",
+      "substitutes": [
+        {
+          "name": "vegetable bouillon cube",
+          "note": "Provides a savory saltiness and herb flavor profile similar to chicken bouillon.",
+          "ratio": "1:1 by count",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "nutritional yeast",
+          "note": "Adds a rich, savory, slightly poultry-like umami depth and yellow color.",
+          "ratio": "1 tbsp per bouillon cube",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "vegetable broth",
+          "note": "Replaces both the bouillon cube and the water used to dissolve it.",
+          "ratio": "1 cup per cube (replacing 1 cup water)",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
+  "chicken breasts": {
+    "response": {
+      "original": "chicken breasts",
+      "substitutes": [
+        {
+          "name": "extra firm tofu",
+          "note": "Press out excess liquid before marinating and cooking to absorb flavors best.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Provides a chewy texture similar to poultry, making it ideal for stir-fries and curries.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "paneer",
+          "note": "Holds its shape well when grilled or sautéed without melting.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "chicken broth": {
+    "response": {
+      "original": "chicken broth",
+      "substitutes": [
+        {
+          "name": "vegetable broth",
+          "note": "Provides a neutral, savory liquid base that closely matches the profile of chicken broth.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        },
+        {
+          "name": "mushroom broth",
+          "note": "Adds a rich, earthy umami flavor that replaces the savory depth of chicken stock.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        },
+        {
+          "name": "water",
+          "note": "Works well as a neutral liquid substitute, though extra salt, butter, or herbs should be added for flavor.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        }
+      ]
+    }
+  },
+  "chicken legs": {
+    "response": {
+      "original": "chicken legs",
+      "substitutes": [
+        {
+          "name": "young green jackfruit",
+          "note": "Rinse and drain canned jackfruit before simmering or roasting to absorb savory flavors.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Offers a dense, chewy texture similar to dark meat and holds up well to grilling or braising.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "king oyster mushrooms",
+          "note": "Cut into thick chunks or score the stems to mimic meaty texture when roasted or pan-seared.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "clams": {
+    "response": {
+      "original": "clams",
+      "substitutes": [
+        {
+          "name": "king oyster mushroom",
+          "note": "Dice into small rounds to closely mimic the chewy texture and appearance of chopped clams in chowders and pasta.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "canned heart of palm",
+          "note": "Roughly chop and drain well to replicate the tender-chewy bite and mild briny profile of clam meat.",
+          "ratio": "1:1 by weight",
+          "role": "other"
+        },
+        {
+          "name": "oyster mushroom",
+          "note": "Tear into bite-sized pieces for a delicate, rubbery texture that easily absorbs savory broths.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "coarse lean chili meat": {
+    "response": {
+      "original": "coarse lean chili meat",
+      "substitutes": [
+        {
+          "name": "textured vegetable protein",
+          "note": "Rehydrate in hot vegetable broth before adding to the chili to mimic ground meat texture.",
+          "ratio": "1:1 by volume (rehydrated)",
+          "role": "protein"
+        },
+        {
+          "name": "brown lentils",
+          "note": "Cook until tender but firm so they hold their shape during long chili simmering.",
+          "ratio": "1:1 by volume (cooked)",
+          "role": "protein"
+        },
+        {
+          "name": "tempeh",
+          "note": "Crumble coarsely and simmer in the chili sauce so it absorbs the spices fully.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "condensed beef broth": {
+    "response": {
+      "original": "condensed beef broth",
+      "substitutes": [
+        {
+          "name": "condensed vegetable broth",
+          "note": "Provides a direct vegetarian swap with a lighter, savory vegetable flavor.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        },
+        {
+          "name": "condensed mushroom broth",
+          "note": "Delivers a rich, earthy umami depth that closely mimics beef flavor.",
+          "ratio": "1:1 by volume",
+          "role": "liquid base"
+        },
+        {
+          "name": "yeast extract paste",
+          "note": "Adds a deeply savory, beef-like flavor profile to sauces and stews.",
+          "ratio": "1 tsp dissolved in 1 cup water per cup",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
+  "crab meat": {
+    "response": {
+      "original": "crab meat",
+      "substitutes": [
+        {
+          "name": "canned hearts of palm",
+          "note": "Shred or roughly chop to mimic the flaky texture of lump crab meat in cakes and dips.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "canned artichoke hearts",
+          "note": "Use artichokes packed in water, drain thoroughly, and chop finely before adding to recipes.",
+          "ratio": "1:1 by weight",
+          "role": "other"
+        },
+        {
+          "name": "king oyster mushrooms",
+          "note": "Shred the mushroom stems using a fork and sauté briefly to achieve a seafood-like chew.",
+          "ratio": "1:1 by weight",
+          "role": "other"
+        }
+      ]
+    }
+  },
+  "firm fleshed fish": {
+    "response": {
+      "original": "firm fleshed fish",
+      "substitutes": [
+        {
+          "name": "extra firm tofu",
+          "note": "Press out excess liquid before cooking so it absorbs seasonings and holds its shape.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "canned hearts of palm",
+          "note": "Cut into thick rounds or chunks to mimic the flaky texture of firm fish.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "king oyster mushroom",
+          "note": "Slice into thick medallions to replicate the dense texture of fish steaks or fillets.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "fish fillets": {
+    "response": {
+      "original": "fish fillets",
+      "substitutes": [
+        {
+          "name": "extra firm tofu",
+          "note": "Press out excess moisture and marinate with sea salt and lemon juice to mimic flaky fish.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "hearts of palm",
+          "note": "Slice lengthwise to recreate the tender, flaky texture of fish in batters or bakes.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "king oyster mushrooms",
+          "note": "Slice into thick slabs and score the surface to absorb seasonings and provide a meaty bite.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "fish sauce": {
+    "response": {
+      "original": "fish sauce",
+      "substitutes": [
+        {
+          "name": "soy sauce",
+          "note": "Provides a similar salty and savory depth, though it lacks the specific briny seafood aroma.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "coconut aminos",
+          "note": "Offers a rich umami flavor that is slightly sweeter and lower in sodium than traditional fish sauce.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "white miso paste",
+          "note": "Delivers deep fermented flavor when thinned with water to match the liquid consistency of fish sauce.",
+          "ratio": "1:2 ratio with water (1 tsp paste per 1 tbsp fish sauce)",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
+  "frozen shrimp": {
+    "response": {
+      "original": "frozen shrimp",
+      "substitutes": [
+        {
+          "name": "king oyster mushroom",
+          "note": "Slice the thick stems into rounds and score them to mimic the texture and shape of shrimp.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "hearts of palm",
+          "note": "Cut into bite-sized pieces and add near the end of cooking to prevent them from breaking apart.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "extra firm tofu",
+          "note": "Press well to remove excess moisture and cube before sautéing or adding to sauce.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "gelatin product": {
+    "response": {
+      "original": "gelatin product",
+      "substitutes": [
+        {
+          "name": "agar agar powder",
+          "note": "Boil for one to two minutes to fully activate its strong gelling properties.",
+          "ratio": "1 tsp per 1 tbsp gelatin powder",
+          "role": "binder/gelling"
+        },
+        {
+          "name": "carrageenan",
+          "note": "Best suited for soft, delicate gels like panna cotta and dairy puddings.",
+          "ratio": "1:1 by weight",
+          "role": "binder/gelling"
+        },
+        {
+          "name": "pectin powder",
+          "note": "Requires an adequate concentration of sugar and acid to set properly.",
+          "ratio": "1:1 by weight",
+          "role": "binder/gelling"
+        }
+      ]
+    }
+  },
+  "ground beef": {
+    "response": {
+      "original": "ground beef",
+      "substitutes": [
+        {
+          "name": "textured vegetable protein",
+          "note": "Rehydrate in warm water or broth before cooking to mimic the texture of meat.",
+          "ratio": "1:1 by volume (rehydrated)",
+          "role": "protein"
+        },
+        {
+          "name": "brown lentils",
+          "note": "Use cooked lentils in wet dishes like chili or bolognese for a hearty texture.",
+          "ratio": "1:1 by volume (cooked)",
+          "role": "protein"
+        },
+        {
+          "name": "cremini mushrooms",
+          "note": "Sauté finely chopped mushrooms well to release excess moisture and concentrate savory flavor.",
+          "ratio": "1:1 by weight (finely chopped)",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "ground chuck": {
+    "response": {
+      "original": "ground chuck",
+      "substitutes": [
+        {
+          "name": "textured vegetable protein",
+          "note": "Rehydrate in warm liquid and season thoroughly to match the rich flavor of ground beef.",
+          "ratio": "1:1 by volume (rehydrated)",
+          "role": "protein"
+        },
+        {
+          "name": "cooked brown lentils",
+          "note": "Mash slightly after cooking to mimic the binding texture of ground meat in sauces and fillings.",
+          "ratio": "1:1 by volume",
+          "role": "protein"
+        },
+        {
+          "name": "firm tofu",
+          "note": "Freeze, thaw, and squeeze out excess moisture before crumbling to get a meat-like texture.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "ground pork": {
+    "response": {
+      "original": "ground pork",
+      "substitutes": [
+        {
+          "name": "crumbled firm tofu",
+          "note": "Press excess water from the tofu and brown it thoroughly with savory seasonings to mimic the texture of minced pork.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "minced cremini mushrooms",
+          "note": "Finely chop and sauté until the moisture evaporates to achieve a meaty texture and rich umami flavor.",
+          "ratio": "1:1 by volume",
+          "role": "protein"
+        },
+        {
+          "name": "cooked brown lentils",
+          "note": "Lightly mash cooked lentils to replicate the coarse texture of ground meat in dumplings, fillings, or sauces.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "ground round": {
+    "response": {
+      "original": "ground round",
+      "substitutes": [
+        {
+          "name": "textured vegetable protein",
+          "note": "Rehydrate in warm vegetable broth before cooking to mimic the texture of ground beef.",
+          "ratio": "1:1 by volume (rehydrated)",
+          "role": "protein"
+        },
+        {
+          "name": "cooked brown lentils",
+          "note": "Cook until tender but still firm to retain a meat-like bite in sauces and fillings.",
+          "ratio": "1:1 by volume",
+          "role": "protein"
+        },
+        {
+          "name": "firm tofu",
+          "note": "Press out excess moisture and crumble finely before sautéing with seasonings.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "ground turkey": {
+    "response": {
+      "original": "ground turkey",
+      "substitutes": [
+        {
+          "name": "textured vegetable protein",
+          "note": "Rehydrate in hot water or vegetable broth before cooking to achieve a ground meat texture.",
+          "ratio": "1:1 by volume (rehydrated)",
+          "role": "protein"
+        },
+        {
+          "name": "brown lentils",
+          "note": "Use cooked and drained lentils as a hearty filler in sauces, tacos, or casseroles.",
+          "ratio": "1:1 by volume (cooked)",
+          "role": "protein"
+        },
+        {
+          "name": "firm tofu",
+          "note": "Crumble and press out excess moisture before browning in a pan.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "ham cubes": {
+    "response": {
+      "original": "ham cubes",
+      "substitutes": [
+        {
+          "name": "smoked tofu",
+          "note": "Dice into small cubes to replicate the texture and smoky flavor of ham.",
+          "ratio": "1:1 by volume",
+          "role": "protein"
+        },
+        {
+          "name": "smoked seitan",
+          "note": "Provides a chewy, meat-like texture along with a savory smoked flavor.",
+          "ratio": "1:1 by volume",
+          "role": "protein"
+        },
+        {
+          "name": "smoked gouda cheese",
+          "note": "Adds a rich, smoky bite, though it will melt slightly in hot cooked dishes.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
+  "lard": {
+    "response": {
+      "original": "lard",
+      "substitutes": [
+        {
+          "name": "vegetable shortening",
+          "note": "Provides a similar high melting point and produces flaky layers in pastries and pie crusts.",
+          "ratio": "1:1 by volume",
+          "role": "fat"
+        },
+        {
+          "name": "butter",
+          "note": "Adds a rich savory flavor, though its natural moisture content may result in slightly less crisp pastry.",
+          "ratio": "1:1 by volume",
+          "role": "fat"
+        },
+        {
+          "name": "refined coconut oil",
+          "note": "Mimics the solid texture of room-temperature lard without imparting any coconut flavor.",
+          "ratio": "1:1 by volume",
+          "role": "fat"
+        }
+      ]
+    }
+  },
+  "lean ground beef": {
+    "response": {
+      "original": "lean ground beef",
+      "substitutes": [
+        {
+          "name": "textured vegetable protein",
+          "note": "Rehydrate in warm water or broth before adding to match ground meat texture.",
+          "ratio": "1:1 by volume (rehydrated)",
+          "role": "protein"
+        },
+        {
+          "name": "brown lentils",
+          "note": "Best for simmered dishes like chili or Bolognese sauce as they hold their shape.",
+          "ratio": "1:1 by volume (cooked)",
+          "role": "protein"
+        },
+        {
+          "name": "cremini mushrooms",
+          "note": "Finely mince and cook down to recreate the rich savory flavor and texture.",
+          "ratio": "1:1 by weight (finely chopped)",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
+  "lean round steak": {
+    "response": {
+      "original": "lean round steak",
+      "substitutes": [
+        {
+          "name": "seitan",
+          "note": "Slice thinly and sear quickly to mimic the chewy texture of lean beef in stir-fries or fajitas.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "extra firm tofu",
+          "note": "Freeze, thaw, and press before marinating to achieve a sponge-like, meaty texture that absorbs bold flavors.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "portobello mushrooms",
+          "note": "Slice the caps thick and brown thoroughly in a pan to provide a savory, dense texture in stews or skillet dishes.",
+          "ratio": "1:1 by weight",
+          "role": "other"
+        }
+      ]
+    }
+  },
+  "oyster sauce": {
+    "response": {
+      "original": "oyster sauce",
+      "substitutes": [
+        {
+          "name": "vegetarian oyster sauce",
+          "note": "Made from mushrooms, it replicates the rich umami, dark color, and viscous texture of traditional oyster sauce.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "hoisin sauce",
+          "note": "It has a similar thick texture and sweet-savory profile, though it is slightly sweeter and more spiced.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "sweet soy sauce",
+          "note": "Also known as kecap manis, it matches the sweet-savory depth but is slightly less viscous.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
+  "pepperoni": {
+    "response": {
+      "original": "pepperoni",
+      "substitutes": [
+        {
+          "name": "plant-based pepperoni",
+          "note": "Crisps up similarly to real pepperoni when baked on pizzas or in hot dishes.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "sun-dried tomatoes",
+          "note": "Offers a savory chew and vivid color, especially when tossed with smoked paprika and garlic.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "cremini mushrooms",
+          "note": "Thinly slice and pre-roast with oil and chili flakes to replicate the savory bite of pepperoni.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  },
+  "pork": {
+    "response": {
+      "original": "pork",
+      "substitutes": [
+        {
+          "name": "young green jackfruit",
+          "note": "Rinse well and shred before cooking to mimic the texture of pulled pork.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "extra firm tofu",
+          "note": "Press out excess moisture and marinate well to absorb savory flavors.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Offers a chewy texture that holds up well in stir-fries and stews.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "pork chops": {
+    "response": {
+      "original": "pork chops",
+      "substitutes": [
+        {
+          "name": "extra firm tofu",
+          "note": "Press thoroughly before marinating and pan-frying to create a crispy exterior.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Thick-cut seitan provides a dense, chewy texture that holds up well to pan-searing and heavy sauces.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "portobello mushroom caps",
+          "note": "Marinate and grill or sear the caps for a juicy, savory main course replacement.",
+          "ratio": "1 cap per 1 pork chop",
+          "role": "other"
+        }
+      ]
+    }
+  },
+  "pork roast": {
+    "response": {
+      "original": "pork roast",
+      "substitutes": [
+        {
+          "name": "young green jackfruit",
+          "note": "Rinse canned jackfruit thoroughly and simmer with rich seasonings to mimic cooked shredded pork.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Braise or roast seitan in savory broth to absorb flavor and replicate a chewy, meaty texture.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "king oyster mushrooms",
+          "note": "Shred or slice caps and stems, then roast with oil and spices for a tender, savory result.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "pork tenderloin": {
+    "response": {
+      "original": "pork tenderloin",
+      "substitutes": [
+        {
+          "name": "extra firm tofu",
+          "note": "Press out excess moisture and marinate to absorb flavors and mimic the mild taste of pork.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Provides a chewy, meat-like texture ideal for roasting, sautéing, or stir-frying.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "king oyster mushroom",
+          "note": "Slice into thick medallions and sear to replicate the tender bite of pork tenderloin.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "sausage": {
+    "response": {
+      "original": "sausage",
+      "substitutes": [
+        {
+          "name": "plant-based sausage",
+          "note": "Provides a direct swap for texture and flavor without altering cooking methods.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "tempeh",
+          "note": "Crumble and season heavily with fennel seeds, sage, and smoked paprika to mimic sausage profile.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "portobello mushrooms",
+          "note": "Finely chop and sauté with savory spices to imitate the hearty texture of sausage crumbles.",
+          "ratio": "1:1 by volume, chopped",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "shrimp": {
+    "response": {
+      "original": "shrimp",
+      "substitutes": [
+        {
+          "name": "king oyster mushroom",
+          "note": "Slice into thick coins and score the surface to mimic the bouncy texture of shrimp.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "extra firm tofu",
+          "note": "Press out excess moisture and season generously before searing or stir-frying.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "canned artichoke hearts",
+          "note": "Drain well and quarter to provide a similar tender bite in scampi or pasta dishes.",
+          "ratio": "1:1 by volume",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "sirloin beef": {
+    "response": {
+      "original": "sirloin beef",
+      "substitutes": [
+        {
+          "name": "seitan",
+          "note": "Seitan provides a chewy texture and meaty bite similar to sirloin when sliced thin and seared.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "portobello mushrooms",
+          "note": "Slice thickly and marinate to replicate the savory umami and texture of beef strips.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "extra firm tofu",
+          "note": "Press thoroughly before slicing and searing to allow maximum absorption of savory marinades.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "sweet italian sausage": {
+    "response": {
+      "original": "sweet italian sausage",
+      "substitutes": [
+        {
+          "name": "plant-based sausage",
+          "note": "Select a sweet Italian seasoned variety or add ground fennel seeds and olive oil while browning.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "tempeh",
+          "note": "Crumble finely and saute with fennel seeds, garlic powder, olive oil, and a small pinch of sugar.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "textured vegetable protein",
+          "note": "Rehydrate in warm vegetable broth before sauteing with crushed fennel seeds, garlic, and sweet paprika.",
+          "ratio": "1:1 by volume (rehydrated)",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "trimmed beef tenderloin": {
+    "response": {
+      "original": "trimmed beef tenderloin",
+      "substitutes": [
+        {
+          "name": "portobello mushrooms",
+          "note": "Provides a juicy, savory bite ideal for high-heat cooking or Beef Wellington.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Offers a chewy, dense texture that closely mimics beef tenderloin steak when seared.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "extra firm tofu",
+          "note": "Press thoroughly and marinate to absorb rich flavors and mimic the tender protein base.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "tuna fish": {
+    "response": {
+      "original": "tuna fish",
+      "substitutes": [
+        {
+          "name": "canned chickpeas",
+          "note": "Coarsely mash the drained chickpeas to mimic the flaky texture of canned tuna.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "mashed white beans",
+          "note": "Use cannellini or navy beans for a soft base that easily absorbs mayo and seaweed seasonings.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "canned green jackfruit",
+          "note": "Rinse and flake the young jackfruit pieces to replicate the fibrous texture of chunk tuna.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "turkey": {
+    "response": {
+      "original": "turkey",
+      "substitutes": [
+        {
+          "name": "extra firm tofu",
+          "note": "Press and freeze before thawing to create a meatier texture that absorbs poultry seasonings well.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Offers a chewy, dense texture that closely mimics the bite of cooked white meat.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "tempeh",
+          "note": "Steam before marinating to remove natural bitterness and enhance flavor absorption.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "unflavored gelatin": {
+    "response": {
+      "original": "unflavored gelatin",
+      "substitutes": [
+        {
+          "name": "agar agar powder",
+          "note": "Agar agar sets firmer than gelatin and must be boiled for one minute to activate.",
+          "ratio": "1 tsp agar powder per 1 tbsp gelatin powder",
+          "role": "binder/gelling"
+        },
+        {
+          "name": "carrageenan",
+          "note": "Best for dairy-based desserts like panna cotta, creating a soft and creamy texture.",
+          "ratio": "1:1 by weight",
+          "role": "binder/gelling"
+        },
+        {
+          "name": "pectin powder",
+          "note": "Requires sugar and acid to gel properly, making it ideal for sweet jellies and jams.",
+          "ratio": "1:1 by weight",
+          "role": "binder/gelling"
+        }
+      ]
+    }
+  },
+  "veal shanks": {
+    "response": {
+      "original": "veal shanks",
+      "substitutes": [
+        {
+          "name": "king oyster mushroom",
+          "note": "Cut the thick stems into cross-wise rounds to replicate the look and meaty texture of shanks in braises.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "seitan",
+          "note": "Use thick seitan cutlets as they hold up well during slow cooking and absorb rich sauces.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        },
+        {
+          "name": "portobello mushroom",
+          "note": "Keep caps whole to serve as the main hearty centerpiece in traditional braised recipes like osso buco.",
+          "ratio": "1:1 by weight",
+          "role": "protein"
+        }
+      ]
+    }
+  },
+  "worcestershire sauce": {
+    "response": {
+      "original": "worcestershire sauce",
+      "substitutes": [
+        {
+          "name": "soy sauce",
+          "note": "Adds savory depth and dark color, though it lacks the tangy acidity of traditional Worcestershire.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "balsamic vinegar",
+          "note": "Provides a similar balance of sweet, tart acidity and fermented depth.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        },
+        {
+          "name": "coconut aminos",
+          "note": "Delivers a slightly sweeter, lower-sodium umami rich flavor.",
+          "ratio": "1:1 by volume",
+          "role": "umami/seasoning"
+        }
+      ]
+    }
+  }
+}

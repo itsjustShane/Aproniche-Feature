@@ -13,13 +13,13 @@ eggs,16,FOODON_00001274,egg food product,high,"FOODON_00001274 represents the ge
 bacon,16,FOODON_00001061,bacon food product,high,"FOODON_00001061 is the general class for bacon food products, which best fits the broad term bacon."
 onions,15,FOODON_00002069,onion food product,high,FOODON_00002069 represents the general onion food product class matching the ingredient.
 garlic,15,FOODON_00001895,garlic food product,high,garlic food product is the general food product class for garlic.
-green pepper,15,FOODON_00001935,green bell pepper food product,high,"Green pepper in culinary contexts typically refers to green bell pepper, for which 'green bell pepper food product' is the general food product class."
+green pepper,15,FOODON_00001935,green bell pepper food product,high,"Green pepper in culinary contexts refers to green bell pepper, making green bell pepper food product the best match."
 ground beef,15,FOODON_00001282,beef (ground),high,"FOODON_00001282 is the most general class for ground beef without specific preparation, fat content, or form limitations."
 chicken breasts,14,FOODON_00002703,chicken breast,high,FOODON_00002703 is the general class for chicken breast without specific state or cut modifiers.
 carrots,12,FOODON_00001687,carrot food product,high,"FOODON_00001687 represents carrot food product, which is the general food product class for carrots."
 sour cream,12,FOODON_03302515,sour cream,high,FOODON_03302515 is the exact match for sour cream.
-brown sugar,12,FOODON_03420156,brown sugar,high,The candidate label is an exact match for the ingredient name.
-cream of chicken soup,12,FOODON_03305127,cream of chicken soup,high,FOODON_03305127 is the exact generic match for cream of chicken soup.
+brown sugar,12,FOODON_03420156,brown sugar,high,FOODON_03420156 is the exact match for brown sugar.
+cream of chicken soup,12,FOODON_03305127,cream of chicken soup,high,The ingredient name is an exact match for the candidate class label 'cream of chicken soup'.
 butter,12,FOODON_03310351,butter,high,FOODON_03310351 is the exact match for butter.
 cream cheese,12,FOODON_03301889,cream cheese,high,FOODON_03301889 is the exact match for standard cream cheese.
 mayonnaise,11,FOODON_03301440,mayonnaise,high,FOODON_03301440 is the exact generic match for mayonnaise.
@@ -35,9 +35,9 @@ mustard,8,FOODON_00002053,mustard food product,high,"FOODON_00002053 is the gene
 potatoes,8,FOODON_03315354,potato,high,FOODON_03315354 is the standard general class for potato.
 cheddar cheese,8,FOODON_03302458,cheddar cheese,high,FOODON_03302458 is an exact label match for cheddar cheese.
 pineapple,8,FOODON_00003459,pineapple,high,FOODON_00003459 is an exact match for the ingredient pineapple.
-garlic powder,8,FOODON_03301844,garlic powder,high,FOODON_03301844 is the exact match for garlic powder.
-cornstarch,8,NONE,,,no FoodOn label contains any word of this name
-chili powder,7,FOODON_03302030,chili powder,high,Exact match for chili powder.
+garlic powder,8,FOODON_03301844,garlic powder,high,The candidate 'garlic powder' is an exact match for the ingredient.
+cornstarch,8,FOODON_00005791,corn starch,high,Cornstarch is synonymous with corn starch.
+chili powder,7,FOODON_03302030,chili powder,high,FOODON_03302030 is an exact match for chili powder.
 pork chops,7,FOODON_00001049,pork chop food product,high,Matches the general pork chop food product category without specifying raw or cooked state or specific cut location.
 vegetable oil,7,FOODON_03305263,vegetable oil,high,FOODON_03305263 is the exact match for vegetable oil.
 margarine,7,FOODON_00002022,margarine food product,high,FOODON_00002022 is the general food product class for margarine.
@@ -46,14 +46,14 @@ egg,6,FOODON_00001274,egg food product,high,FOODON_00001274 is the general food 
 oil,6,NONE,,high,"None of the candidates represent generic oil, as all provided options are specific types of oil or related items."
 broccoli,5,FOODON_00001666,broccoli food product,high,FOODON_00001666 is the general class for broccoli as a food product.
 olive oil,5,FOODON_03301826,olive oil,high,FOODON_03301826 is an exact match for the general food product 'olive oil'.
-barbecue sauce,5,FOODON_03544109,41090 - barbecue or steak sauces (efsa foodex2),high,FOODON_03544109 specifically represents barbecue and steak sauces.
+barbecue sauce,5,FOODON_03544109,41090 - barbecue or steak sauces (efsa foodex2),high,"FOODON_03544109 represents barbecue or steak sauces, which directly matches the ingredient."
 pork,5,FOODON_00001038,pork meat food product,high,FOODON_00001038 (pork meat food product) is the most general class matching pork meat.
-bread crumbs,5,NONE,,high,None of the candidate classes represent standard bread crumbs (only imitation bread crumb or general/specific breads are listed).
+bread crumbs,5,NONE,,high,None of the candidate classes represent standard bread crumbs.
 shrimp,5,FOODON_00002239,shrimp food product,high,FOODON_00002239 represents the general food product class for shrimp.
-soy sauce,5,FOODON_00001235,soy sauce food product,high,FOODON_00001235 represents the general food product class for soy sauce.
-oleo,5,NONE,,,no FoodOn label contains any word of this name
+soy sauce,5,FOODON_00001235,soy sauce food product,high,FOODON_00001235 is the general food product class representing soy sauce.
+oleo,5,FOODON_03301672,margarine,high,Oleo is a common synonym for margarine.
 beef,5,NONE,,high,"None of the provided candidates represents general beef meat, only specific cuts, organs, or prepared dishes."
-tomato soup,5,FOODON_00002317,tomato soup food product,high,FOODON_00002317 is the general food product class for tomato soup.
+tomato soup,5,FOODON_00002317,tomato soup food product,high,FOODON_00002317 is the general food product class matching tomato soup.
 vanilla,5,FOODON_00002328,vanilla bean food product,high,"FOODON_00002328 represents vanilla bean food product, which is the general class for vanilla as a food ingredient."
 paprika,5,FOODON_03301223,paprika (ground),high,Paprika as a common culinary spice refers to ground paprika.
 black pepper,5,FOODON_00001650,black pepper food product,high,FOODON_00001650 is the general food product class for black pepper.
@@ -65,28 +65,28 @@ beans,4,FOODON_00002753,bean,high,FOODON_00002753 is the direct match for the ge
 kidney beans,4,FOODON_00002761,kidney bean,high,FOODON_00002761 is the exact general match for kidney bean.
 parmesan cheese,4,FOODON_00003247,parmesan cheese food product,high,FOODON_00003247 is the general food product class matching parmesan cheese.
 cooking oil,4,FOODON_03302653,cooking oil,high,FOODON_03302653 is an exact match for cooking oil.
-tomato paste,4,FOODON_03301455,tomato paste,high,FOODON_03301455 is the exact match for tomato paste as a general food product.
+tomato paste,4,FOODON_03301455,tomato paste,high,FOODON_03301455 is the exact match for tomato paste.
 sage,4,FOODON_00002217,sage food product,high,FOODON_00002217 represents the general food product class for sage.
 crackers,4,FOODON_00002711,cracker,high,'cracker' is the exact generic match for the ingredient 'crackers'.
 walnuts,4,FOODON_03301364,walnut,high,"FOODON_03301364 is the general class for walnut, matching the ingredient directly."
 cranberries,4,FOODON_00003657,cranberry,high,FOODON_00003657 corresponds directly to cranberry fruit.
-green onion,4,FOODON_03540590,05900 - green onions (efsa foodex2),high,FOODON_03540590 directly matches green onions.
-green peppers,3,FOODON_00001935,green bell pepper food product,high,Chosen as the general food product class representing green bell peppers commonly used in recipes.
-stalks celery,3,FOODON_00003411,celery stalk,high,FOODON_00003411 represents the generic celery stalk which matches the ingredient.
+green onion,4,FOODON_03540590,05900 - green onions (efsa foodex2),high,FOODON_03540590 directly corresponds to green onions.
+green peppers,3,FOODON_00001935,green bell pepper food product,high,green bell pepper food product is the general food product class for green peppers.
+stalks celery,3,FOODON_00003411,celery stalk,high,celery stalk directly matches the ingredient without imposing additional processing or state conditions.
 basil,3,FOODON_00003044,basil food product,high,FOODON_00003044 is the general food product class for basil.
-bay leaves,3,FOODON_00003802,bay leaf,high,FOODON_00003802 is the general food product class for bay leaf.
+bay leaves,3,FOODON_00003802,bay leaf,high,FOODON_00003802 is the general class for bay leaf.
 pepperoni,3,FOODON_03311003,pepperoni,high,FOODON_03311003 is the exact match for pepperoni.
 onion soup,3,FOODON_00002068,onion soup food product,high,FOODON_00002068 is the general food product class representing onion soup.
 ground ginger,3,FOODON_03310490,ginger (ground),high,The candidate 'ginger (ground)' is an exact match for the ingredient.
-curry powder,3,FOODON_03301842,curry powder,high,FOODON_03301842 is the exact match for curry powder.
+curry powder,3,FOODON_03301842,curry powder,high,FOODON_03301842 is the exact match for curry powder as a food product.
 fresh mushrooms,3,FOODON_00002434,mushroom food product,high,Mushroom food product is the general food product class that best matches generic fresh mushrooms.
-cream of celery soup,3,FOODON_03310560,cream of celery soup,high,FOODON_03310560 is the exact match for the general food product cream of celery soup.
+cream of celery soup,3,FOODON_03310560,cream of celery soup,high,FOODON_03310560 is an exact match for cream of celery soup.
 noodles,3,FOODON_03306944,noodle,high,"FOODON_03306944 represents the general concept of a noodle, matching the ingredient directly."
-cold water,3,FOODON_00002340,water food product,high,'water food product' is the general class representing water as a food ingredient.
+cold water,3,FOODON_00002340,water food product,high,"FOODON_00002340 represents water food product, which is the general food class for water as an ingredient."
 pecans,3,FOODON_00003699,pecan,high,FOODON_00003699 ('pecan') is the exact general match for the ingredient.
 oregano,3,FOODON_00002073,oregano food product,high,FOODON_00002073 is the most general food product class for oregano.
 red pepper,3,FOODON_00002191,red bell pepper food product,medium,"Red pepper typically refers to red bell pepper in general culinary contexts, so the food product class for red bell pepper is the best fit."
-shredded cheese,3,FOODON_03307846,cheese (shredded),high,FOODON_03307846 specifically and directly matches shredded cheese.
+shredded cheese,3,FOODON_03307846,cheese (shredded),high,FOODON_03307846 directly matches shredded cheese.
 green onions,3,FOODON_03540590,05900 - green onions (efsa foodex2),high,FOODON_03540590 is an exact match for green onions.
 nuts,3,FOODON_03303171,nut,high,FOODON_03303171 ('nut') is the direct match for the general culinary ingredient 'nuts'.
 carrot,2,FOODON_00001687,carrot food product,high,FOODON_00001687 represents the general carrot food product class.
@@ -94,276 +94,276 @@ hamburger,2,FOODON_03307759,hamburger sandwich,high,FOODON_03307759 represents t
 lean ground beef,2,FOODON_02000425,"beef (ground, lean)",high,"The candidate 'beef (ground, lean)' directly matches the specified ingredient 'lean ground beef'."
 garlic salt,2,FOODON_03307739,garlic salt,high,FOODON_03307739 is an exact match for garlic salt.
 white,2,NONE,,high,The ingredient name 'white' is too ambiguous and incomplete to map to a specific candidate food item.
-parsley flakes,2,FOODON_03309943,parsley flake,high,FOODON_03309943 is the exact match for parsley flakes.
-chili sauce,2,FOODON_03304583,chili sauce,high,FOODON_03304583 is an exact match for chili sauce.
-salad oil,2,FOODON_03306562,salad oil,high,FOODON_03306562 is an exact label match for salad oil.
+parsley flakes,2,FOODON_03309943,parsley flake,high,FOODON_03309943 is the exact match for parsley flake (the singular form of parsley flakes).
+chili sauce,2,FOODON_03304583,chili sauce,high,Exact match with candidate label.
+salad oil,2,FOODON_03306562,salad oil,high,Exact term match for salad oil in the candidate list.
 rosemary,2,FOODON_00002212,rosemary food product,high,FOODON_00002212 is the general food product class for rosemary used as a culinary ingredient.
-whipping cream,2,NONE,,high,None of the candidate classes represent generic whipping cream without specific modifications such as light or sterilized.
-condensed cream,2,NONE,,high,None of the candidates represent condensed cream specifically.
+whipping cream,2,NONE,,high,No candidate specifically represents generic whipping cream without added modifiers such as 'light' or '(sterilized)'.
+condensed cream,2,NONE,,high,No candidate class directly represents condensed cream.
 rotini,2,NONE,,,no FoodOn label contains any word of this name
 peas,2,FOODON_03301300,pea,high,FOODON_03301300 is the direct generic class for pea.
 orange juice,2,FOODON_03301103,orange juice,high,It is an exact string match for the general class representing orange juice.
 fresh broccoli,2,FOODON_00001666,broccoli food product,high,FOODON_00001666 is the general food product class for broccoli.
-mozzarella cheese,2,FOODON_03303578,mozzarella cheese,high,FOODON_03303578 is an exact match for mozzarella cheese.
+mozzarella cheese,2,FOODON_03303578,mozzarella cheese,high,FOODON_03303578 is an exact match for general mozzarella cheese.
 raisins,2,FOODON_03301283,raisin,high,"FOODON_03301283 is the general class for raisin, directly matching the ingredient."
 okra,2,FOODON_00002064,okra food product,high,FOODON_00002064 represents the general food product for okra.
 thyme,2,FOODON_00002312,thyme food product,high,FOODON_00002312 is the general food product class corresponding to thyme.
-hot pepper sauce,2,FOODON_03304006,hot sauce,high,Hot sauce is the standard term and direct class match for hot pepper sauce.
-catsup,2,NONE,,high,None of the candidates represent standard catsup or tomato ketchup.
-flaked coconut,2,FOODON_03305627,coconut (flaked),high,FOODON_03305627 is the exact ontology class for flaked coconut.
-baking soda,2,FOODON_00002385,baking soda,high,The candidate label 'baking soda' is an exact match for the ingredient name.
+hot pepper sauce,2,FOODON_03304006,hot sauce,high,Hot pepper sauce is a standard term for hot sauce.
+catsup,2,FOODON_03301460,tomato ketchup,high,Catsup is a common alternative spelling for standard tomato ketchup.
+flaked coconut,2,FOODON_03305627,coconut (flaked),high,"FOODON_03305627 represents 'coconut (flaked)', which is an exact match for flaked coconut."
+baking soda,2,FOODON_00002385,baking soda,high,FOODON_00002385 is an exact match for baking soda.
 cocoa,2,FOODON_03301072,cocoa,high,FOODON_03301072 is the exact match for cocoa.
-cranberry sauce,2,FOODON_03301244,cranberry sauce,high,FOODON_03301244 is the exact match for cranberry sauce.
+cranberry sauce,2,FOODON_03301244,cranberry sauce,high,FOODON_03301244 is the exact general match for cranberry sauce.
 zucchini,2,FOODON_00002448,zucchini food product,high,FOODON_00002448 is the general food product class representing zucchini.
 all-purpose,2,NONE,,,no FoodOn label contains any word of this name
 soda,2,NONE,,high,None of the candidate classes represent generic soda or carbonated soft drink.
 parsley,2,FOODON_00002084,parsley food product,high,FOODON_00002084 represents the general food product class for parsley.
-american cheese,2,FOODON_03000480,american cheese,high,Exact match for american cheese.
-stuffing mix,2,FOODON_03310702,bread stuffing mix,high,Bread stuffing mix is the exact match for stuffing mix commonly used in recipes.
-tuna fish,2,FOODON_00002320,tuna food product,high,Tuna food product directly represents tuna used as a food ingredient.
+american cheese,2,FOODON_03000480,american cheese,high,FOODON_03000480 is an exact match for american cheese.
+stuffing mix,2,FOODON_03310702,bread stuffing mix,high,bread stuffing mix is the direct food product class matching stuffing mix.
+tuna fish,2,FOODON_00002320,tuna food product,high,FOODON_00002320 represents the general tuna food product class corresponding to the ingredient.
 turkey,2,FOODON_02020418,turkey,high,FOODON_02020418 is the exact ontology class matching the ingredient name turkey.
 shortening,2,FOODON_03301314,shortening,high,Exact label match for the general class of shortening.
-sweet italian sausage,2,FOODON_03317294,italian sausage,high,Italian sausage is the closest general food category matching sweet italian sausage.
+sweet italian sausage,2,FOODON_03317294,italian sausage,medium,'italian sausage' is the closest matching general food product class for sweet Italian sausage.
 nutmeg,2,FOODON_00002061,nutmeg food product,high,nutmeg food product is the general food product class for nutmeg.
 hamburg,2,NONE,,high,"The ingredient 'hamburg' typically refers to hamburger meat/ground beef, which does not match parsley root."
-spaghetti sauce,2,FOODON_03303886,spaghetti sauce,high,FOODON_03303886 is an exact string match for spaghetti sauce.
+spaghetti sauce,2,FOODON_03303886,spaghetti sauce,high,FOODON_03303886 is an exact label match for 'spaghetti sauce'.
 frozen broccoli,2,FOODON_03301384,piece(s) of broccoli (frozen),high,FOODON_03301384 explicitly describes frozen broccoli pieces.
-mayo,2,NONE,,,no FoodOn label contains any word of this name
-swiss cheese,2,FOODON_03303659,swiss cheese,high,FOODON_03303659 is an exact label match for swiss cheese.
-pinto beans,2,FOODON_03309759,pinto bean,high,"FOODON_03309759 is the general class for pinto bean, matching the ingredient directly without specifying a particular processing state."
+mayo,2,FOODON_03301440,mayonnaise,high,Mayo is a common abbreviation for mayonnaise.
+swiss cheese,2,FOODON_03303659,swiss cheese,high,FOODON_03303659 is the exact match for swiss cheese.
+pinto beans,2,FOODON_03309759,pinto bean,high,FOODON_03309759 is the direct and general class for pinto beans.
 apple,2,FOODON_00002473,apple,high,FOODON_00002473 is the exact match for the raw fruit ingredient apple.
 pumpkin,2,FOODON_00003486,pumpkin,high,FOODON_00003486 is the exact general match for pumpkin.
 peanut butter,2,FOODON_03306867,peanut butter,high,It is an exact match for the generic 'peanut butter' candidate.
-baking powder,2,FOODON_03301940,baking powder,high,FOODON_03301940 is the exact match for baking powder.
-mushroom soup,1,FOODON_00002049,mushroom soup food product,high,FOODON_00002049 represents the general food product class for mushroom soup.
+baking powder,2,FOODON_03301940,baking powder,high,FOODON_03301940 is the exact class match for baking powder.
+mushroom soup,1,FOODON_00002049,mushroom soup food product,high,FOODON_00002049 is the general food product class representing mushroom soup.
 pimento,1,NONE,,high,None of the candidate classes represent the general pimento pepper or spice.
-poultry seasoning,1,FOODON_03309964,poultry seasoning (dry),high,The candidate poultry seasoning (dry) directly matches the common herb spice mixture known as poultry seasoning.
-mein noodles,1,FOODON_03303354,chow mein noodle,high,Mein noodles refers to Chinese wheat noodles commonly known as chow mein noodles.
-head lettuce,1,FOODON_00003510,head lettuce,high,FOODON_00003510 is the exact food entity match for head lettuce.
+poultry seasoning,1,FOODON_03309964,poultry seasoning (dry),high,FOODON_03309964 accurately matches poultry seasoning as a dry herb blend.
+mein noodles,1,FOODON_03303354,chow mein noodle,high,Mein noodles specifically refers to chow mein style Chinese wheat noodles.
+head lettuce,1,FOODON_00003510,head lettuce,high,FOODON_00003510 is the exact general food match for head lettuce.
 lesueur peas,1,FOODON_03317199,green pea,high,"LeSueur peas are a brand of canned small green peas, which map to green pea."
-grated cheese,1,FOODON_03302803,grated cheese,high,FOODON_03302803 is an exact label match for grated cheese.
-bacon bits,1,FOODON_00001061,bacon food product,medium,"Bacon bits are a crumbled bacon product, best represented by the general bacon food product class."
+grated cheese,1,FOODON_03302803,grated cheese,high,FOODON_03302803 is an exact match for grated cheese.
+bacon bits,1,FOODON_00001061,bacon food product,medium,Bacon food product is the general category covering bacon products when a specific class for authentic bacon bits is unavailable.
 hot velveeta,1,NONE,,high,None of the candidate classes represent Velveeta or a processed cheese food product.
 chilies,1,NONE,,,no FoodOn label contains any word of this name
 fresh tomatoes,1,FOODON_03301453,tomato,high,"FOODON_03301453 represents the general class for tomato, which best fits fresh tomatoes."
-coarse lean chili meat,1,FOODON_02010236,"animal meat (ground, lean)",high,"Chili meat refers to coarsely ground lean meat, which best matches ground lean animal meat."
-hot chili,1,FOODON_00003744,chili pepper,high,"Hot chili refers to a chili pepper, represented by the chili pepper class."
+coarse lean chili meat,1,FOODON_02010236,"animal meat (ground, lean)",high,"Coarse lean chili meat is coarsely ground lean meat, which corresponds directly to animal meat (ground, lean)."
+hot chili,1,FOODON_00003744,chili pepper,high,"Hot chili refers to hot chili pepper, which matches the chili pepper class."
 seasoning,1,FOODON_03301189,seasoning,high,The ingredient name is an exact match for the candidate class label 'seasoning'.
-ground round,1,FOODON_00002930,ground round,high,FOODON_00002930 is the exact general match for ground round.
+ground round,1,FOODON_00002930,ground round,high,FOODON_00002930 is an exact match for ground round.
 molasses,1,FOODON_03543001,30010 - molasses (efsa foodex2),high,FOODON_03543001 represents the general category for molasses.
-butter beans,1,FOODON_03302053,lima bean,high,Butter bean is a common alternative name for lima bean.
-chili beans,1,NONE,,high,"None of the candidates accurately represent chili beans (beans in chili sauce) without additional ingredients like turtle meat, franks, or tamales."
-frozen lima beans,1,FOODON_03310814,lima bean (frozen),high,FOODON_03310814 directly corresponds to frozen lima beans.
-veal shanks,1,FOODON_00005414,veal shank,high,FOODON_00005414 matches 'veal shank' directly as the general food product class.
-fresh ground black pepper,1,FOODON_00001650,black pepper food product,high,"FOODON_00001650 represents the general black pepper food product class, which is preferred over specific preparation forms."
+butter beans,1,NONE,,high,None of the candidate classes represent butter beans (lima beans) specifically.
+chili beans,1,NONE,,high,"None of the candidate classes represent standard chili beans without specific added meats, soy protein substitution, or broader prepared dishes."
+frozen lima beans,1,FOODON_03310814,lima bean (frozen),high,FOODON_03310814 directly matches 'frozen lima beans'.
+veal shanks,1,FOODON_00005414,veal shank,high,FOODON_00005414 is the exact match for veal shank in its general form.
+fresh ground black pepper,1,FOODON_03306739,black pepper (ground),high,"FOODON_03306739 matches ground black pepper, which accurately represents fresh ground black pepper."
 leeks,1,FOODON_00003670,leek,high,"FOODON_00003670 is the general food class for leek, matching the ingredient directly."
-ground black pepper,1,FOODON_03306739,black pepper (ground),high,FOODON_03306739 corresponds exactly to ground black pepper.
-red bell pepper,1,FOODON_00002191,red bell pepper food product,high,FOODON_00002191 is the general food product class for red bell pepper.
-white wine vinegar,1,FOODON_03301228,wine vinegar,medium,Wine vinegar is the closest available class covering white wine vinegar as no specific term for white wine vinegar is in the candidates.
+ground black pepper,1,FOODON_03306739,black pepper (ground),high,FOODON_03306739 specifically matches both the food item (black pepper) and its state (ground).
+red bell pepper,1,FOODON_00002191,red bell pepper food product,high,FOODON_00002191 is the general food product class representing red bell pepper.
+white wine vinegar,1,FOODON_03301228,wine vinegar,medium,Wine vinegar is the closest available broad category for white wine vinegar.
 joes,1,NONE,,high,"None of the candidate classes represent a generic 'joes' or 'sloppy joe' without specific unmentioned modifiers like frozen, pork mix, or beef filling."
-herb stuffing,1,FOODON_03302493,"bread stuffing (unprepared, seasoned with herbs)",high,"FOODON_03302493 represents bread stuffing seasoned with herbs, which matches herb stuffing."
-bulk sausage,1,FOODON_03542147,21470 - fresh bulk sausages (efsa foodex2),high,"FOODON_03542147 directly matches 'bulk sausages', which refers to raw sausage meat not in casings."
+herb stuffing,1,FOODON_03302493,"bread stuffing (unprepared, seasoned with herbs)",high,"The candidate 'bread stuffing (unprepared, seasoned with herbs)' directly matches the ingredient 'herb stuffing'."
+bulk sausage,1,FOODON_03542147,21470 - fresh bulk sausages (efsa foodex2),high,"FOODON_03542147 explicitly represents fresh bulk sausages, matching the requested ingredient."
 browns,1,NONE,,high,None of the candidate classes represent the ambiguous ingredient 'browns' (e.g. hash browns).
-water chestnuts,1,FOODON_00002342,water chestnut food product,high,FOODON_00002342 represents the general food product class for water chestnuts.
+water chestnuts,1,FOODON_00002342,water chestnut food product,high,"FOODON_00002342 is the general food product class for water chestnut, matching the ingredient best according to the rule."
 kaiser rolls,1,FOODON_03302310,hard roll,high,"A Kaiser roll is a traditional type of hard roll, making hard roll the closest matching class."
 lean round steak,1,FOODON_03310591,beef round steak (raw),high,"Beef round steak is the standard general match for round steak, and lean specifies a quality/cut attribute."
-beef stock,1,NONE,,high,"None of the candidates represent standard beef stock; the options are either too general (meat stock), specific forms (stock cube), or meatless alternatives."
+beef stock,1,NONE,,high,No candidate specifically represents standard beef stock.
 green beans,1,FOODON_00001934,green bean food product,high,FOODON_00001934 is the general food product class representing green beans.
 wine,1,FOODON_03301014,grape wine,high,Grape wine is the standard general category for wine.
 cream of chicken,1,FOODON_03305127,cream of chicken soup,high,'Cream of chicken' is a common recipe shorthand for cream of chicken soup.
-trimmed beef tenderloin,1,FOODON_00003302,beef tenderloin,high,'beef tenderloin' is the general food product class that matches trimmed beef tenderloin.
-condensed beef broth,1,FOODON_03302091,beef broth,high,"Condensed beef broth is a form of beef broth, which is the direct parent category."
-thin sliced potatoes,1,FOODON_03307631,"potato (sliced, raw)",high,"FOODON_03307631 matches raw sliced potatoes, which accurately represents the ingredient."
-crescent rolls,1,FOODON_00002743,roll or bun,medium,"Crescent rolls are a type of yeast or laminated dough roll, making 'roll or bun' the best broader match among the options."
+trimmed beef tenderloin,1,FOODON_00003302,beef tenderloin,high,FOODON_00003302 represents the general food product beef tenderloin.
+condensed beef broth,1,FOODON_03302091,beef broth,high,"Chosen 'beef broth' as it represents the underlying food item, ignoring the processing state (condensed)."
+thin sliced potatoes,1,FOODON_03315354,potato,high,"FOODON_03315354 represents the general food class for potato, which is preferred over specific preparations like raw or sliced."
+crescent rolls,1,NONE,,high,None of the candidate classes represent crescent rolls (croissants); Crescent wheat kernels are a raw wheat cultivar.
 kellogg's croutons,1,FOODON_03540172,01720 - croutons (efsa foodex2),high,"Kellogg's croutons is a brand-specific version of croutons, which matches the candidate class."
-beef tenderloin,1,FOODON_00003302,beef tenderloin,high,FOODON_00003302 is the exact match for the general food product beef tenderloin.
+beef tenderloin,1,FOODON_00003302,beef tenderloin,high,FOODON_00003302 is an exact match for beef tenderloin as a general food product.
 gorgonzola,1,FOODON_00001031,gorgonzola cheese food product,high,FOODON_00001031 is the general food product class corresponding to gorgonzola cheese.
 broiler-fryer chicken,1,FOODON_00001040,chicken meat food product,high,"Broiler-fryer chicken refers to young chicken meat used as a food ingredient, best matching chicken meat food product."
 olives,1,FOODON_00002066,olive food product,high,"FOODON_00002066 is the general food product class for olives, representing the ingredient broadly without specific preparation or color restrictions."
-green food coloring,1,NONE,,high,No candidate corresponds to generic green food coloring; FOODON_03413112 refers specifically to Green S food dye.
+green food coloring,1,NONE,,high,None of the candidate classes represent generic green food coloring.
 accent,1,NONE,,,no FoodOn label contains any word of this name
 raspberries,1,FOODON_00003433,raspberry,high,FOODON_00003433 is the exact match for the fruit raspberries.
-unflavored gelatin,1,FOODON_03304765,gelatin (unflavored),high,FOODON_03304765 is an exact match for unflavored gelatin.
+unflavored gelatin,1,FOODON_03304765,gelatin (unflavored),high,FOODON_03304765 directly matches the ingredient name unflavored gelatin.
 ginger ale,1,FOODON_03307130,ginger ale,high,FOODON_03307130 is the exact match for ginger ale.
-raspberry ginger,1,NONE,,high,No candidate class represents the combination of raspberry and ginger as a single food product.
+raspberry ginger,1,NONE,,high,None of the candidate classes represent the combination ingredient 'raspberry ginger'.
 yeast,1,FOODON_03411345,yeast,high,Exact label match for general yeast.
 buttermilk,1,FOODON_00001067,buttermilk food product,high,FOODON_00001067 represents the general food product class for buttermilk.
-vanilla flavoring,1,NONE,,high,No candidate specifically represents vanilla flavoring.
-almond flavoring,1,NONE,,high,None of the candidate classes represent almond flavoring or extract.
+vanilla flavoring,1,NONE,,high,No candidate specifically matches vanilla flavoring.
+almond flavoring,1,NONE,,high,None of the candidate classes represent almond flavoring specifically.
 cake flour,1,FOODON_03311511,cake flour,high,FOODON_03311511 is the exact match for cake flour.
 puffy pastry,1,FOODON_00005804,pastry,high,"Puffy pastry (puff pastry) is a type of pastry, so it best maps to the general pastry class."
 allspice,1,FOODON_00002667,allspice,high,FOODON_00002667 is the general class for allspice as a food product.
 cinnamon,1,FOODON_03301175,cinnamon,high,FOODON_03301175 is the exact match for cinnamon as a culinary spice and food ingredient.
 peaches,1,FOODON_03401872,10005912 - peaches (gs1 gpc),high,FOODON_03401872 directly represents peaches as a food category.
 tapioca,1,FOODON_03307663,tapioca,high,FOODON_03307663 is the exact match for tapioca as a general food product.
-powdered sugar,1,FOODON_00005514,sugar (powdered),high,"FOODON_00005514 specifically represents sugar in powdered form, matching the ingredient directly."
+powdered sugar,1,FOODON_00005514,sugar (powdered),high,"FOODON_00005514 matches sugar in powdered form, which directly corresponds to powdered sugar."
 fresh spinach,1,FOODON_03401356,50350500 - spinach (fresh) (gs1 gpc),high,FOODON_03401356 directly corresponds to fresh spinach.
 bell peppers,1,FOODON_00003013,bell pepper food product,high,FOODON_00003013 is the general food product class for bell peppers.
-red bell peppers,1,FOODON_00002191,red bell pepper food product,high,FOODON_00002191 is the general food product class matching red bell peppers.
-pickle spice,1,NONE,,high,No candidate specifically represents pickle spice or pickling spice blend.
-beef brisket,1,FOODON_02000189,beef brisket,high,FOODON_02000189 is an exact match for the general food product beef brisket.
-onion sauce,1,NONE,,high,None of the candidate classes represent onion sauce specifically.
-safflower oil,1,FOODON_03302780,safflower oil,high,FOODON_03302780 is an exact label match for safflower oil.
-broccoli florets,1,FOODON_00003405,broccoli floret,high,FOODON_00003405 is the exact match for broccoli floret without specific raw or cooked constraints.
-orange sections,1,FOODON_03309832,orange (raw),high,"Orange sections are raw segments of orange fruit, best represented by the general raw orange class."
-condensed beef,1,NONE,,high,No candidate class directly represents condensed beef or condensed beef broth/soup.
-chicken stock,1,NONE,,high,"None of the candidates represent generic liquid chicken stock without specific qualifications like meatless, fat removed, or stock cubes."
+red bell peppers,1,FOODON_00002191,red bell pepper food product,high,FOODON_00002191 is the general food product class representing red bell pepper.
+pickle spice,1,NONE,,high,"None of the candidate classes represent pickling spice, as the candidates only include generic spice classes or types of pickles."
+beef brisket,1,FOODON_02000189,beef brisket,high,It is an exact label match for generic beef brisket without specific cut or state specifications.
+onion sauce,1,NONE,,high,None of the candidate classes represent onion sauce.
+safflower oil,1,FOODON_03302780,safflower oil,high,FOODON_03302780 is an exact match for safflower oil.
+broccoli florets,1,FOODON_00003405,broccoli floret,high,FOODON_00003405 is the exact match for broccoli floret without specific variety or state constraints.
+orange sections,1,FOODON_00002071,orange food product,medium,Orange food product is the best general class covering edible orange fruit parts such as sections.
+condensed beef,1,NONE,,high,None of the candidate classes represent condensed beef broth or soup.
+chicken stock,1,NONE,,high,No candidate explicitly represents generic liquid chicken stock.
 tenderizer,1,FOODON_03301313,meat tenderizer,high,"Tenderizer in a recipe context refers directly to meat tenderizer, which is the general product class."
 uncle ben's,1,NONE,,,no FoodOn label contains any word of this name
-golden mushroom soup,1,FOODON_00002049,mushroom soup food product,high,"Golden mushroom soup is a type of mushroom soup, making mushroom soup food product the most appropriate general class."
+golden mushroom soup,1,FOODON_00002049,mushroom soup food product,high,"Golden mushroom soup is a variety of mushroom soup, which fits under the general mushroom soup food product category."
 white wine,1,FOODON_03310273,white wine,high,FOODON_03310273 is the exact match for white wine.
 fresh garlic,1,FOODON_00001895,garlic food product,high,FOODON_00001895 is the general food product class representing garlic.
 fresh parsley,1,FOODON_00002084,parsley food product,high,"FOODON_00002084 represents the general parsley food product class, which is preferred over specific preparations per the rules."
-red wine,1,FOODON_03310272,red wine,high,FOODON_03310272 is an exact match for red wine.
-new red potatoes,1,FOODON_00003769,red potato,high,Red potato is the general food class that best matches new red potatoes.
+red wine,1,FOODON_03310272,red wine,high,FOODON_03310272 is an exact label match for red wine.
+new red potatoes,1,FOODON_00003769,red potato,high,"FOODON_00003769 represents red potatoes, which is the general food product class for new red potatoes."
 ground pepper,1,FOODON_03301526,pepper (ground),high,FOODON_03301526 directly matches ground pepper.
 cayenne pepper,1,FOODON_00003798,cayenne pepper,high,FOODON_00003798 is an exact match for the general food product class 'cayenne pepper'.
-oyster soup crackers,1,FOODON_00002711,cracker,medium,"Oyster soup crackers are a specific type of cracker, so the general cracker class is the closest match."
+oyster soup crackers,1,FOODON_00002711,cracker,medium,"Oyster soup crackers are a specific variety of cracker, so the broader cracker class is the best match available."
 creole seasoning,1,NONE,,high,None of the candidate classes specifically represent creole seasoning.
 pork roast,1,FOODON_00004480,pork roast,high,Exact match for the general pork roast food product class.
-garlic pepper,1,NONE,,high,None of the candidate classes represent the spice blend garlic pepper.
+garlic pepper,1,NONE,,high,"No candidate class specifically represents garlic pepper, which is a blend of garlic and pepper."
 frozen spinach,1,FOODON_03301376,spinach (frozen),high,FOODON_03301376 directly matches frozen spinach.
-light cream cheese,1,FOODON_03301889,cream cheese,medium,"FOODON_03301889 represents cream cheese, which is the broader food category for light cream cheese."
-lemon peel,1,FOODON_03306143,lemon peel,high,FOODON_03306143 is an exact match for lemon peel as a general food term.
-pepper sauce,1,FOODON_03304000,pepper sauce,high,FOODON_03304000 is an exact label match for pepper sauce.
+light cream cheese,1,FOODON_03301889,cream cheese,high,"Light cream cheese is a reduced-fat variation of cream cheese, so it maps best to the general cream cheese class."
+lemon peel,1,FOODON_03306143,lemon peel,high,FOODON_03306143 is the exact general match for lemon peel.
+pepper sauce,1,FOODON_03304000,pepper sauce,high,The ingredient name matches the ontology class label exactly.
 bread,1,FOODON_03000288,bread,high,Exact label match for bread.
 worcestershire,1,FOODON_03305003,worcestershire sauce,high,'worcestershire' in cooking contexts is a common abbreviation for Worcestershire sauce.
 large shells,1,NONE,,high,None of the candidate classes refer to pasta shells or any matching food product for 'large shells'.
-pizza sauce,1,FOODON_03306786,pizza sauce,high,FOODON_03306786 is an exact label match for pizza sauce.
+pizza sauce,1,FOODON_03306786,pizza sauce,high,FOODON_03306786 is the exact match for pizza sauce.
 sticks,1,NONE,,high,The term 'sticks' is too ambiguous to map to a specific food item without additional context.
 clams,1,FOODON_00001291,clam food product,high,clam food product is the standard general class for clams as a food ingredient.
 head cabbage,1,FOODON_00001677,cabbage head food product,high,FOODON_00001677 represents the general food product class for a cabbage head.
 bisquick,1,NONE,,,no FoodOn label contains any word of this name
-pork tenderloin,1,FOODON_02000306,pork tenderloin,high,FOODON_02000306 directly matches the ingredient name 'pork tenderloin'.
-amount of oil for browning meat,1,NONE,,high,"None of the candidates represent cooking oil in general; the candidates listed are specific processes, animal feed, or specific crop sources for oil."
+pork tenderloin,1,FOODON_02000306,pork tenderloin,high,FOODON_02000306 is the exact general match for pork tenderloin.
+amount of oil for browning meat,1,NONE,,high,None of the candidate classes represent cooking oil or edible oil as a food product.
 sauerkraut,1,FOODON_03301397,sauerkraut,high,FOODON_03301397 is the exact general class for sauerkraut.
 germ,1,FOODON_03420182,seed germ,medium,Seed germ is the general class representing the germ component of seeds and grains.
 lean pork,1,FOODON_00001038,pork meat food product,medium,"FOODON_00001038 represents general pork meat food product, which encompasses lean pork cuts or lean pork meat."
 ginger root,1,FOODON_00003717,ginger root,high,FOODON_00003717 is the exact general match for ginger root.
 apple juice,1,FOODON_00001059,apple juice,high,FOODON_00001059 is the exact match for general apple juice.
 frozen shrimp,1,FOODON_03301169,shrimp (frozen),high,FOODON_03301169 directly represents frozen shrimp without specifying additional preparation steps like cooked or breaded.
-green bell pepper,1,FOODON_00001935,green bell pepper food product,high,FOODON_00001935 is the general food product class for green bell pepper.
-steak sauce,1,FOODON_03544109,41090 - barbecue or steak sauces (efsa foodex2),high,FOODON_03544109 explicitly covers barbecue or steak sauces.
+green bell pepper,1,FOODON_00001935,green bell pepper food product,high,FOODON_00001935 is the general food product class that directly matches green bell pepper.
+steak sauce,1,FOODON_03544109,41090 - barbecue or steak sauces (efsa foodex2),high,FOODON_03544109 directly covers steak sauces in its label.
 corn,1,NONE,,high,"None of the candidate classes represent plain corn, only specific processed corn products or dishes."
-turkey stuffing,1,FOODON_03307204,stuffing for turkey,high,"FOODON_03307204 specifically represents stuffing for turkey, which matches turkey stuffing."
-turkey gravy,1,NONE,,high,None of the candidate classes specifically represent turkey gravy.
+turkey stuffing,1,FOODON_03307204,stuffing for turkey,high,"Turkey stuffing refers to stuffing intended for or prepared with turkey, which matches stuffing for turkey."
+turkey gravy,1,NONE,,high,"None of the candidates represent turkey gravy specifically, though general gravy and other specific gravy types are listed."
 pimentos,1,NONE,,high,"None of the candidate classes represent the pimento pepper ingredient directly without being a specific preparation, flavor, or cheese product."
 potato chips,1,FOODON_03301833,potato chip,high,FOODON_03301833 is the exact general match for potato chip.
 almonds,1,FOODON_00003523,almond,high,FOODON_00003523 is the exact general class for almond.
-beef cubes,1,NONE,,high,None of the candidate classes represent cubed or diced beef meat.
-stew meat,1,NONE,,high,None of the candidates represent generic stew meat; they are either specific animal stew meats (like beef or elk) or prepared stew dishes.
-red kidney beans,1,FOODON_03309779,red kidney bean,high,FOODON_03309779 matches the general red kidney bean food item directly.
-shredded red cabbage,1,FOODON_00002922,red cabbage head,high,red cabbage head is the general food product class representing red cabbage.
+beef cubes,1,NONE,,high,None of the candidates represent beef meat cut into cubes.
+stew meat,1,NONE,,high,No candidate represents generic stew meat without specifying a particular animal or referring to a prepared stew dish.
+red kidney beans,1,FOODON_03309779,red kidney bean,high,FOODON_03309779 is the exact general match for red kidney bean.
+shredded red cabbage,1,FOODON_00002922,red cabbage head,high,Shredded red cabbage is red cabbage head that has been cut into shreds.
 dried basil,1,FOODON_03000016,basil leaf (dried),high,FOODON_03000016 specifically matches dried basil leaves.
-mushroom stems,1,NONE,,high,No candidate class represents generic mushroom stems without specific canned processing or referring to plant stems.
-ham cubes,1,FOODON_00005591,ham,high,"Ham cubes are simply ham cut into diced pieces, matching the generic ham class."
+mushroom stems,1,NONE,,high,"None of the candidates represent fresh or general mushroom stems, as the available mushroom stem option is specifically canned."
+ham cubes,1,FOODON_00005591,ham,high,"Ham cubes refers to ham cut into small square pieces, which maps to ham."
 tomato,1,FOODON_03301453,tomato,high,FOODON_03301453 is the exact and most direct match for the general ingredient tomato.
 italian seasoning,1,NONE,,high,None of the candidate classes represent Italian seasoning specifically.
 elbow macaroni,1,FOODON_03303924,macaroni elbow,high,The class 'macaroni elbow' directly matches the ingredient name 'elbow macaroni'.
-italian spices,1,FOODON_03303380,spice food product,medium,"Italian spices is a type of spice food product, though a specific class for Italian seasoning is not present in the candidates."
+italian spices,1,FOODON_03303380,spice food product,medium,"Italian spices is a type of spice food product, but there is no specific class for Italian seasoning/spices in the candidates."
 fryer,1,NONE,,high,"The term 'fryer' in recipes typically refers to a young chicken or a cooking appliance, which is distinct from a fryer-roaster turkey."
 dressing,1,FOODON_03315498,dressing,high,FOODON_03315498 is an exact match for general dressing.
-yellow onions,1,FOODON_00003517,yellow onion,high,FOODON_00003517 represents the general food entity for yellow onion without restricting to a specific raw or cooked state.
-fish sauce,1,FOODON_03317197,fish sauce,high,The candidate 'fish sauce' is an exact match for the ingredient.
-granulated sugar,1,FOODON_03301073,sugar (granulated),high,sugar (granulated) is an exact match for granulated sugar.
-steamed rice,1,FOODON_03304585,rice (steamed),high,"FOODON_03304585 represents rice (steamed), which directly matches the ingredient."
+yellow onions,1,FOODON_00003517,yellow onion,high,"FOODON_00003517 is the general food class for yellow onions, matching the ingredient directly without specifying a preparation."
+fish sauce,1,FOODON_03317197,fish sauce,high,FOODON_03317197 is an exact match for general fish sauce.
+granulated sugar,1,FOODON_03301073,sugar (granulated),high,sugar (granulated) directly matches the ingredient granulated sugar.
+steamed rice,1,FOODON_03304585,rice (steamed),high,FOODON_03304585 ('rice (steamed)') directly matches the specified ingredient 'steamed rice'.
 cucumber,1,FOODON_00003415,cucumber,high,FOODON_00003415 is the exact match for cucumber as a general food item.
 pastry,1,FOODON_00005804,pastry,high,FOODON_00005804 is an exact label match for the general term pastry.
-chili seasoning mix,1,FOODON_03303355,chili seasoning,high,Chili seasoning is the exact semantic match for chili seasoning mix.
-yellow rice,1,FOODON_03307145,yellow rice mix,medium,Yellow rice mix is the most specific candidate matching yellow rice as a food product or ingredient.
-cream of cheddar cheese soup,1,FOODON_00003018,cheese soup,medium,"Cheese soup is the closest broad category for cream of cheddar cheese soup, though it does not specify the cheddar cheese or cream base."
+chili seasoning mix,1,FOODON_03303355,chili seasoning,high,chili seasoning directly corresponds to the specified chili seasoning mix.
+yellow rice,1,FOODON_03307145,yellow rice mix,medium,Yellow rice mix is the closest candidate representing yellow rice food products.
+cream of cheddar cheese soup,1,NONE,,high,None of the candidate classes specifically represent cream of cheddar cheese soup.
 shredded lettuce,1,FOODON_03311280,lettuce (shredded),high,FOODON_03311280 directly represents shredded lettuce.
 fritos,1,NONE,,,no FoodOn label contains any word of this name
 ground pork,1,FOODON_03309969,pork (ground or minced),high,"FOODON_03309969 represents general ground or minced pork without specific modifiers like lean, raw, or frozen."
 cabbage,1,FOODON_00001016,cabbage food product,high,FOODON_00001016 is the general food product class for cabbage.
-dill weed,1,FOODON_00001811,dill food product,high,"FOODON_00001811 is the general food product class representing dill, which encompasses dill weed."
-chili seasoning,1,FOODON_03303355,chili seasoning,high,The ingredient name matches the ontology label exactly.
+dill weed,1,FOODON_00001811,dill food product,high,dill food product is the general food product class representing dill and dill weed.
+chili seasoning,1,FOODON_03303355,chili seasoning,high,FOODON_03303355 is an exact match for chili seasoning.
 red kidney,1,FOODON_03309779,red kidney bean,high,"Red kidney is a common shorthand for red kidney bean, which directly matches the general class."
-catsup bottle water,1,FOODON_00002340,water food product,medium,"Catsup bottle water refers to water swished in a ketchup bottle to retrieve remaining sauce, which is fundamentally water food product."
-garlic juice,1,FOODON_03306163,garlic juice,high,FOODON_03306163 is an exact match for garlic juice.
-shredded mozzarella,1,FOODON_03303578,mozzarella cheese,high,"FOODON_03303578 represents the base food product 'mozzarella cheese', ignoring the physical form 'shredded'."
+catsup bottle water,1,NONE,,high,None of the candidate classes represent water rinsed from or added to a catsup bottle.
+garlic juice,1,FOODON_03306163,garlic juice,high,Exact label match for garlic juice.
+shredded mozzarella,1,FOODON_03303578,mozzarella cheese,high,"Chosen mozzarella cheese as the general food product class, ignoring the shredded preparation form per Rule 2."
 cheddar,1,FOODON_03302458,cheddar cheese,high,"Cheddar directly refers to cheddar cheese, which matches the general class FOODON_03302458."
-ricotta cheese,1,FOODON_03302908,ricotta cheese,high,The ingredient name directly matches the label of FOODON_03302908.
+ricotta cheese,1,FOODON_03302908,ricotta cheese,high,FOODON_03302908 is an exact label match for the ingredient 'ricotta cheese'.
 chunky,1,FOODON_03000678,chunky,high,The ingredient name matches the exact label of the FoodOn class.
 lasagne noodles,1,FOODON_03306124,lasagna noodle,high,Lasagna noodle directly matches lasagne noodles as a spelling variant.
-plain yogurt,1,FOODON_03301502,yogurt (plain),high,"FOODON_03301502 specifically represents plain yogurt, matching the ingredient exactly."
-crab meat,1,FOODON_02021785,piece(s) of crab meat,high,"FOODON_02021785 represents piece(s) of crab meat, which is the closest general match for the ingredient."
-tabasco sauce,1,FOODON_03544120,41200 - tabasco sauce (efsa foodex2),high,The candidate is an exact match for tabasco sauce.
+plain yogurt,1,FOODON_03301502,yogurt (plain),high,FOODON_03301502 matches plain yogurt directly.
+crab meat,1,FOODON_02021785,piece(s) of crab meat,high,FOODON_02021785 corresponds directly to piece(s) of crab meat as a generic food ingredient.
+tabasco sauce,1,FOODON_03544120,41200 - tabasco sauce (efsa foodex2),high,Exact match for tabasco sauce.
 ground turkey,1,FOODON_02020577,turkey meat (ground),high,FOODON_02020577 directly represents ground turkey meat without specifying fat content or cooking state.
 tater,1,NONE,,high,"'Tater' is a colloquial term for potato, which is distinct from a 'tater tot'."
-spanish olive oil,1,FOODON_03301826,olive oil,high,"Spanish olive oil is a geographical variety of olive oil, which maps best to the general olive oil class."
+spanish olive oil,1,FOODON_03301826,olive oil,high,"Spanish olive oil is a variety of olive oil based on origin, so it matches the general olive oil class."
 lemon,1,FOODON_03315104,lemon,high,FOODON_03315104 is the exact match for the whole lemon fruit used as an ingredient.
 egg noodles,1,FOODON_03301006,noodle (egg),high,FOODON_03301006 represents egg noodles directly as a general food product.
 cream soup,1,FOODON_03305129,cream soup,high,FOODON_03305129 is an exact name and concept match for cream soup.
-black olives,1,FOODON_00001648,black olive food product,high,FOODON_00001648 represents the general food product class for black olives.
+black olives,1,FOODON_00001648,black olive food product,high,FOODON_00001648 is the general food product class for black olives.
 sirloin beef,1,FOODON_02000145,beef sirloin,high,"FOODON_02000145 is the general food product class for beef sirloin, matching the ingredient name."
-thin slices ginger,1,FOODON_00001901,ginger food product,high,FOODON_00001901 is the general food product class for ginger.
+thin slices ginger,1,FOODON_00001901,ginger food product,high,Ginger food product is the general food class for ginger ingredients.
 vegetables,1,FOODON_00003816,vegetable,high,The term 'vegetables' is the plural form of the exact candidate match 'vegetable'.
-oyster sauce,1,FOODON_03317654,oyster sauce,high,FOODON_03317654 is the exact match for oyster sauce.
+oyster sauce,1,FOODON_03317654,oyster sauce,high,FOODON_03317654 is an exact match for oyster sauce.
 peppercorns,1,FOODON_03310070,peppercorn,high,FOODON_03310070 is the exact class match for general peppercorn.
-firm fleshed fish,1,FOODON_00003594,fish meat,high,Firm fleshed fish refers to fish meat with a firm texture used as a culinary ingredient.
+firm fleshed fish,1,FOODON_00003594,fish meat,medium,Firm fleshed fish refers to fish meat characterized by its firm texture.
 lime,1,FOODON_00003661,lime,high,FOODON_00003661 is the exact generic food class for lime.
-baby food,1,FOODON_03401273,USDA SR baby foods (0300),high,FOODON_03401273 is the general USDA SR category for baby foods.
-regular strength chicken broth,1,FOODON_03303004,chicken broth,high,"FOODON_03303004 is the exact match for chicken broth, which covers regular strength chicken broth."
+baby food,1,FOODON_03401273,USDA SR baby foods (0300),medium,FOODON_03401273 represents the general category of baby foods.
+regular strength chicken broth,1,FOODON_03303004,chicken broth,high,Chicken broth is the direct ontological match for regular strength chicken broth.
 sherry,1,FOODON_03310760,sherry,high,FOODON_03310760 is the exact match for sherry as a general food product.
-taco mix,1,NONE,,high,None of the candidates specifically represent taco mix or taco seasoning mix.
-dressing mix,1,NONE,,high,None of the candidate classes specifically represent a dressing mix.
+taco mix,1,NONE,,high,None of the candidate classes represent taco mix or taco seasoning mix specifically.
+dressing mix,1,NONE,,high,None of the candidate classes specifically represent a dressing mix product.
 whole kernel corn,1,FOODON_03317387,corn kernel,high,corn kernel is the general generic class that matches whole kernel corn without assuming specific processing or cultivars.
 green chilies,1,NONE,,high,None of the candidate classes correspond to green chilies.
-italian salad dressing,1,FOODON_03303447,italian dressing,high,"FOODON_03303447 represents italian dressing, which matches the ingredient."
+italian salad dressing,1,FOODON_03303447,italian dressing,high,italian dressing is synonymous with italian salad dressing.
 fish fillets,1,FOODON_00002679,fish fillet,high,FOODON_00002679 is the exact general class for fish fillet.
-liquid smoke,1,FOODON_03460110,smoke concentrate,high,Smoke concentrate is the food ontology term corresponding to liquid smoke flavoring.
-broth,1,FOODON_03309462,broth,high,FOODON_03309462 is the exact match for the general food term broth.
-beef short ribs,1,FOODON_00002882,beef short rib,high,"FOODON_00002882 is the general class for beef short rib, matching the ingredient exactly."
+liquid smoke,1,FOODON_03460110,smoke concentrate,high,Smoke concentrate is the standard food ontology term for liquid smoke.
+broth,1,FOODON_00001668,broth or stock food product,high,FOODON_00001668 is the general food product class representing broth or stock.
+beef short ribs,1,FOODON_00002882,beef short rib,high,FOODON_00002882 is the exact general match for beef short rib.
 realemon juice,1,FOODON_03305428,lemon juice,high,"ReaLemon juice is a brand of lemon juice, which directly maps to lemon juice."
 chicken legs,1,FOODON_02020223,chicken leg,high,"FOODON_02020223 is the general class for chicken leg, matching the ingredient without specifying raw, skinless, or specific preparation."
 tomato juice,1,FOODON_03301454,tomato juice,high,FOODON_03301454 is an exact string and semantic match for tomato juice.
 generous,1,NONE,,,no FoodOn label contains any word of this name
 cream,1,FOODON_00001216,cream food product,high,FOODON_00001216 is the general food product class for cream.
-chicken bouillon cubes,1,FOODON_03301431,chicken bouillon cube,high,FOODON_03301431 directly matches the input ingredient chicken bouillon cubes.
-bay leaf,1,FOODON_00003802,bay leaf,high,FOODON_00003802 is an exact match for the general bay leaf product.
+chicken bouillon cubes,1,FOODON_03301431,chicken bouillon cube,high,FOODON_03301431 directly represents chicken bouillon cube.
+bay leaf,1,FOODON_00003802,bay leaf,high,FOODON_00003802 is an exact match for the general ingredient bay leaf.
 curry,1,FOODON_03306648,curry (dish),high,"FOODON_03306648 represents curry (dish), which is the direct general match for curry."
 ground chuck,1,FOODON_00002929,ground chuck,high,FOODON_00002929 is an exact label match for ground chuck.
-hot rice,1,FOODON_00004327,rice,high,"Hot rice refers to rice served at a warm temperature, mapping directly to the general food entity rice."
+hot rice,1,FOODON_00001185,rice food product,high,"Hot rice refers to rice served at a high temperature, which is a rice food product."
 black beans,1,FOODON_00002889,black turtle bean,high,"Black beans in culinary contexts generally refer to black turtle beans, making FOODON_00002889 the most appropriate general class."
-corn tortillas,1,FOODON_03307668,tortilla,medium,"FOODON_03307668 is the class for tortilla, which covers corn tortillas as no specific corn tortilla class is in the candidates."
+corn tortillas,1,FOODON_03307668,tortilla,high,Tortilla is the standard food product class that encompasses corn tortillas.
 salsa,1,FOODON_03310086,salsa,high,FOODON_03310086 is the exact match for the general food product salsa.
-sweet pickles,1,FOODON_03306940,sweet pickle,high,FOODON_03306940 is the exact match for sweet pickle.
+sweet pickles,1,FOODON_03306940,sweet pickle,high,FOODON_03306940 is an exact match for sweet pickles.
 j.f.g. salad dressing,1,FOODON_00001290,salad dressing,high,"J.F.G. is a brand name, so the item maps directly to the general salad dressing class."
-vinegar from pickles,1,FOODON_03301705,vinegar,medium,'Vinegar' is the closest matching food entity for vinegar derived from pickles.
+vinegar from pickles,1,FOODON_03301705,vinegar,medium,"Vinegar from pickles is a type of vinegar, so it maps to the general vinegar class."
 velveeta,1,NONE,,,no FoodOn label contains any word of this name
-italian bread crumbs,1,NONE,,high,No candidate class represents real bread crumbs or Italian bread crumbs specifically.
+italian bread crumbs,1,NONE,,high,None of the candidate classes represent bread crumbs or Italian bread crumbs.
 orange,1,FOODON_00002071,orange food product,high,"FOODON_00002071 represents the general orange food product class, matching the plain ingredient name."
 jell-o,1,NONE,,,no FoodOn label contains any word of this name
 spinach,1,FOODON_00002269,spinach food product,high,FOODON_00002269 represents the general spinach food product class.
-grated monterey,1,FOODON_00004235,Monterey Jack cheese product,high,Monterey Jack cheese product is the general food product class for grated Monterey cheese.
-acorn squash,1,FOODON_00003599,acorn squash,high,FOODON_00003599 is the exact match for acorn squash as a general food product.
-sherry wine,1,FOODON_03310760,sherry,high,Sherry is synonymous with sherry wine.
+grated monterey,1,FOODON_00004235,Monterey Jack cheese product,high,"Grated monterey refers to Monterey Jack cheese, so Monterey Jack cheese product is the best matching general food class."
+acorn squash,1,FOODON_00003599,acorn squash,high,FOODON_00003599 is the general food class that directly matches acorn squash.
+sherry wine,1,FOODON_03310760,sherry,high,"FOODON_03310760 represents sherry, which is synonymous with sherry wine."
 pecan,1,FOODON_00003699,pecan,high,FOODON_00003699 is the exact match for pecan.
-pastry shell,1,FOODON_03400108,"pastry shell, unsweetened (us cfr)",medium,"FOODON_03400108 is the closest matching ontology class for pastry shell, though it specifies unsweetened."
-semi-sweet chocolate pieces,1,FOODON_03303613,chocolate chip (semisweet),high,Semisweet chocolate pieces are synonymous with semisweet chocolate chips.
-caramel ice cream topping,1,NONE,,high,None of the candidate classes represent an ice cream topping or caramel sauce.
-low-fat sour cream,1,FOODON_03000477,light sour cream,high,Light sour cream is the standard ontology class for low-fat sour cream.
-cocoa powder,1,FOODON_03543435,34350 - cocoa powder (efsa foodex2),high,FOODON_03543435 specifically represents cocoa powder.
-wine vinegar,1,FOODON_03301228,wine vinegar,high,FOODON_03301228 is an exact label match for wine vinegar.
+pastry shell,1,FOODON_03400108,"pastry shell, unsweetened (us cfr)",high,FOODON_03400108 directly represents a pastry shell.
+semi-sweet chocolate pieces,1,FOODON_03303613,chocolate chip (semisweet),high,Chocolate chip (semisweet) is the exact match for semi-sweet chocolate pieces.
+caramel ice cream topping,1,NONE,,high,None of the candidate classes accurately represent caramel ice cream topping or caramel sauce.
+low-fat sour cream,1,FOODON_03000477,light sour cream,high,Light sour cream is equivalent to low-fat sour cream.
+cocoa powder,1,FOODON_03543435,34350 - cocoa powder (efsa foodex2),high,FOODON_03543435 directly matches cocoa powder.
+wine vinegar,1,FOODON_03301228,wine vinegar,high,FOODON_03301228 is an exact match for wine vinegar.
 prepared mustard,1,FOODON_03301186,mustard (prepared),high,FOODON_03301186 is the exact match for prepared mustard.
-coarse ground black pepper,1,FOODON_00001650,black pepper food product,high,"FOODON_00001650 is the general food product class for black pepper, preferred over specific preparations like ground."
+coarse ground black pepper,1,FOODON_03306739,black pepper (ground),high,"FOODON_03306739 represents ground black pepper, which accurately matches coarse ground black pepper."
 honey,1,FOODON_00001178,honey food product,high,FOODON_00001178 is the general food product class for honey.
-cooking oats,1,FOODON_00001189,oat food product,high,"Cooking oats refers to oats prepared for food use, matching the general oat food product category."
-yellow cake,1,FOODON_03311632,cake yellow,high,FOODON_03311632 directly corresponds to yellow cake as a general food class.
+cooking oats,1,FOODON_00001189,oat food product,high,Cooking oats refers to an oat food product used for cooking or preparing oatmeal.
+yellow cake,1,FOODON_03311632,cake yellow,high,FOODON_03311632 corresponds to yellow cake as a general food product.
 reserved cake,1,FOODON_00001278,cake food product,high,"Reserved cake refers to a portion of cake set aside in a recipe, which matches the general cake food product."
 white corn syrup,1,FOODON_03301061,corn syrup,high,White corn syrup (also known as light corn syrup) is a type of corn syrup.
 egg whites,1,FOODON_02020001,animal egg white,high,FOODON_02020001 represents generic animal egg white without restricting to a specific bird species or raw/cooked state.
-chocolate chips,1,FOODON_03304096,chocolate chip,high,FOODON_03304096 is the exact singular form match for chocolate chips.
-boiling water,1,FOODON_00004090,boiling water,high,Exact label match for the ingredient.
+chocolate chips,1,FOODON_03304096,chocolate chip,high,FOODON_03304096 is the exact general match for chocolate chips.
+boiling water,1,FOODON_00004090,boiling water,high,FOODON_00004090 is an exact label match for boiling water.
 chocolate cake,1,FOODON_03305417,chocolate cake,high,FOODON_03305417 is an exact match for chocolate cake.
-milk chocolate chips,1,FOODON_03304096,chocolate chip,medium,"FOODON_03304096 represents the general class for chocolate chips, which encompasses milk chocolate chips."
-marshmallow creme,1,FOODON_03311471,marshmallow creme,high,Exact label match for marshmallow creme.
-orange rind,1,FOODON_00005736,orange peel,high,"Orange rind is synonymous with orange peel, which is used as a culinary ingredient."
+milk chocolate chips,1,FOODON_03304096,chocolate chip,medium,FOODON_03304096 (chocolate chip) is the general food class that best matches milk chocolate chips.
+marshmallow creme,1,FOODON_03311471,marshmallow creme,high,The ingredient name 'marshmallow creme' is an exact match for FOODON_03311471.
+orange rind,1,FOODON_00005736,orange peel,high,Orange peel is synonymous with orange rind.
 ginger,1,FOODON_00001901,ginger food product,high,FOODON_00001901 represents the general food product class for ginger.
 pumpkin pie seasoning,1,FOODON_00002876,pumpkin pie spice,high,Pumpkin pie seasoning is synonymous with pumpkin pie spice.
 all-vegetable shortening,1,FOODON_03302604,vegetable shortening,high,All-vegetable shortening is a synonym and direct match for vegetable shortening.
-strawberry jam,1,FOODON_03301124,strawberry jam,high,FOODON_03301124 is an exact match for strawberry jam.
+strawberry jam,1,FOODON_03301124,strawberry jam,high,FOODON_03301124 is the exact match for strawberry jam.
 drippings,1,FOODON_03315430,dripping from food,high,"FOODON_03315430 represents general drippings from food, matching the generic ingredient term."
 strawberry jell-o,1,NONE,,high,None of the candidate classes represent strawberry gelatin dessert or Jell-O.
 bananas,1,FOODON_00004183,banana,high,FOODON_00004183 is the standard match for banana as a food ingredient.

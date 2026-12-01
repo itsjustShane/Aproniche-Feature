@@ -14,9 +14,21 @@ It is a standalone prototype of a feature that will later go into the larger Apr
 | Milestone | Contents | Status |
 |---|---|---|
 | 1 | Skeleton, `config.py`, notebooks 00 (setup check) and 01 (explore FoodOn) | ✅ done |
-| 2 | Notebooks 02 (recipe sample) and 03 (ingredient linking) | ✅ done (92.2% of ingredient occurrences linked) |
-| 3 | Notebooks 04–06, `core.py`, hidden-ingredient facts | not started |
+| 2 | Notebooks 02 (recipe sample) and 03 (ingredient linking) | ✅ done (93.3% of ingredient occurrences linked) |
+| 3 | Notebooks 04–06, `core.py`, hidden-ingredient facts | ✅ done (all test cases pass; bad substitute rejected; 3 showcases work) |
 | 4 | Notebook 07 (evaluation), Streamlit app, `HOW_IT_WORKS.md`, `PRESENTATION_NOTES.md` | not started |
+
+### Changes from the build spec (and why)
+
+| Change | Why |
+|---|---|
+| Python 3.14 instead of 3.12 | Shane's choice; everything was tested on 3.14.7 |
+| FoodOn is loaded with `get_ontology(str(path))` | The spec's `Path.as_uri()` form fails on Windows paths |
+| 3 extra meat roots: *piece of animal*, *piece(s) of animal*, *animal* | FoodOn files butcher's cuts (beef tenderloin, pork roast), animal pieces (crab meat, ground turkey) and "turkey" outside the spec's 4 roots; without these they counted as vegetarian. No egg, dairy or honey class is under them. |
+| SPARQL uses `?x a/rdfs:subClassOf* ex:NonVegetarianIngredient` instead of `?x a ex:NonVegetarianIngredient` | In owlready2, `a` only matches *direct* types, so the spec's query missed ordinary meat (e.g. chicken) and only caught hidden-ingredient items. Notebook 06 demonstrates this and cross-checks all 150 recipes. |
+| Two extra hidden facts: generic *broth* and *broth or stock food product* are non-vegetarian | Shane's decision to treat unspecified broth cautiously (vegetable stock is not affected) |
+| Linker: `config.SEARCH_SYNONYMS` (e.g. broth → stock, seitan → wheat gluten) and a "fair turn" shortlist | FoodOn says "vegetable stock", never "vegetable broth", so good substitutes couldn't be verified; the fair turn stops one common word ("smoked") crowding out the key word ("paprika") |
+| Cached link answers are reused only if the shortlist is the same | If the shortlist changes, it's a different question for Gemini |
 
 ---
 
@@ -73,6 +85,20 @@ Run the notebooks **in order**, top to bottom (in VS Code: **Run All**).
 | `notebooks\01_explore_foodon.ipynb` | Loads FoodOn, searches it, shows family trees, runs a SPARQL query, and demonstrates FoodOn's gaps |
 | `notebooks\02_recipe_sample.ipynb` | Picks the seeded dev (50) and eval (100) recipe sets from RecipeNLG (takes a few minutes) |
 | `notebooks\03_link_ingredients.ipynb` | Links every ingredient name to a FoodOn class (shortlist + Gemini); writes `links.csv` and the review CSV |
+| `notebooks\04_build_project_ontology.ipynb` | Builds our small ontology (FoodOn extract + hidden-ingredient facts + recipes), runs the HermiT reasoner, checks the test cases, saves `ontology\aproniche.owl`; writes Gemini's hidden-fact suggestions for review |
+| `notebooks\05_substitutions.ipynb` | Gemini proposes vegetarian substitutes; each is linked to FoodOn and checked by the reasoner; non-vegetarian ones are rejected (including a planted bad candidate) |
+| `notebooks\06_vegetarianize.ipynb` | End-to-end demo on the three showcase recipes, using the query-time functions in `core.py` |
+
+Notebooks 04–06 take about 1–2 minutes each once the Gemini caches are filled (the committed caches already are).
+
+### Files you can edit by hand
+
+| File | What it's for |
+|---|---|
+| `data\hidden_ingredients.csv` | Facts FoodOn is missing ("worcestershire sauce contains anchovy"). Add a row, then re-run notebooks 04 → 05 → 06. |
+| `data\review\hidden_suggestions.csv` | Gemini's suggested extra facts. Copy any row you agree with into `hidden_ingredients.csv`. Never applied automatically. |
+| `data\review\linking_review.csv` | 50 links to mark correct (y/n), for notebook 07 |
+| `data\review\substitution_review.csv` | 30 substitutions to score 1–5, for notebook 07 |
 
 To run a notebook from PowerShell instead (with `.venv` activated):
 
@@ -109,15 +135,20 @@ Aproniche-Feature/
 ├── requirements.txt       # pinned Python packages
 ├── .env.example           # copy to .env and add your Gemini key
 ├── config.py              # every path and setting, in one place
+├── core.py                # shared functions: Gemini, linker, class copier, query-time checks
 ├── notebooks/             # 00-07, run in order
 ├── app/                   # Streamlit demo (milestone 4)
 ├── data/
 │   ├── raw/               # full_dataset.csv goes here (not committed)
+│   ├── recipes_dev.json   # 50 recipes for building and debugging
+│   ├── recipes_eval.json  # 100 held-out recipes for evaluation
+│   ├── links.csv          # ingredient name -> FoodOn class
+│   ├── hidden_ingredients.csv  # hand-written facts FoodOn is missing
 │   ├── cache/             # saved Gemini responses
 │   └── review/            # CSVs to fill in by hand
 ├── ontology/
 │   ├── foodon.owl         # downloaded by notebook 00 (not committed)
-│   └── aproniche.owl      # our small project ontology (milestone 3)
+│   └── aproniche.owl      # our small project ontology
 └── results/               # evaluation tables and charts (milestone 4)
 ```
 

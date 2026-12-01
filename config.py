@@ -44,7 +44,12 @@ FOODON_URL = "https://raw.githubusercontent.com/FoodOntology/foodon/master/foodo
 PROJECT_OWL = ONTOLOGY_DIR / "aproniche.owl"
 
 # The "web address" (IRI) that names our own ontology and everything we add to it.
-PROJECT_IRI = "http://example.org/aproniche.owl#"
+PROJECT_ONTOLOGY_IRI = "http://example.org/aproniche.owl"
+PROJECT_IRI = PROJECT_ONTOLOGY_IRI + "#"
+
+# Every FoodOn class (and the other OBO ontologies FoodOn borrows from) lives
+# under this prefix, e.g. OBO_PREFIX + "FOODON_00001061" is bacon.
+OBO_PREFIX = "http://purl.obolibrary.org/obo/"
 
 # ---------------------------------------------------------------------------
 # Gemini (the LLM)
@@ -78,9 +83,18 @@ SHORTLIST_SIZE = 15
 # Every Gemini answer is saved here, so re-running a notebook never pays for
 # (or waits for) the same question twice. One JSON file per kind of question.
 LINKING_CACHE_JSON = CACHE_DIR / "linking.json"
+HIDDEN_SUGGESTIONS_CACHE_JSON = CACHE_DIR / "hidden_suggestions.json"
+SUBSTITUTES_CACHE_JSON = CACHE_DIR / "substitutes.json"
 
-# Ingredient -> FoodOn links and the hand-review file (notebook 03).
+# Files written for Shane to review by hand.
 LINKING_REVIEW_CSV = REVIEW_DIR / "linking_review.csv"
+HIDDEN_SUGGESTIONS_CSV = REVIEW_DIR / "hidden_suggestions.csv"
+SUBSTITUTION_REVIEW_CSV = REVIEW_DIR / "substitution_review.csv"
+
+# Notebook 04 asks Gemini about this many ingredients per request.
+HIDDEN_SUGGESTION_BATCH_SIZE = 50
+# Notebook 05 keeps at most this many substitutes per ingredient.
+MAX_SUBSTITUTES = 3
 
 # Little words that don't help find a food in FoodOn ("cup OF flour").
 STOPWORDS = [
@@ -89,6 +103,19 @@ STOPWORDS = [
     "medium", "whole", "ground", "dried", "frozen", "canned", "cooked",
     "boneless", "skinless", "lean", "low", "fat", "free", "light", "optional",
 ]
+
+# Recipe word -> the word FoodOn uses instead. ONE-WAY: when the linker sees
+# the word on the left, it ALSO searches for the words on the right (it still
+# searches the original word too). These are wording differences only; no meat
+# names are mapped (Shane's decision: unlinkable meat names stay "unknown").
+SEARCH_SYNONYMS = {
+    "broth": "stock",            # FoodOn has "vegetable stock", no "vegetable broth"
+    "seitan": "wheat gluten",    # FoodOn has no "seitan"
+    "catsup": "ketchup",
+    "oleo": "margarine",
+    "mayo": "mayonnaise",
+    "cornstarch": "corn starch",
+}
 
 # ---------------------------------------------------------------------------
 # FoodOn "meat roots": anything underneath one of these is non-vegetarian.
@@ -99,6 +126,38 @@ MEAT_ROOT_IDS = {
     "FOODON_00001248": "fish food product",
     "FOODON_00001293": "shellfish food product",
 }
+
+# Three EXTRA roots, added after milestone 2 (Shane's decision, 11/30/26).
+# FoodOn keeps butcher's cuts ("beef tenderloin", "pork roast", "veal shank")
+# and pieces of animals ("crab meat", "ground turkey") in a separate branch
+# that is NOT under the four meat roots above, and "turkey" can link to the
+# animal itself. Without these, the reasoner would call those foods vegetarian.
+# Checked: no egg, dairy or honey class sits underneath any of them.
+EXTRA_MEAT_ROOT_IDS = {
+    "FOODON_00004332": "piece of animal",
+    "FOODON_00004335": "piece(s) of animal",
+    "FOODON_00003004": "animal",
+}
+
+# Gemini's menu for "what hidden meat does this usually contain?" (notebook 04).
+# Each choice points at a FoodOn class; "other animal product" has no single
+# target, so it becomes a plain non_vegetarian fact instead of a contains fact.
+HIDDEN_TARGET_MENU = {
+    "chicken": "FOODON_00001040",           # chicken meat food product
+    "beef": "FOODON_00001134",              # bovine meat food product
+    "pork": "FOODON_00001038",              # pork meat food product
+    "poultry": "FOODON_00001131",           # poultry meat food product
+    "fish": "FOODON_00001248",              # fish food product
+    "anchovy": "FOODON_00001589",           # anchovy food product
+    "shellfish": "FOODON_00001293",         # shellfish food product
+    "other animal product": "",
+}
+
+# The three recipes notebook 06 and the app show first (all from the dev set):
+#   262985 Chicken Cacciatore  - obvious meat (chicken)
+#   174886 Broccoli Chowder    - hidden ingredient (chicken broth)
+#   72425  Crazy Cheese Straws - vegetarian control (parmesan and egg stay)
+SHOWCASE_RECIPE_IDS = [262985, 174886, 72425]
 
 # Test classes from the build spec (Section 2.1), with the label we expect
 # FoodOn to give each one. Notebooks check these at runtime because FoodOn

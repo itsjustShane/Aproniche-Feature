@@ -1,0 +1,13 @@
+foodon_id,label,fact_type,target_id,target_label,source_note
+FOODON_03305003,worcestershire sauce,contains,FOODON_00001589,anchovy food product,Traditional Worcestershire sauce is made with fermented anchovies
+FOODON_03303004,chicken broth,contains,FOODON_00001040,chicken meat food product,Chicken broth is simmered from chicken meat and bones
+FOODON_03302091,beef broth,contains,FOODON_00001134,bovine meat food product,Beef broth is simmered from beef and beef bones
+FOODON_03317197,fish sauce,contains,FOODON_00001248,fish food product,Fish sauce is fermented fish (usually anchovy) and salt
+FOODON_03317654,oyster sauce,contains,FOODON_00001292,oyster food product,Oyster sauce is made from oyster extract
+FOODON_03301431,chicken bouillon cube,contains,FOODON_00001040,chicken meat food product,Chicken bouillon cubes contain chicken stock or chicken fat
+FOODON_03301432,beef bouillon cube,contains,FOODON_00001134,bovine meat food product,Beef bouillon cubes contain beef stock or beef extract
+FOODON_03302051,lard,non_vegetarian,,,Lard is rendered pig fat
+FOODON_03305811,suet (raw),non_vegetarian,,,Suet is raw beef or mutton fat
+FOODON_03315281,gelatin product,non_vegetarian,,,Gelatin is made from animal skin and bones
+FOODON_03309462,broth,non_vegetarian,,,"Unspecified 'broth' is usually meat-based; treated as non-vegetarian to be cautious (Shane's decision, 11/30/26)"
+FOODON_00001668,broth or stock food product,non_vegetarian,,,"Unspecified broth or stock; FoodOn groups it with meat stocks and gravies (vegetable stock is NOT under it); treated as non-vegetarian to be cautious (Shane's decision, 11/30/26)"

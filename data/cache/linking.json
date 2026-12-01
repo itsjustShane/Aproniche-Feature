@@ -4,7 +4,7 @@
       "chosen_id": "FOODON_00003599",
       "confidence": "high",
       "ingredient": "acorn squash",
-      "reason": "FOODON_00003599 is the exact match for acorn squash as a general food product."
+      "reason": "FOODON_00003599 is the general food class that directly matches acorn squash."
     },
     "shortlist": [
       "FOODON_00003599",
@@ -16,12 +16,37 @@
       "FOODON_00004445",
       "FOODON_00003591",
       "FOODON_00003539",
-      "FOODON_00002271",
       "FOODON_00005446",
-      "FOODON_03309486",
+      "FOODON_00002271",
       "FOODON_03301149",
+      "FOODON_03309486",
       "FOODON_00005523",
       "FOODON_03301398"
+    ]
+  },
+  "agar agar powder": {
+    "response": {
+      "chosen_id": "FOODON_03301524",
+      "confidence": "high",
+      "ingredient": "agar agar powder",
+      "reason": "Agar food product is the most appropriate general food product class for agar powder used as an ingredient."
+    },
+    "shortlist": [
+      "FOODON_03000672",
+      "FOODON_03301524",
+      "FOODON_00005239",
+      "FOODON_03411033",
+      "FOODON_03302027",
+      "FOODON_03309871",
+      "FOODON_00005238",
+      "FOODON_00002995",
+      "FOODON_03308714",
+      "FOODON_03302170",
+      "FOODON_03400146",
+      "FOODON_03302030",
+      "FOODON_03301842",
+      "FOODON_03315916",
+      "FOODON_03316462"
     ]
   },
   "all-vegetable shortening": {
@@ -69,7 +94,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "almond flavoring",
-      "reason": "None of the candidate classes represent almond flavoring or extract."
+      "reason": "None of the candidate classes represent almond flavoring specifically."
     },
     "shortlist": [
       "FOODON_00003523",
@@ -77,16 +102,16 @@
       "FOODON_00001587",
       "FOODON_03311437",
       "FOODON_00002666",
+      "FOODON_03301131",
+      "FOODON_00002374",
+      "FOODON_03302532",
+      "FOODON_03306145",
+      "FOODON_03315094",
       "FOODON_00003919",
+      "FOODON_03317664",
       "FOODON_00003157",
-      "FOODON_03411272",
-      "FOODON_03301355",
-      "FOODON_03305617",
-      "FOODON_03310875",
-      "FOODON_00003868",
-      "FOODON_03301436",
-      "FOODON_03301298",
-      "FOODON_03306232"
+      "FOODON_03306236",
+      "FOODON_03411272"
     ]
   },
   "almonds": {
@@ -119,7 +144,7 @@
       "chosen_id": "FOODON_03000480",
       "confidence": "high",
       "ingredient": "american cheese",
-      "reason": "Exact match for american cheese."
+      "reason": "FOODON_03000480 is an exact match for american cheese."
     },
     "shortlist": [
       "FOODON_03000480",
@@ -132,11 +157,11 @@
       "FOODON_03000485",
       "FOODON_03000483",
       "FOODON_03000490",
+      "FOODON_03412177",
       "FOODON_03000287",
+      "FOODON_02021946",
       "FOODON_00001013",
-      "FOODON_03302985",
-      "FOODON_03311032",
-      "FOODON_03306768"
+      "FOODON_03411862"
     ]
   },
   "amount of oil for browning meat": {
@@ -144,7 +169,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "amount of oil for browning meat",
-      "reason": "None of the candidates represent cooking oil in general; the candidates listed are specific processes, animal feed, or specific crop sources for oil."
+      "reason": "None of the candidate classes represent cooking oil or edible oil as a food product."
     },
     "shortlist": [
       "FOODON_03309559",
@@ -152,16 +177,16 @@
       "FOODON_03500020",
       "FOODON_03305001",
       "FOODON_03541194",
-      "FOODON_03316332",
-      "FOODON_03541240",
-      "FOODON_03541734",
-      "FOODON_03302707",
       "FOODON_03450026",
+      "FOODON_03544070",
       "FOODON_03000592",
-      "FOODON_03541239",
+      "FOODON_03541240",
       "FOODON_03000593",
-      "FOODON_03543772",
-      "FOODON_03301474"
+      "FOODON_03541734",
+      "FOODON_03450016",
+      "FOODON_03302707",
+      "FOODON_03450017",
+      "FOODON_03316332"
     ]
   },
   "apple": {
@@ -242,9 +267,9 @@
   "baby food": {
     "response": {
       "chosen_id": "FOODON_03401273",
-      "confidence": "high",
+      "confidence": "medium",
       "ingredient": "baby food",
-      "reason": "FOODON_03401273 is the general USDA SR category for baby foods."
+      "reason": "FOODON_03401273 represents the general category of baby foods."
     },
     "shortlist": [
       "FOODON_03401273",
@@ -254,14 +279,14 @@
       "FOODON_03401412",
       "FOODON_03401066",
       "FOODON_03401065",
+      "FOODON_00002977",
       "FOODON_00001002",
+      "FOODON_03302061",
       "FOODON_03305097",
+      "FOODON_03308130",
       "FOODON_03302645",
-      "FOODON_00002682",
-      "FOODON_03311283",
-      "FOODON_03308389",
-      "FOODON_00004291",
-      "FOODON_03311126"
+      "FOODON_00004437",
+      "FOODON_00002682"
     ]
   },
   "bacon": {
@@ -294,7 +319,7 @@
       "chosen_id": "FOODON_00001061",
       "confidence": "medium",
       "ingredient": "bacon bits",
-      "reason": "Bacon bits are a crumbled bacon product, best represented by the general bacon food product class."
+      "reason": "Bacon food product is the general category covering bacon products when a specific class for authentic bacon bits is unavailable."
     },
     "shortlist": [
       "FOODON_03305199",
@@ -302,16 +327,16 @@
       "FOODON_00001061",
       "FOODON_00003150",
       "FOODON_03301961",
+      "FOODON_03310332",
+      "FOODON_03311819",
+      "FOODON_03309648",
       "FOODON_03315865",
       "FOODON_03316638",
       "FOODON_03301955",
       "FOODON_00005531",
       "FOODON_03311588",
       "FOODON_03310564",
-      "FOODON_00003149",
-      "FOODON_03301960",
-      "FOODON_00004524",
-      "FOODON_03309992"
+      "FOODON_00003149"
     ]
   },
   "baking powder": {
@@ -319,7 +344,7 @@
       "chosen_id": "FOODON_03301940",
       "confidence": "high",
       "ingredient": "baking powder",
-      "reason": "FOODON_03301940 is the exact match for baking powder."
+      "reason": "FOODON_03301940 is the exact class match for baking powder."
     },
     "shortlist": [
       "FOODON_03301940",
@@ -327,16 +352,16 @@
       "FOODON_03450005",
       "FOODON_03316518",
       "FOODON_03311630",
-      "FOODON_00002385",
       "FOODON_03302027",
       "FOODON_03309871",
+      "FOODON_00002385",
       "FOODON_00002995",
       "FOODON_03450046",
       "FOODON_03302170",
+      "FOODON_03316601",
       "FOODON_03302030",
-      "FOODON_03301842",
-      "FOODON_03315916",
-      "FOODON_03316462"
+      "FOODON_00002384",
+      "FOODON_03301842"
     ]
   },
   "baking soda": {
@@ -344,7 +369,7 @@
       "chosen_id": "FOODON_00002385",
       "confidence": "high",
       "ingredient": "baking soda",
-      "reason": "The candidate label 'baking soda' is an exact match for the ingredient name."
+      "reason": "FOODON_00002385 is an exact match for baking soda."
     },
     "shortlist": [
       "FOODON_00002385",
@@ -354,14 +379,39 @@
       "FOODON_03316518",
       "FOODON_03311630",
       "FOODON_00002846",
-      "FOODON_03302411",
-      "FOODON_03316078",
-      "FOODON_03302269",
-      "FOODON_03317558",
       "FOODON_03450046",
-      "FOODON_03302571",
+      "FOODON_03302411",
       "FOODON_03301940",
-      "FOODON_03316601"
+      "FOODON_03316078",
+      "FOODON_03316601",
+      "FOODON_03302269",
+      "FOODON_00002384",
+      "FOODON_03317558"
+    ]
+  },
+  "balsamic vinegar": {
+    "response": {
+      "chosen_id": "FOODON_00005503",
+      "confidence": "high",
+      "ingredient": "balsamic vinegar",
+      "reason": "FOODON_00005503 is an exact match for balsamic vinegar."
+    },
+    "shortlist": [
+      "FOODON_00005503",
+      "FOODON_03544194",
+      "FOODON_03544089",
+      "FOODON_03301705",
+      "FOODON_00001073",
+      "FOODON_03301229",
+      "FOODON_03301228",
+      "FOODON_03307916",
+      "FOODON_03307366",
+      "FOODON_03307365",
+      "FOODON_03301230",
+      "FOODON_03301587",
+      "FOODON_03315497",
+      "FOODON_03301231",
+      "FOODON_03301854"
     ]
   },
   "bananas": {
@@ -394,7 +444,7 @@
       "chosen_id": "FOODON_03544109",
       "confidence": "high",
       "ingredient": "barbecue sauce",
-      "reason": "FOODON_03544109 specifically represents barbecue and steak sauces."
+      "reason": "FOODON_03544109 represents barbecue or steak sauces, which directly matches the ingredient."
     },
     "shortlist": [
       "FOODON_03317376",
@@ -402,16 +452,16 @@
       "FOODON_03544109",
       "FOODON_03311146",
       "FOODON_03304132",
+      "FOODON_00003931",
+      "FOODON_03311641",
+      "FOODON_00003937",
       "FOODON_03304006",
+      "FOODON_03307038",
       "FOODON_03310799",
       "FOODON_03317197",
       "FOODON_03311870",
       "FOODON_00004312",
-      "FOODON_03305007",
-      "FOODON_03302032",
-      "FOODON_03307297",
-      "FOODON_03304583",
-      "FOODON_03304046"
+      "FOODON_03305007"
     ]
   },
   "basil": {
@@ -444,7 +494,7 @@
       "chosen_id": "FOODON_00003802",
       "confidence": "high",
       "ingredient": "bay leaf",
-      "reason": "FOODON_00003802 is an exact match for the general bay leaf product."
+      "reason": "FOODON_00003802 is an exact match for the general ingredient bay leaf."
     },
     "shortlist": [
       "FOODON_00003802",
@@ -454,14 +504,14 @@
       "FOODON_00003803",
       "FOODON_00003806",
       "FOODON_00003807",
-      "FOODON_03307867",
       "FOODON_03411197",
+      "FOODON_03307867",
+      "FOODON_00003804",
       "FOODON_00003630",
+      "FOODON_03413831",
       "FOODON_00003633",
-      "FOODON_03000184",
-      "FOODON_00003814",
-      "FOODON_00003839",
-      "FOODON_00003501"
+      "FOODON_03308053",
+      "FOODON_03000184"
     ]
   },
   "bay leaves": {
@@ -469,7 +519,7 @@
       "chosen_id": "FOODON_00003802",
       "confidence": "high",
       "ingredient": "bay leaves",
-      "reason": "FOODON_00003802 is the general food product class for bay leaf."
+      "reason": "FOODON_00003802 is the general class for bay leaf."
     },
     "shortlist": [
       "FOODON_03541264",
@@ -477,16 +527,16 @@
       "FOODON_03411197",
       "FOODON_00003804",
       "FOODON_03413831",
-      "FOODON_03308053",
-      "FOODON_00003805",
-      "FOODON_03301173",
-      "FOODON_00003808",
-      "FOODON_03308647",
-      "FOODON_00003803",
-      "FOODON_00003806",
       "FOODON_03413458",
       "FOODON_03307862",
-      "FOODON_03413637"
+      "FOODON_03307821",
+      "FOODON_00003037",
+      "FOODON_03308053",
+      "FOODON_03401833",
+      "FOODON_00003805",
+      "FOODON_03540409",
+      "FOODON_03301173",
+      "FOODON_03540839"
     ]
   },
   "beans": {
@@ -544,7 +594,7 @@
       "chosen_id": "FOODON_02000189",
       "confidence": "high",
       "ingredient": "beef brisket",
-      "reason": "FOODON_02000189 is an exact match for the general food product beef brisket."
+      "reason": "It is an exact label match for generic beef brisket without specific cut or state specifications."
     },
     "shortlist": [
       "FOODON_02000189",
@@ -556,12 +606,12 @@
       "FOODON_02000193",
       "FOODON_03303432",
       "FOODON_02000194",
-      "FOODON_03530020",
       "FOODON_03302092",
+      "FOODON_03530020",
       "FOODON_03316626",
+      "FOODON_02000340",
       "FOODON_02000203",
-      "FOODON_03302097",
-      "FOODON_03305350"
+      "FOODON_02000341"
     ]
   },
   "beef cubes": {
@@ -569,7 +619,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "beef cubes",
-      "reason": "None of the candidate classes represent cubed or diced beef meat."
+      "reason": "None of the candidates represent beef meat cut into cubes."
     },
     "shortlist": [
       "FOODON_03301432",
@@ -577,16 +627,16 @@
       "FOODON_03544075",
       "FOODON_03302092",
       "FOODON_03316626",
+      "FOODON_03316445",
+      "FOODON_03301469",
       "FOODON_02000203",
+      "FOODON_03304184",
       "FOODON_03302097",
+      "FOODON_03304185",
       "FOODON_03305350",
+      "FOODON_03301431",
       "FOODON_02020979",
-      "FOODON_03311317",
-      "FOODON_00003301",
-      "FOODON_02020915",
-      "FOODON_03304929",
-      "FOODON_03304779",
-      "FOODON_03311508"
+      "FOODON_03311472"
     ]
   },
   "beef short ribs": {
@@ -594,7 +644,7 @@
       "chosen_id": "FOODON_00002882",
       "confidence": "high",
       "ingredient": "beef short ribs",
-      "reason": "FOODON_00002882 is the general class for beef short rib, matching the ingredient exactly."
+      "reason": "FOODON_00002882 is the exact general match for beef short rib."
     },
     "shortlist": [
       "FOODON_00002882",
@@ -606,12 +656,12 @@
       "FOODON_02000091",
       "FOODON_02000092",
       "FOODON_02000203",
-      "FOODON_02000224",
-      "FOODON_02000204",
-      "FOODON_02000226",
-      "FOODON_02000237",
       "FOODON_02000118",
-      "FOODON_02000179"
+      "FOODON_02000224",
+      "FOODON_02000179",
+      "FOODON_02000204",
+      "FOODON_02000119",
+      "FOODON_02000226"
     ]
   },
   "beef stock": {
@@ -619,7 +669,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "beef stock",
-      "reason": "None of the candidates represent standard beef stock; the options are either too general (meat stock), specific forms (stock cube), or meatless alternatives."
+      "reason": "No candidate specifically represents standard beef stock."
     },
     "shortlist": [
       "FOODON_03304945",
@@ -627,16 +677,16 @@
       "FOODON_03306329",
       "FOODON_03302092",
       "FOODON_03316626",
+      "FOODON_03308515",
       "FOODON_02000203",
+      "FOODON_03315835",
       "FOODON_03302097",
+      "FOODON_03420170",
       "FOODON_03305350",
+      "FOODON_03304184",
       "FOODON_02020979",
-      "FOODON_03311317",
-      "FOODON_00003301",
-      "FOODON_02020915",
-      "FOODON_03304929",
-      "FOODON_03304779",
-      "FOODON_03311508"
+      "FOODON_03304185",
+      "FOODON_03311317"
     ]
   },
   "beef tenderloin": {
@@ -644,7 +694,7 @@
       "chosen_id": "FOODON_00003302",
       "confidence": "high",
       "ingredient": "beef tenderloin",
-      "reason": "FOODON_00003302 is the exact match for the general food product beef tenderloin."
+      "reason": "FOODON_00003302 is an exact match for beef tenderloin as a general food product."
     },
     "shortlist": [
       "FOODON_00003302",
@@ -659,8 +709,8 @@
       "FOODON_02000136",
       "FOODON_02000137",
       "FOODON_02000138",
-      "FOODON_03530217",
       "FOODON_03302092",
+      "FOODON_03530217",
       "FOODON_03316626"
     ]
   },
@@ -744,7 +794,7 @@
       "chosen_id": "FOODON_00001648",
       "confidence": "high",
       "ingredient": "black olives",
-      "reason": "FOODON_00001648 represents the general food product class for black olives."
+      "reason": "FOODON_00001648 is the general food product class for black olives."
     },
     "shortlist": [
       "FOODON_00003025",
@@ -758,10 +808,10 @@
       "FOODON_03308485",
       "FOODON_03541651",
       "FOODON_03541650",
+      "FOODON_03412665",
       "FOODON_03317509",
-      "FOODON_00002066",
-      "FOODON_03301826",
-      "FOODON_03412665"
+      "FOODON_02022533",
+      "FOODON_00002066"
     ]
   },
   "black pepper": {
@@ -780,13 +830,13 @@
       "FOODON_03541389",
       "FOODON_03412255",
       "FOODON_03000242",
-      "FOODON_00003520",
       "FOODON_03412665",
+      "FOODON_00003520",
       "FOODON_02022533",
+      "FOODON_00003545",
       "FOODON_03414856",
-      "FOODON_03413926",
-      "FOODON_03530287",
-      "FOODON_00003545"
+      "FOODON_00003546",
+      "FOODON_03413926"
     ]
   },
   "boiling water": {
@@ -794,7 +844,7 @@
       "chosen_id": "FOODON_00004090",
       "confidence": "high",
       "ingredient": "boiling water",
-      "reason": "Exact label match for the ingredient."
+      "reason": "FOODON_00004090 is an exact label match for boiling water."
     },
     "shortlist": [
       "FOODON_00004090",
@@ -802,16 +852,16 @@
       "FOODON_00004316",
       "FOODON_00002340",
       "FOODON_03302269",
-      "FOODON_03307660",
-      "FOODON_03411135",
-      "FOODON_03307813",
-      "FOODON_03414621",
       "FOODON_03000528",
-      "FOODON_00005449",
-      "FOODON_03310333",
-      "FOODON_03301328",
-      "FOODON_03309897",
-      "FOODON_02021042"
+      "FOODON_00004313",
+      "FOODON_00004091",
+      "FOODON_03307660",
+      "FOODON_03450014",
+      "FOODON_03411135",
+      "FOODON_03450018",
+      "FOODON_03307813",
+      "FOODON_03450015",
+      "FOODON_03414621"
     ]
   },
   "bread": {
@@ -844,7 +894,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "bread crumbs",
-      "reason": "None of the candidate classes represent standard bread crumbs (only imitation bread crumb or general/specific breads are listed)."
+      "reason": "None of the candidate classes represent standard bread crumbs."
     },
     "shortlist": [
       "FOODON_03305699",
@@ -852,6 +902,7 @@
       "FOODON_03312035",
       "FOODON_00001183",
       "FOODON_03316069",
+      "FOODON_03305697",
       "FOODON_03309771",
       "FOODON_03302708",
       "FOODON_03302360",
@@ -860,8 +911,7 @@
       "FOODON_03316078",
       "FOODON_03302371",
       "FOODON_03302348",
-      "FOODON_03302376",
-      "FOODON_03316433"
+      "FOODON_03302376"
     ]
   },
   "broccoli": {
@@ -894,7 +944,7 @@
       "chosen_id": "FOODON_00003405",
       "confidence": "high",
       "ingredient": "broccoli florets",
-      "reason": "FOODON_00003405 is the exact match for broccoli floret without specific raw or cooked constraints."
+      "reason": "FOODON_00003405 is the exact match for broccoli floret without specific variety or state constraints."
     },
     "shortlist": [
       "FOODON_00003405",
@@ -902,16 +952,16 @@
       "FOODON_00004835",
       "FOODON_00004836",
       "FOODON_00001666",
-      "FOODON_03000045",
-      "FOODON_03411443",
-      "FOODON_00005355",
-      "FOODON_03000047",
-      "FOODON_00002989",
-      "FOODON_03311420",
       "FOODON_00003410",
+      "FOODON_03000045",
       "FOODON_03420237",
-      "FOODON_03309604",
-      "FOODON_03000046"
+      "FOODON_03411443",
+      "FOODON_03302732",
+      "FOODON_00005355",
+      "FOODON_03000057",
+      "FOODON_03000047",
+      "FOODON_00003767",
+      "FOODON_00002989"
     ]
   },
   "broiler-fryer chicken": {
@@ -941,27 +991,52 @@
   },
   "broth": {
     "response": {
-      "chosen_id": "FOODON_03309462",
+      "chosen_id": "FOODON_00001668",
       "confidence": "high",
       "ingredient": "broth",
-      "reason": "FOODON_03309462 is the exact match for the general food term broth."
+      "reason": "FOODON_00001668 is the general food product class representing broth or stock."
     },
     "shortlist": [
-      "FOODON_03309462",
-      "FOODON_03306822",
-      "FOODON_03302091",
-      "FOODON_03307953",
-      "FOODON_03311638",
-      "FOODON_03304084",
-      "FOODON_03303004",
       "FOODON_03420170",
-      "FOODON_03480042",
-      "FOODON_03303872",
-      "FOODON_03316363",
       "FOODON_00001668",
-      "FOODON_03304160",
-      "FOODON_03304077",
-      "FOODON_03304079"
+      "FOODON_00001695",
+      "FOODON_03309462",
+      "FOODON_03306329",
+      "FOODON_03306822",
+      "FOODON_03308515",
+      "FOODON_03302091",
+      "FOODON_03315835",
+      "FOODON_03307953",
+      "FOODON_03304184",
+      "FOODON_03311638",
+      "FOODON_03304185",
+      "FOODON_03304084",
+      "FOODON_03304945"
+    ]
+  },
+  "brown lentils": {
+    "response": {
+      "chosen_id": "FOODON_00004633",
+      "confidence": "high",
+      "ingredient": "brown lentils",
+      "reason": "FOODON_00004633 directly corresponds to brown lentil without specific state restrictions."
+    },
+    "shortlist": [
+      "FOODON_00004633",
+      "FOODON_00004433",
+      "FOODON_00004634",
+      "FOODON_03310641",
+      "FOODON_00001997",
+      "FOODON_03413020",
+      "FOODON_03413021",
+      "FOODON_03414090",
+      "FOODON_00004635",
+      "FOODON_00002749",
+      "FOODON_03309463",
+      "FOODON_03414470",
+      "FOODON_03000115",
+      "FOODON_03530288",
+      "FOODON_00005616"
     ]
   },
   "brown sugar": {
@@ -969,7 +1044,7 @@
       "chosen_id": "FOODON_03420156",
       "confidence": "high",
       "ingredient": "brown sugar",
-      "reason": "The candidate label is an exact match for the ingredient name."
+      "reason": "FOODON_03420156 is the exact match for brown sugar."
     },
     "shortlist": [
       "FOODON_03420156",
@@ -984,9 +1059,9 @@
       "FOODON_03542991",
       "FOODON_03544214",
       "FOODON_03304561",
+      "FOODON_03413020",
       "FOODON_03420108",
-      "FOODON_03316271",
-      "FOODON_03413020"
+      "FOODON_03413021"
     ]
   },
   "browns": {
@@ -1019,7 +1094,7 @@
       "chosen_id": "FOODON_03542147",
       "confidence": "high",
       "ingredient": "bulk sausage",
-      "reason": "FOODON_03542147 directly matches 'bulk sausages', which refers to raw sausage meat not in casings."
+      "reason": "FOODON_03542147 explicitly represents fresh bulk sausages, matching the requested ingredient."
     },
     "shortlist": [
       "FOODON_03542147",
@@ -1028,15 +1103,15 @@
       "FOODON_03317646",
       "FOODON_00001007",
       "FOODON_03309390",
+      "FOODON_03304681",
+      "FOODON_03601006",
       "FOODON_03317293",
       "FOODON_00002958",
       "FOODON_03306331",
       "FOODON_00002729",
       "FOODON_03316919",
       "FOODON_00001222",
-      "FOODON_00002306",
-      "FOODON_03530092",
-      "FOODON_00003297"
+      "FOODON_00002306"
     ]
   },
   "butter": {
@@ -1066,10 +1141,10 @@
   },
   "butter beans": {
     "response": {
-      "chosen_id": "FOODON_03302053",
+      "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "butter beans",
-      "reason": "Butter bean is a common alternative name for lima bean."
+      "reason": "None of the candidate classes represent butter beans (lima beans) specifically."
     },
     "shortlist": [
       "FOODON_03303524",
@@ -1077,16 +1152,16 @@
       "FOODON_03310351",
       "FOODON_00001635",
       "FOODON_00002765",
+      "FOODON_03302508",
+      "FOODON_03302447",
+      "FOODON_03302438",
       "FOODON_00003011",
+      "FOODON_03411065",
       "FOODON_00003630",
+      "FOODON_03302331",
       "FOODON_03311576",
-      "FOODON_00002778",
-      "FOODON_03302053",
-      "FOODON_03309719",
-      "FOODON_03301275",
-      "FOODON_00002685",
-      "FOODON_03310060",
-      "FOODON_03309987"
+      "FOODON_03307382",
+      "FOODON_00002778"
     ]
   },
   "buttermilk": {
@@ -1152,16 +1227,159 @@
       "FOODON_00004510",
       "FOODON_03315395",
       "FOODON_00001278",
-      "FOODON_00001056",
       "FOODON_03317068",
       "FOODON_03304529",
+      "FOODON_00001056",
       "FOODON_03305365",
-      "FOODON_00002678",
       "FOODON_03301312",
+      "FOODON_00002678",
       "FOODON_03306693",
       "FOODON_03309985",
       "FOODON_03302492",
-      "FOODON_03309916"
+      "FOODON_03311390"
+    ]
+  },
+  "canned artichoke hearts": {
+    "response": {
+      "chosen_id": "FOODON_03301188",
+      "confidence": "high",
+      "ingredient": "canned artichoke hearts",
+      "reason": "FOODON_03301188 is the general food product class for artichoke hearts, preferred over specific canned preparations."
+    },
+    "shortlist": [
+      "FOODON_03306086",
+      "FOODON_03301188",
+      "FOODON_03304593",
+      "FOODON_03310965",
+      "FOODON_03301208",
+      "FOODON_03306832",
+      "FOODON_00003573",
+      "FOODON_03316666",
+      "FOODON_03411466",
+      "FOODON_00003151",
+      "FOODON_00003706",
+      "FOODON_00004410",
+      "FOODON_03304771",
+      "FOODON_02021148",
+      "FOODON_00001617"
+    ]
+  },
+  "canned chickpeas": {
+    "response": {
+      "chosen_id": "FOODON_03315784",
+      "confidence": "high",
+      "ingredient": "canned chickpeas",
+      "reason": "FOODON_03315784 directly matches the ingredient canned chickpeas."
+    },
+    "shortlist": [
+      "FOODON_03315784",
+      "FOODON_03541420",
+      "FOODON_03306811",
+      "FOODON_00001199",
+      "FOODON_03000123",
+      "FOODON_03304537",
+      "FOODON_00002918",
+      "FOODON_03601058",
+      "FOODON_00002789",
+      "FOODON_03315134",
+      "FOODON_00005264",
+      "FOODON_03000206",
+      "FOODON_03401484",
+      "FOODON_03401370",
+      "FOODON_00001896"
+    ]
+  },
+  "canned green jackfruit": {
+    "response": {
+      "chosen_id": "FOODON_03305850",
+      "confidence": "high",
+      "ingredient": "canned green jackfruit",
+      "reason": "FOODON_03305850 corresponds specifically to canned jackfruit, matching the form and state of the ingredient."
+    },
+    "shortlist": [
+      "FOODON_03301390",
+      "FOODON_03305850",
+      "FOODON_03316665",
+      "FOODON_03307712",
+      "FOODON_03310829",
+      "FOODON_00003457",
+      "FOODON_00003456",
+      "FOODON_03411545",
+      "FOODON_03311634",
+      "FOODON_00003087",
+      "FOODON_03311619",
+      "FOODON_00003086",
+      "FOODON_03310947",
+      "FOODON_03401716",
+      "FOODON_03311633"
+    ]
+  },
+  "canned heart of palm": {
+    "response": {
+      "chosen_id": "FOODON_03306832",
+      "confidence": "high",
+      "ingredient": "canned heart of palm",
+      "reason": "FOODON_03306832 directly matches canned heart of palm."
+    },
+    "shortlist": [
+      "FOODON_03306832",
+      "FOODON_03316666",
+      "FOODON_00003141",
+      "FOODON_03401861",
+      "FOODON_03540564",
+      "FOODON_03540565",
+      "FOODON_03540568",
+      "FOODON_03540569",
+      "FOODON_03540566",
+      "FOODON_03306086",
+      "FOODON_03540563",
+      "FOODON_03310232",
+      "FOODON_00003151",
+      "FOODON_03307311",
+      "FOODON_00004410"
+    ]
+  },
+  "canned hearts of palm": {
+    "response": {
+      "chosen_id": "FOODON_03306832",
+      "confidence": "high",
+      "ingredient": "canned hearts of palm",
+      "reason": "FOODON_03306832 explicitly matches heart of palm in canned form."
+    },
+    "shortlist": [
+      "FOODON_03306832",
+      "FOODON_03316666",
+      "FOODON_00003141",
+      "FOODON_03401861",
+      "FOODON_03540564",
+      "FOODON_03540565",
+      "FOODON_03540568",
+      "FOODON_03540569",
+      "FOODON_03540566",
+      "FOODON_03306086",
+      "FOODON_03540563",
+      "FOODON_03310232",
+      "FOODON_00003151",
+      "FOODON_03307311",
+      "FOODON_00004410"
+    ]
+  },
+  "capers": {
+    "response": {
+      "chosen_id": "FOODON_00001681",
+      "confidence": "high",
+      "ingredient": "capers",
+      "reason": "FOODON_00001681 represents caper food products in general, matching the ingredient."
+    },
+    "shortlist": [
+      "FOODON_00003493",
+      "FOODON_00001681",
+      "FOODON_03411247",
+      "FOODON_03303373",
+      "FOODON_03302575",
+      "FOODON_03414841",
+      "FOODON_03541329",
+      "FOODON_03541328"
     ]
   },
   "caramel ice cream topping": {
@@ -1169,7 +1387,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "caramel ice cream topping",
-      "reason": "None of the candidate classes represent an ice cream topping or caramel sauce."
+      "reason": "None of the candidate classes accurately represent caramel ice cream topping or caramel sauce."
     },
     "shortlist": [
       "FOODON_00004500",
@@ -1177,16 +1395,16 @@
       "FOODON_03302564",
       "FOODON_03305667",
       "FOODON_03303415",
-      "FOODON_03305849",
-      "FOODON_03305794",
-      "FOODON_03305787",
-      "FOODON_03305670",
-      "FOODON_03306044",
-      "FOODON_03305671",
-      "FOODON_03305800",
-      "FOODON_03305622",
-      "FOODON_03305621",
-      "FOODON_03315413"
+      "FOODON_03302677",
+      "FOODON_03307882",
+      "FOODON_03317034",
+      "FOODON_03305409",
+      "FOODON_03316627",
+      "FOODON_03305473",
+      "FOODON_03315100",
+      "FOODON_03306772",
+      "FOODON_03302881",
+      "FOODON_03315889"
     ]
   },
   "carrot": {
@@ -1241,25 +1459,35 @@
   },
   "catsup": {
     "response": {
-      "chosen_id": "NONE",
+      "chosen_id": "FOODON_03301460",
       "confidence": "high",
       "ingredient": "catsup",
-      "reason": "None of the candidates represent standard catsup or tomato ketchup."
+      "reason": "Catsup is a common alternative spelling for standard tomato ketchup."
     },
     "shortlist": [
       "FOODON_03307235",
+      "FOODON_03301460",
       "FOODON_03302787",
       "FOODON_03305084",
+      "FOODON_03315295",
+      "FOODON_03302789",
       "FOODON_03302792",
-      "FOODON_03302783"
+      "FOODON_03304146",
+      "FOODON_03302783",
+      "FOODON_03306533",
+      "FOODON_03544297",
+      "FOODON_03305106",
+      "FOODON_03302794",
+      "FOODON_03304424",
+      "FOODON_03401827"
     ]
   },
   "catsup bottle water": {
     "response": {
-      "chosen_id": "FOODON_00002340",
-      "confidence": "medium",
+      "chosen_id": "NONE",
+      "confidence": "high",
       "ingredient": "catsup bottle water",
-      "reason": "Catsup bottle water refers to water swished in a ketchup bottle to retrieve remaining sauce, which is fundamentally water food product."
+      "reason": "None of the candidate classes represent water rinsed from or added to a catsup bottle."
     },
     "shortlist": [
       "FOODON_03306983",
@@ -1267,16 +1495,16 @@
       "FOODON_00002340",
       "FOODON_03302269",
       "FOODON_03307660",
-      "FOODON_03411135",
-      "FOODON_03307813",
-      "FOODON_03414621",
-      "FOODON_00004090",
-      "FOODON_00005449",
-      "FOODON_03310333",
-      "FOODON_03301328",
-      "FOODON_03309897",
       "FOODON_03307235",
-      "FOODON_02021042"
+      "FOODON_03301460",
+      "FOODON_03302787",
+      "FOODON_03315295",
+      "FOODON_03305084",
+      "FOODON_03490203",
+      "FOODON_03302789",
+      "FOODON_03302792",
+      "FOODON_03490194",
+      "FOODON_03304146"
     ]
   },
   "cayenne pepper": {
@@ -1459,7 +1687,7 @@
       "chosen_id": "FOODON_03301431",
       "confidence": "high",
       "ingredient": "chicken bouillon cubes",
-      "reason": "FOODON_03301431 directly matches the input ingredient chicken bouillon cubes."
+      "reason": "FOODON_03301431 directly represents chicken bouillon cube."
     },
     "shortlist": [
       "FOODON_03301431",
@@ -1468,13 +1696,13 @@
       "FOODON_03301432",
       "FOODON_03304936",
       "FOODON_03304208",
-      "FOODON_03301434",
-      "FOODON_03301435",
       "FOODON_03302145",
+      "FOODON_03301434",
       "FOODON_03544074",
-      "FOODON_03544072",
+      "FOODON_03301435",
       "FOODON_03411457",
       "FOODON_02020149",
+      "FOODON_03544072",
       "FOODON_00001040",
       "FOODON_03316445"
     ]
@@ -1513,20 +1741,20 @@
     },
     "shortlist": [
       "FOODON_03303004",
+      "FOODON_03420170",
+      "FOODON_00001668",
+      "FOODON_03304946",
       "FOODON_03304079",
-      "FOODON_03309462",
+      "FOODON_03304947",
+      "FOODON_00001695",
+      "FOODON_03544074",
       "FOODON_03411457",
+      "FOODON_03309462",
       "FOODON_02020149",
-      "FOODON_00001040",
       "FOODON_03306822",
-      "FOODON_03302091",
-      "FOODON_03307953",
-      "FOODON_03311638",
-      "FOODON_03316061",
-      "FOODON_03305091",
-      "FOODON_03411713",
-      "FOODON_02020223",
-      "FOODON_03307577"
+      "FOODON_03306329",
+      "FOODON_00001040",
+      "FOODON_03302091"
     ]
   },
   "chicken legs": {
@@ -1559,7 +1787,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "chicken stock",
-      "reason": "None of the candidates represent generic liquid chicken stock without specific qualifications like meatless, fat removed, or stock cubes."
+      "reason": "No candidate explicitly represents generic liquid chicken stock."
     },
     "shortlist": [
       "FOODON_03304946",
@@ -1568,15 +1796,15 @@
       "FOODON_03411457",
       "FOODON_03306329",
       "FOODON_02020149",
+      "FOODON_03308515",
       "FOODON_00001040",
+      "FOODON_03315835",
       "FOODON_03316061",
+      "FOODON_03420170",
       "FOODON_03305091",
+      "FOODON_03304184",
       "FOODON_03411713",
-      "FOODON_02020223",
-      "FOODON_03307577",
-      "FOODON_02020222",
-      "FOODON_03310822",
-      "FOODON_03310338"
+      "FOODON_03304185"
     ]
   },
   "chili beans": {
@@ -1584,7 +1812,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "chili beans",
-      "reason": "None of the candidates accurately represent chili beans (beans in chili sauce) without additional ingredients like turtle meat, franks, or tamales."
+      "reason": "None of the candidate classes represent standard chili beans without specific added meats, soy protein substitution, or broader prepared dishes."
     },
     "shortlist": [
       "FOODON_03307747",
@@ -1593,15 +1821,15 @@
       "FOODON_03303363",
       "FOODON_03302948",
       "FOODON_03317304",
-      "FOODON_00002753",
-      "FOODON_00001635",
-      "FOODON_00002765",
-      "FOODON_00003011",
-      "FOODON_00003630",
-      "FOODON_03311576",
       "FOODON_00003890",
-      "FOODON_00002778",
-      "FOODON_03302053"
+      "FOODON_00002753",
+      "FOODON_03315435",
+      "FOODON_00001635",
+      "FOODON_03304583",
+      "FOODON_00002765",
+      "FOODON_00003744",
+      "FOODON_00003011",
+      "FOODON_03302030"
     ]
   },
   "chili powder": {
@@ -1609,7 +1837,7 @@
       "chosen_id": "FOODON_03302030",
       "confidence": "high",
       "ingredient": "chili powder",
-      "reason": "Exact match for chili powder."
+      "reason": "FOODON_03302030 is an exact match for chili powder."
     },
     "shortlist": [
       "FOODON_03302030",
@@ -1620,13 +1848,13 @@
       "FOODON_03315435",
       "FOODON_03304583",
       "FOODON_03309871",
-      "FOODON_00002995",
-      "FOODON_03302170",
       "FOODON_00003744",
+      "FOODON_00002995",
+      "FOODON_03317311",
+      "FOODON_03302170",
+      "FOODON_03303355",
       "FOODON_03301842",
-      "FOODON_03315916",
-      "FOODON_03316462",
-      "FOODON_03305221"
+      "FOODON_00002747"
     ]
   },
   "chili sauce": {
@@ -1634,7 +1862,7 @@
       "chosen_id": "FOODON_03304583",
       "confidence": "high",
       "ingredient": "chili sauce",
-      "reason": "FOODON_03304583 is an exact match for chili sauce."
+      "reason": "Exact match with candidate label."
     },
     "shortlist": [
       "FOODON_03304583",
@@ -1643,15 +1871,15 @@
       "FOODON_03311146",
       "FOODON_03304132",
       "FOODON_00003890",
+      "FOODON_03315435",
+      "FOODON_00003744",
       "FOODON_03304006",
+      "FOODON_03302030",
       "FOODON_03310799",
+      "FOODON_03317311",
       "FOODON_03317197",
-      "FOODON_03311870",
-      "FOODON_00004312",
-      "FOODON_03305007",
-      "FOODON_03302032",
-      "FOODON_03307297",
-      "FOODON_03315435"
+      "FOODON_03303355",
+      "FOODON_03311870"
     ]
   },
   "chili seasoning": {
@@ -1659,7 +1887,7 @@
       "chosen_id": "FOODON_03303355",
       "confidence": "high",
       "ingredient": "chili seasoning",
-      "reason": "The ingredient name matches the ontology label exactly."
+      "reason": "FOODON_03303355 is an exact match for chili seasoning."
     },
     "shortlist": [
       "FOODON_03303355",
@@ -1667,16 +1895,16 @@
       "FOODON_00003890",
       "FOODON_03315435",
       "FOODON_03304583",
-      "FOODON_00003744",
-      "FOODON_03302030",
       "FOODON_03302060",
       "FOODON_03302090",
-      "FOODON_03317311",
+      "FOODON_00003744",
       "FOODON_03306222",
+      "FOODON_03302030",
       "FOODON_03315326",
+      "FOODON_03317311",
       "FOODON_03307026",
-      "FOODON_03306594",
-      "FOODON_03306501"
+      "FOODON_00002747",
+      "FOODON_03306594"
     ]
   },
   "chili seasoning mix": {
@@ -1684,7 +1912,7 @@
       "chosen_id": "FOODON_03303355",
       "confidence": "high",
       "ingredient": "chili seasoning mix",
-      "reason": "Chili seasoning is the exact semantic match for chili seasoning mix."
+      "reason": "chili seasoning directly corresponds to the specified chili seasoning mix."
     },
     "shortlist": [
       "FOODON_03302060",
@@ -1692,16 +1920,16 @@
       "FOODON_03306444",
       "FOODON_03304141",
       "FOODON_03302612",
+      "FOODON_00003890",
+      "FOODON_03315435",
+      "FOODON_03304583",
+      "FOODON_00003744",
       "FOODON_03304248",
-      "FOODON_03301189",
+      "FOODON_03302030",
       "FOODON_00001870",
-      "FOODON_03304621",
-      "FOODON_03530090",
-      "FOODON_03305786",
-      "FOODON_03317068",
-      "FOODON_03315571",
-      "FOODON_03303776",
-      "FOODON_00003890"
+      "FOODON_03317311",
+      "FOODON_03301189",
+      "FOODON_03304621"
     ]
   },
   "chocolate cake": {
@@ -1734,7 +1962,7 @@
       "chosen_id": "FOODON_03304096",
       "confidence": "high",
       "ingredient": "chocolate chips",
-      "reason": "FOODON_03304096 is the exact singular form match for chocolate chips."
+      "reason": "FOODON_03304096 is the exact general match for chocolate chips."
     },
     "shortlist": [
       "FOODON_03304096",
@@ -1745,13 +1973,13 @@
       "FOODON_03305768",
       "FOODON_03311786",
       "FOODON_03307240",
-      "FOODON_00001280",
       "FOODON_03302052",
+      "FOODON_00001280",
       "FOODON_03307587",
+      "FOODON_00003875",
       "FOODON_03301833",
-      "FOODON_03304102",
-      "FOODON_03309480",
-      "FOODON_03310023"
+      "FOODON_03305417",
+      "FOODON_03304102"
     ]
   },
   "chunky": {
@@ -1820,10 +2048,10 @@
   },
   "coarse ground black pepper": {
     "response": {
-      "chosen_id": "FOODON_00001650",
+      "chosen_id": "FOODON_03306739",
       "confidence": "high",
       "ingredient": "coarse ground black pepper",
-      "reason": "FOODON_00001650 is the general food product class for black pepper, preferred over specific preparations like ground."
+      "reason": "FOODON_03306739 represents ground black pepper, which accurately matches coarse ground black pepper."
     },
     "shortlist": [
       "FOODON_03306739",
@@ -1831,16 +2059,16 @@
       "FOODON_00001650",
       "FOODON_03411191",
       "FOODON_03317003",
-      "FOODON_03311323",
-      "FOODON_03306680",
-      "FOODON_03304045",
-      "FOODON_03303364",
-      "FOODON_03310634",
       "FOODON_03306061",
+      "FOODON_03414825",
+      "FOODON_03303411",
+      "FOODON_03311323",
       "FOODON_00001649",
+      "FOODON_03306680",
       "FOODON_03541389",
+      "FOODON_03304045",
       "FOODON_03412255",
-      "FOODON_03000242"
+      "FOODON_03303364"
     ]
   },
   "coarse lean chili meat": {
@@ -1848,7 +2076,7 @@
       "chosen_id": "FOODON_02010236",
       "confidence": "high",
       "ingredient": "coarse lean chili meat",
-      "reason": "Chili meat refers to coarsely ground lean meat, which best matches ground lean animal meat."
+      "reason": "Coarse lean chili meat is coarsely ground lean meat, which corresponds directly to animal meat (ground, lean)."
     },
     "shortlist": [
       "FOODON_03000395",
@@ -1856,16 +2084,16 @@
       "FOODON_03000393",
       "FOODON_03000392",
       "FOODON_03000399",
-      "FOODON_02020035",
-      "FOODON_03000397",
-      "FOODON_03000396",
+      "FOODON_03414825",
       "FOODON_03302948",
-      "FOODON_03310671",
-      "FOODON_00005738",
+      "FOODON_03306061",
       "FOODON_00003890",
-      "FOODON_00003594",
-      "FOODON_00002956",
-      "FOODON_03307343"
+      "FOODON_03303411",
+      "FOODON_03315435",
+      "FOODON_03304583",
+      "FOODON_00003744",
+      "FOODON_03302030",
+      "FOODON_02020035"
     ]
   },
   "cocoa": {
@@ -1898,7 +2126,7 @@
       "chosen_id": "FOODON_03543435",
       "confidence": "high",
       "ingredient": "cocoa powder",
-      "reason": "FOODON_03543435 specifically represents cocoa powder."
+      "reason": "FOODON_03543435 directly matches cocoa powder."
     },
     "shortlist": [
       "FOODON_03304061",
@@ -1908,14 +2136,39 @@
       "FOODON_03301072",
       "FOODON_03000672",
       "FOODON_03315302",
-      "FOODON_03316702",
-      "FOODON_00003613",
-      "FOODON_03316703",
-      "FOODON_03316704",
-      "FOODON_03316506",
       "FOODON_03302027",
-      "FOODON_03315098",
-      "FOODON_03309871"
+      "FOODON_03316702",
+      "FOODON_03309871",
+      "FOODON_00003613",
+      "FOODON_00002995",
+      "FOODON_03316703",
+      "FOODON_03302170",
+      "FOODON_03316704"
+    ]
+  },
+  "coconut aminos": {
+    "response": {
+      "chosen_id": "FOODON_03316908",
+      "confidence": "medium",
+      "ingredient": "coconut aminos",
+      "reason": "Coconut aminos is a food product derived from coconut sap, making coconut food product the most appropriate general class."
+    },
+    "shortlist": [
+      "FOODON_00003449",
+      "FOODON_03316908",
+      "FOODON_03309830",
+      "FOODON_03310046",
+      "FOODON_03412219",
+      "FOODON_03302403",
+      "FOODON_00003450",
+      "FOODON_03401305",
+      "FOODON_03543820",
+      "FOODON_03401321",
+      "FOODON_03310047",
+      "FOODON_03302427",
+      "FOODON_03303084",
+      "FOODON_03315760",
+      "FOODON_03303085"
     ]
   },
   "cold water": {
@@ -1923,7 +2176,7 @@
       "chosen_id": "FOODON_00002340",
       "confidence": "high",
       "ingredient": "cold water",
-      "reason": "'water food product' is the general class representing water as a food ingredient."
+      "reason": "FOODON_00002340 represents water food product, which is the general food class for water as an ingredient."
     },
     "shortlist": [
       "FOODON_03316455",
@@ -1931,16 +2184,16 @@
       "FOODON_03302269",
       "FOODON_03307660",
       "FOODON_03411135",
+      "FOODON_00004074",
+      "FOODON_03000520",
+      "FOODON_03316914",
+      "FOODON_03301742",
+      "FOODON_03315325",
       "FOODON_03307813",
+      "FOODON_03302989",
       "FOODON_03414621",
-      "FOODON_00004090",
-      "FOODON_00005449",
-      "FOODON_03310333",
-      "FOODON_03301328",
-      "FOODON_03309897",
-      "FOODON_02021042",
-      "FOODON_00003571",
-      "FOODON_03460138"
+      "FOODON_03303795",
+      "FOODON_00004090"
     ]
   },
   "condensed beef": {
@@ -1948,7 +2201,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "condensed beef",
-      "reason": "No candidate class directly represents condensed beef or condensed beef broth/soup."
+      "reason": "None of the candidate classes represent condensed beef broth or soup."
     },
     "shortlist": [
       "FOODON_03302092",
@@ -1956,16 +2209,16 @@
       "FOODON_02000203",
       "FOODON_03302097",
       "FOODON_03305350",
+      "FOODON_03304925",
+      "FOODON_03316642",
+      "FOODON_03311037",
+      "FOODON_03304197",
+      "FOODON_03304247",
+      "FOODON_03304384",
       "FOODON_02020979",
+      "FOODON_03308153",
       "FOODON_03311317",
-      "FOODON_00003301",
-      "FOODON_02020915",
-      "FOODON_03304929",
-      "FOODON_03304779",
-      "FOODON_03311508",
-      "FOODON_03316638",
-      "FOODON_02020911",
-      "FOODON_03302091"
+      "FOODON_03304956"
     ]
   },
   "condensed beef broth": {
@@ -1973,24 +2226,24 @@
       "chosen_id": "FOODON_03302091",
       "confidence": "high",
       "ingredient": "condensed beef broth",
-      "reason": "Condensed beef broth is a form of beef broth, which is the direct parent category."
+      "reason": "Chosen 'beef broth' as it represents the underlying food item, ignoring the processing state (condensed)."
     },
     "shortlist": [
       "FOODON_03302091",
+      "FOODON_03420170",
+      "FOODON_00001668",
+      "FOODON_03304945",
+      "FOODON_00001695",
+      "FOODON_03304925",
+      "FOODON_03316642",
+      "FOODON_03311037",
+      "FOODON_03544075",
+      "FOODON_03304197",
       "FOODON_03306567",
-      "FOODON_03309462",
+      "FOODON_03304247",
       "FOODON_03302092",
-      "FOODON_03316626",
-      "FOODON_02000203",
-      "FOODON_03302097",
-      "FOODON_03305350",
-      "FOODON_02020979",
-      "FOODON_03311317",
-      "FOODON_00003301",
-      "FOODON_02020915",
-      "FOODON_03304929",
-      "FOODON_03304779",
-      "FOODON_03311508"
+      "FOODON_03304384",
+      "FOODON_03316626"
     ]
   },
   "condensed cream": {
@@ -1998,7 +2251,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "condensed cream",
-      "reason": "None of the candidates represent condensed cream specifically."
+      "reason": "No candidate class directly represents condensed cream."
     },
     "shortlist": [
       "FOODON_03304199",
@@ -2006,16 +2259,91 @@
       "FOODON_00001216",
       "FOODON_03306778",
       "FOODON_00004500",
+      "FOODON_03304925",
+      "FOODON_03316642",
+      "FOODON_03311037",
+      "FOODON_03304197",
       "FOODON_00003200",
+      "FOODON_03304247",
       "FOODON_03303640",
+      "FOODON_03304384",
       "FOODON_03311177",
-      "FOODON_00002846",
-      "FOODON_03305129",
-      "FOODON_03305258",
-      "FOODON_03302515",
-      "FOODON_03315098",
-      "FOODON_03310908",
-      "FOODON_03310795"
+      "FOODON_03308153"
+    ]
+  },
+  "condensed mushroom broth": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "condensed mushroom broth",
+      "reason": "None of the candidate classes specifically represent mushroom broth or condensed mushroom broth."
+    },
+    "shortlist": [
+      "FOODON_03420170",
+      "FOODON_03304185",
+      "FOODON_00001668",
+      "FOODON_00001695",
+      "FOODON_03309462",
+      "FOODON_03304925",
+      "FOODON_03316642",
+      "FOODON_00002434",
+      "FOODON_03311037",
+      "FOODON_02010343",
+      "FOODON_03304197",
+      "FOODON_03412074",
+      "FOODON_03304247",
+      "FOODON_03412025",
+      "FOODON_03306822"
+    ]
+  },
+  "condensed vegetable broth": {
+    "response": {
+      "chosen_id": "FOODON_03315835",
+      "confidence": "high",
+      "ingredient": "condensed vegetable broth",
+      "reason": "Vegetable stock is equivalent to vegetable broth, which is the core component of condensed vegetable broth."
+    },
+    "shortlist": [
+      "FOODON_03315835",
+      "FOODON_03420170",
+      "FOODON_00001668",
+      "FOODON_00001695",
+      "FOODON_03544076",
+      "FOODON_03304925",
+      "FOODON_03316642",
+      "FOODON_03311037",
+      "FOODON_00003816",
+      "FOODON_03304197",
+      "FOODON_00001261",
+      "FOODON_03309462",
+      "FOODON_03304247",
+      "FOODON_03316610",
+      "FOODON_03306822"
+    ]
+  },
+  "cooked brown lentils": {
+    "response": {
+      "chosen_id": "FOODON_00004634",
+      "confidence": "high",
+      "ingredient": "cooked brown lentils",
+      "reason": "FOODON_00004634 directly matches cooked brown lentils."
+    },
+    "shortlist": [
+      "FOODON_00004634",
+      "FOODON_00004633",
+      "FOODON_03303521",
+      "FOODON_00004636",
+      "FOODON_00004433",
+      "FOODON_00004678",
+      "FOODON_00005618",
+      "FOODON_00004373",
+      "FOODON_03310641",
+      "FOODON_03544104",
+      "FOODON_00001997",
+      "FOODON_03413020",
+      "FOODON_00004635",
+      "FOODON_03413021",
+      "FOODON_03309463"
     ]
   },
   "cooking oats": {
@@ -2023,7 +2351,7 @@
       "chosen_id": "FOODON_00001189",
       "confidence": "high",
       "ingredient": "cooking oats",
-      "reason": "Cooking oats refers to oats prepared for food use, matching the general oat food product category."
+      "reason": "Cooking oats refers to an oat food product used for cooking or preparing oatmeal."
     },
     "shortlist": [
       "FOODON_00003429",
@@ -2031,16 +2359,16 @@
       "FOODON_00001189",
       "FOODON_00003774",
       "FOODON_00005793",
+      "FOODON_03302653",
+      "FOODON_00004456",
+      "FOODON_03307299",
+      "FOODON_03303430",
       "FOODON_00004515",
+      "FOODON_03307295",
       "FOODON_03317168",
+      "FOODON_03450008",
       "FOODON_03310307",
-      "FOODON_03301312",
-      "FOODON_03414319",
-      "FOODON_03309878",
-      "FOODON_03306272",
-      "FOODON_03315188",
-      "FOODON_00005568",
-      "FOODON_03302653"
+      "FOODON_03450021"
     ]
   },
   "cooking oil": {
@@ -2065,7 +2393,7 @@
       "FOODON_03450026",
       "FOODON_03000548",
       "FOODON_03301474",
-      "FOODON_03306123"
+      "FOODON_00004456"
     ]
   },
   "corn": {
@@ -2096,9 +2424,9 @@
   "corn tortillas": {
     "response": {
       "chosen_id": "FOODON_03307668",
-      "confidence": "medium",
+      "confidence": "high",
       "ingredient": "corn tortillas",
-      "reason": "FOODON_03307668 is the class for tortilla, which covers corn tortillas as no specific corn tortilla class is in the candidates."
+      "reason": "Tortilla is the standard food product class that encompasses corn tortillas."
     },
     "shortlist": [
       "FOODON_03307668",
@@ -2106,16 +2434,41 @@
       "FOODON_00002845",
       "FOODON_03301474",
       "FOODON_03302052",
+      "FOODON_03310710",
+      "FOODON_03307944",
+      "FOODON_00002550",
       "FOODON_03317385",
+      "FOODON_03540143",
       "FOODON_03301388",
+      "FOODON_03544040",
       "FOODON_03317386",
       "FOODON_03311180",
-      "FOODON_00005447",
-      "FOODON_03302541",
-      "FOODON_03302500",
-      "FOODON_00005498",
-      "FOODON_00001764",
-      "FOODON_03301475"
+      "FOODON_00005447"
+    ]
+  },
+  "cornstarch": {
+    "response": {
+      "chosen_id": "FOODON_00005791",
+      "confidence": "high",
+      "ingredient": "cornstarch",
+      "reason": "Cornstarch is synonymous with corn starch."
+    },
+    "shortlist": [
+      "FOODON_00005791",
+      "FOODON_03317364",
+      "FOODON_03301472",
+      "FOODON_03305805",
+      "FOODON_03301000",
+      "FOODON_00003924",
+      "FOODON_00002845",
+      "FOODON_03310073",
+      "FOODON_03301474",
+      "FOODON_03316621",
+      "FOODON_03302052",
+      "FOODON_03310075",
+      "FOODON_03317385",
+      "FOODON_03307543",
+      "FOODON_03301388"
     ]
   },
   "crab meat": {
@@ -2123,7 +2476,7 @@
       "chosen_id": "FOODON_02021785",
       "confidence": "high",
       "ingredient": "crab meat",
-      "reason": "FOODON_02021785 represents piece(s) of crab meat, which is the closest general match for the ingredient."
+      "reason": "FOODON_02021785 corresponds directly to piece(s) of crab meat as a generic food ingredient."
     },
     "shortlist": [
       "FOODON_02021450",
@@ -2135,12 +2488,12 @@
       "FOODON_03307966",
       "FOODON_03305623",
       "FOODON_02021446",
-      "FOODON_02021444",
       "FOODON_03310671",
+      "FOODON_02021444",
       "FOODON_00005738",
       "FOODON_03411648",
-      "FOODON_03305365",
-      "FOODON_00002677"
+      "FOODON_00003594",
+      "FOODON_03305365"
     ]
   },
   "crackers": {
@@ -2198,7 +2551,7 @@
       "chosen_id": "FOODON_03301244",
       "confidence": "high",
       "ingredient": "cranberry sauce",
-      "reason": "FOODON_03301244 is the exact match for cranberry sauce."
+      "reason": "FOODON_03301244 is the exact general match for cranberry sauce."
     },
     "shortlist": [
       "FOODON_03301244",
@@ -2207,15 +2560,15 @@
       "FOODON_03307169",
       "FOODON_03311146",
       "FOODON_00003657",
-      "FOODON_03304132",
       "FOODON_00001786",
+      "FOODON_03304132",
+      "FOODON_03302067",
       "FOODON_03304006",
+      "FOODON_03301723",
       "FOODON_03310799",
+      "FOODON_03301671",
       "FOODON_03317197",
-      "FOODON_03311870",
-      "FOODON_00004312",
-      "FOODON_03305007",
-      "FOODON_03302032"
+      "FOODON_03414209"
     ]
   },
   "cream": {
@@ -2273,7 +2626,7 @@
       "chosen_id": "FOODON_03310560",
       "confidence": "high",
       "ingredient": "cream of celery soup",
-      "reason": "FOODON_03310560 is the exact match for the general food product cream of celery soup."
+      "reason": "FOODON_03310560 is an exact match for cream of celery soup."
     },
     "shortlist": [
       "FOODON_03310560",
@@ -2281,24 +2634,24 @@
       "FOODON_03305129",
       "FOODON_03304940",
       "FOODON_03308378",
+      "FOODON_00001704",
+      "FOODON_00003635",
+      "FOODON_03304738",
       "FOODON_03304912",
+      "FOODON_00003636",
       "FOODON_03305133",
+      "FOODON_00003589",
       "FOODON_03304085",
-      "FOODON_03305127",
-      "FOODON_03304207",
-      "FOODON_03304961",
-      "FOODON_03310180",
-      "FOODON_03305128",
-      "FOODON_03305126",
-      "FOODON_03310181"
+      "FOODON_03411282",
+      "FOODON_03305127"
     ]
   },
   "cream of cheddar cheese soup": {
     "response": {
-      "chosen_id": "FOODON_00003018",
-      "confidence": "medium",
+      "chosen_id": "NONE",
+      "confidence": "high",
       "ingredient": "cream of cheddar cheese soup",
-      "reason": "Cheese soup is the closest broad category for cream of cheddar cheese soup, though it does not specify the cheddar cheese or cream base."
+      "reason": "None of the candidate classes specifically represent cream of cheddar cheese soup."
     },
     "shortlist": [
       "FOODON_03303522",
@@ -2308,14 +2661,14 @@
       "FOODON_03302458",
       "FOODON_00001027",
       "FOODON_03304940",
-      "FOODON_03315638",
       "FOODON_03305513",
-      "FOODON_03311331",
-      "FOODON_03307279",
       "FOODON_03308378",
+      "FOODON_03315638",
+      "FOODON_03311331",
+      "FOODON_03304912",
+      "FOODON_03307279",
       "FOODON_03304590",
-      "FOODON_03303509",
-      "FOODON_03303545"
+      "FOODON_03310560"
     ]
   },
   "cream of chicken": {
@@ -2332,15 +2685,15 @@
       "FOODON_03303032",
       "FOODON_03411457",
       "FOODON_00001216",
-      "FOODON_02020149",
-      "FOODON_00001040",
       "FOODON_03306778",
+      "FOODON_02020149",
       "FOODON_00004500",
+      "FOODON_00001040",
       "FOODON_00003200",
+      "FOODON_03316061",
       "FOODON_03303640",
-      "FOODON_03311177",
-      "FOODON_00002846",
-      "FOODON_03305129"
+      "FOODON_03305091",
+      "FOODON_03311177"
     ]
   },
   "cream of chicken soup": {
@@ -2348,7 +2701,7 @@
       "chosen_id": "FOODON_03305127",
       "confidence": "high",
       "ingredient": "cream of chicken soup",
-      "reason": "FOODON_03305127 is the exact generic match for cream of chicken soup."
+      "reason": "The ingredient name is an exact match for the candidate class label 'cream of chicken soup'."
     },
     "shortlist": [
       "FOODON_03305127",
@@ -2357,15 +2710,15 @@
       "FOODON_03303032",
       "FOODON_03305129",
       "FOODON_03306286",
-      "FOODON_00001728",
       "FOODON_03304940",
+      "FOODON_00001728",
+      "FOODON_03308378",
       "FOODON_03304081",
+      "FOODON_03304912",
       "FOODON_03304200",
+      "FOODON_03310560",
       "FOODON_03304242",
-      "FOODON_03304903",
-      "FOODON_03302730",
-      "FOODON_03304916",
-      "FOODON_03308378"
+      "FOODON_03305133"
     ]
   },
   "cream of mushroom soup": {
@@ -2381,16 +2734,16 @@
       "FOODON_00002049",
       "FOODON_03304940",
       "FOODON_03304249",
-      "FOODON_03304910",
       "FOODON_03308378",
-      "FOODON_03310321",
-      "FOODON_03304954",
+      "FOODON_03304910",
       "FOODON_03304912",
+      "FOODON_03310321",
       "FOODON_03310560",
+      "FOODON_03304954",
       "FOODON_03305133",
+      "FOODON_03544011",
       "FOODON_03304085",
-      "FOODON_03305127",
-      "FOODON_03304207"
+      "FOODON_03543995"
     ]
   },
   "cream soup": {
@@ -2418,6 +2771,31 @@
       "FOODON_03304937"
     ]
   },
+  "cremini mushrooms": {
+    "response": {
+      "chosen_id": "FOODON_00003463",
+      "confidence": "high",
+      "ingredient": "cremini mushrooms",
+      "reason": "Cremini mushrooms are a variety of brown mushroom (Agaricus bisporus)."
+    },
+    "shortlist": [
+      "FOODON_00002434",
+      "FOODON_02010343",
+      "FOODON_03412074",
+      "FOODON_03412025",
+      "FOODON_00003463",
+      "FOODON_03412507",
+      "FOODON_03412023",
+      "FOODON_03414253",
+      "FOODON_03412735",
+      "FOODON_03414535",
+      "FOODON_03412076",
+      "FOODON_03412032",
+      "FOODON_03305312",
+      "FOODON_03306491",
+      "FOODON_03302590"
+    ]
+  },
   "creole seasoning": {
     "response": {
       "chosen_id": "NONE",
@@ -2431,24 +2809,24 @@
       "FOODON_03302060",
       "FOODON_03302090",
       "FOODON_03306222",
+      "FOODON_03308078",
+      "FOODON_03303678",
+      "FOODON_03308805",
+      "FOODON_03308673",
       "FOODON_03303355",
+      "FOODON_03304657",
       "FOODON_03315326",
       "FOODON_03307026",
       "FOODON_03306594",
-      "FOODON_03306501",
-      "FOODON_03316453",
-      "FOODON_03316490",
-      "FOODON_00002732",
-      "FOODON_00002376",
-      "FOODON_03316662"
+      "FOODON_03306501"
     ]
   },
   "crescent rolls": {
     "response": {
-      "chosen_id": "FOODON_00002743",
-      "confidence": "medium",
+      "chosen_id": "NONE",
+      "confidence": "high",
       "ingredient": "crescent rolls",
-      "reason": "Crescent rolls are a type of yeast or laminated dough roll, making 'roll or bun' the best broader match among the options."
+      "reason": "None of the candidate classes represent crescent rolls (croissants); Crescent wheat kernels are a raw wheat cultivar."
     },
     "shortlist": [
       "FOODON_03303375",
@@ -2456,16 +2834,41 @@
       "FOODON_03302310",
       "FOODON_03305899",
       "FOODON_03306354",
+      "FOODON_00005079",
+      "FOODON_00005080",
+      "FOODON_00005081",
       "FOODON_03303181",
       "FOODON_03302331",
       "FOODON_03306614",
       "FOODON_03302312",
       "FOODON_00003877",
       "FOODON_03310589",
-      "FOODON_03302318",
-      "FOODON_03304823",
-      "FOODON_03311854",
-      "FOODON_00002743"
+      "FOODON_03302318"
+    ]
+  },
+  "crumbled firm tofu": {
+    "response": {
+      "chosen_id": "FOODON_00005540",
+      "confidence": "high",
+      "ingredient": "crumbled firm tofu",
+      "reason": "Firm tofu is the exact food item matching the ingredient, ignoring the physical preparation of being crumbled."
+    },
+    "shortlist": [
+      "FOODON_00005540",
+      "FOODON_00004698",
+      "FOODON_00005544",
+      "FOODON_00005543",
+      "FOODON_00004699",
+      "FOODON_03601038",
+      "FOODON_00005546",
+      "FOODON_00005545",
+      "FOODON_00004700",
+      "FOODON_00005547",
+      "FOODON_03542791",
+      "FOODON_00004697",
+      "FOODON_03542171",
+      "FOODON_03309664",
+      "FOODON_03542908"
     ]
   },
   "cucumber": {
@@ -2523,7 +2926,7 @@
       "chosen_id": "FOODON_03301842",
       "confidence": "high",
       "ingredient": "curry powder",
-      "reason": "FOODON_03301842 is the exact match for curry powder."
+      "reason": "FOODON_03301842 is the exact match for curry powder as a food product."
     },
     "shortlist": [
       "FOODON_03301842",
@@ -2532,15 +2935,15 @@
       "FOODON_03000672",
       "FOODON_03310033",
       "FOODON_03000122",
-      "FOODON_03310034",
       "FOODON_03302027",
-      "FOODON_03302920",
-      "FOODON_03304046",
+      "FOODON_03310034",
       "FOODON_03309871",
+      "FOODON_03302920",
       "FOODON_00002995",
+      "FOODON_03304046",
       "FOODON_03302170",
-      "FOODON_03302030",
-      "FOODON_03306648"
+      "FOODON_03306648",
+      "FOODON_03302030"
     ]
   },
   "dill weed": {
@@ -2548,7 +2951,7 @@
       "chosen_id": "FOODON_00001811",
       "confidence": "high",
       "ingredient": "dill weed",
-      "reason": "FOODON_00001811 is the general food product class representing dill, which encompasses dill weed."
+      "reason": "dill food product is the general food product class representing dill and dill weed."
     },
     "shortlist": [
       "FOODON_00001811",
@@ -2556,12 +2959,12 @@
       "FOODON_03411277",
       "FOODON_00004307",
       "FOODON_03306757",
+      "FOODON_03414697",
+      "FOODON_03401268",
       "FOODON_03310090",
       "FOODON_00004076",
       "FOODON_03304832",
-      "FOODON_03414697",
       "FOODON_03306941",
-      "FOODON_03401268",
       "FOODON_03401580",
       "FOODON_03306751",
       "FOODON_03541306",
@@ -2598,7 +3001,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "dressing mix",
-      "reason": "None of the candidate classes specifically represent a dressing mix."
+      "reason": "None of the candidate classes specifically represent a dressing mix product."
     },
     "shortlist": [
       "FOODON_03315498",
@@ -2606,16 +3009,16 @@
       "FOODON_00001870",
       "FOODON_03304621",
       "FOODON_03530090",
+      "FOODON_03309558",
+      "FOODON_03307701",
       "FOODON_03305786",
+      "FOODON_03305265",
       "FOODON_03317068",
+      "FOODON_00001290",
       "FOODON_03315571",
+      "FOODON_03301903",
       "FOODON_03303776",
-      "FOODON_03305222",
-      "FOODON_03302837",
-      "FOODON_03304170",
-      "FOODON_00003054",
-      "FOODON_03311630",
-      "FOODON_03315887"
+      "FOODON_03305209"
     ]
   },
   "dried basil": {
@@ -2780,12 +3183,37 @@
       "FOODON_03306298"
     ]
   },
+  "extra firm tofu": {
+    "response": {
+      "chosen_id": "FOODON_00004698",
+      "confidence": "high",
+      "ingredient": "extra firm tofu",
+      "reason": "FOODON_00004698 is an exact match for the general food product extra firm tofu."
+    },
+    "shortlist": [
+      "FOODON_00004698",
+      "FOODON_00004699",
+      "FOODON_00005545",
+      "FOODON_00004700",
+      "FOODON_00005547",
+      "FOODON_03316063",
+      "FOODON_00005540",
+      "FOODON_00005672",
+      "FOODON_00005544",
+      "FOODON_03306410",
+      "FOODON_00005543",
+      "FOODON_00002808",
+      "FOODON_00005546",
+      "FOODON_02000426",
+      "FOODON_03542791"
+    ]
+  },
   "firm fleshed fish": {
     "response": {
       "chosen_id": "FOODON_00003594",
-      "confidence": "high",
+      "confidence": "medium",
       "ingredient": "firm fleshed fish",
-      "reason": "Firm fleshed fish refers to fish meat with a firm texture used as a culinary ingredient."
+      "reason": "Firm fleshed fish refers to fish meat characterized by its firm texture."
     },
     "shortlist": [
       "FOODON_03308389",
@@ -2793,16 +3221,41 @@
       "FOODON_00001248",
       "FOODON_00004319",
       "FOODON_03306123",
-      "FOODON_03414077",
-      "FOODON_03411365",
       "FOODON_00005540",
-      "FOODON_03317647",
-      "FOODON_00002678",
-      "FOODON_03301620",
-      "FOODON_03305254",
-      "FOODON_03308045",
-      "FOODON_00001856",
-      "FOODON_00004502"
+      "FOODON_03412957",
+      "FOODON_00004698",
+      "FOODON_00005544",
+      "FOODON_00005543",
+      "FOODON_00004699",
+      "FOODON_00005546",
+      "FOODON_03414077",
+      "FOODON_00005545",
+      "FOODON_03411365"
+    ]
+  },
+  "firm tofu": {
+    "response": {
+      "chosen_id": "FOODON_00005540",
+      "confidence": "high",
+      "ingredient": "firm tofu",
+      "reason": "FOODON_00005540 is the exact match for firm tofu."
+    },
+    "shortlist": [
+      "FOODON_00005540",
+      "FOODON_00004698",
+      "FOODON_00005544",
+      "FOODON_00005543",
+      "FOODON_00004699",
+      "FOODON_00005546",
+      "FOODON_00005545",
+      "FOODON_00004700",
+      "FOODON_00005547",
+      "FOODON_03542791",
+      "FOODON_00004697",
+      "FOODON_03542171",
+      "FOODON_03309664",
+      "FOODON_03542908",
+      "FOODON_00005539"
     ]
   },
   "fish fillets": {
@@ -2835,7 +3288,7 @@
       "chosen_id": "FOODON_03317197",
       "confidence": "high",
       "ingredient": "fish sauce",
-      "reason": "The candidate 'fish sauce' is an exact match for the ingredient."
+      "reason": "FOODON_03317197 is an exact match for general fish sauce."
     },
     "shortlist": [
       "FOODON_03317197",
@@ -2846,13 +3299,13 @@
       "FOODON_03309033",
       "FOODON_03307317",
       "FOODON_03307316",
-      "FOODON_03311146",
       "FOODON_03308389",
+      "FOODON_03311146",
       "FOODON_00003594",
       "FOODON_03304132",
       "FOODON_00001248",
-      "FOODON_00004319",
-      "FOODON_03306123"
+      "FOODON_03304006",
+      "FOODON_00004319"
     ]
   },
   "flaked coconut": {
@@ -2860,7 +3313,7 @@
       "chosen_id": "FOODON_03305627",
       "confidence": "high",
       "ingredient": "flaked coconut",
-      "reason": "FOODON_03305627 is the exact ontology class for flaked coconut."
+      "reason": "FOODON_03305627 represents 'coconut (flaked)', which is an exact match for flaked coconut."
     },
     "shortlist": [
       "FOODON_03305627",
@@ -2868,16 +3321,16 @@
       "FOODON_03316908",
       "FOODON_03309830",
       "FOODON_03310046",
+      "FOODON_03302958",
+      "FOODON_03302959",
+      "FOODON_03302967",
+      "FOODON_03308847",
+      "FOODON_03315892",
       "FOODON_03412219",
       "FOODON_03310047",
       "FOODON_03303084",
-      "FOODON_03302958",
       "FOODON_03303085",
-      "FOODON_03303088",
-      "FOODON_00004507",
-      "FOODON_03307523",
-      "FOODON_00005449",
-      "FOODON_03302959"
+      "FOODON_03303088"
     ]
   },
   "flour": {
@@ -2957,10 +3410,10 @@
   },
   "fresh ground black pepper": {
     "response": {
-      "chosen_id": "FOODON_00001650",
+      "chosen_id": "FOODON_03306739",
       "confidence": "high",
       "ingredient": "fresh ground black pepper",
-      "reason": "FOODON_00001650 represents the general black pepper food product class, which is preferred over specific preparation forms."
+      "reason": "FOODON_03306739 matches ground black pepper, which accurately represents fresh ground black pepper."
     },
     "shortlist": [
       "FOODON_03306739",
@@ -2969,15 +3422,15 @@
       "FOODON_03411191",
       "FOODON_03317003",
       "FOODON_03311323",
-      "FOODON_03306680",
-      "FOODON_03304045",
-      "FOODON_03303364",
-      "FOODON_03310634",
       "FOODON_00001649",
+      "FOODON_03306680",
       "FOODON_03541389",
+      "FOODON_03304045",
       "FOODON_03412255",
-      "FOODON_03311265",
-      "FOODON_03000242"
+      "FOODON_03303364",
+      "FOODON_03000242",
+      "FOODON_03310634",
+      "FOODON_03541046"
     ]
   },
   "fresh mushrooms": {
@@ -3110,7 +3563,7 @@
       "chosen_id": "FOODON_03310814",
       "confidence": "high",
       "ingredient": "frozen lima beans",
-      "reason": "FOODON_03310814 directly corresponds to frozen lima beans."
+      "reason": "FOODON_03310814 directly matches 'frozen lima beans'."
     },
     "shortlist": [
       "FOODON_03310814",
@@ -3127,7 +3580,7 @@
       "FOODON_03302054",
       "FOODON_00005691",
       "FOODON_00005284",
-      "FOODON_03310335"
+      "FOODON_00005296"
     ]
   },
   "frozen shrimp": {
@@ -3221,7 +3674,7 @@
       "chosen_id": "FOODON_03306163",
       "confidence": "high",
       "ingredient": "garlic juice",
-      "reason": "FOODON_03306163 is an exact match for garlic juice."
+      "reason": "Exact label match for garlic juice."
     },
     "shortlist": [
       "FOODON_03306163",
@@ -3229,16 +3682,16 @@
       "FOODON_03304620",
       "FOODON_03301913",
       "FOODON_03302034",
-      "FOODON_03307952",
       "FOODON_03309417",
-      "FOODON_03306160",
-      "FOODON_03309717",
-      "FOODON_03301294",
-      "FOODON_03311603",
-      "FOODON_00001059",
-      "FOODON_00001641",
       "FOODON_00003582",
-      "FOODON_03316174"
+      "FOODON_03316174",
+      "FOODON_03307952",
+      "FOODON_03307739",
+      "FOODON_03306160",
+      "FOODON_03302379",
+      "FOODON_03309717",
+      "FOODON_00003583",
+      "FOODON_03301294"
     ]
   },
   "garlic pepper": {
@@ -3246,7 +3699,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "garlic pepper",
-      "reason": "None of the candidate classes represent the spice blend garlic pepper."
+      "reason": "No candidate class specifically represents garlic pepper, which is a blend of garlic and pepper."
     },
     "shortlist": [
       "FOODON_00003520",
@@ -3256,14 +3709,14 @@
       "FOODON_00003546",
       "FOODON_00003582",
       "FOODON_03316174",
-      "FOODON_03307739",
       "FOODON_00002994",
+      "FOODON_03307739",
       "FOODON_00003744",
-      "FOODON_00003869",
       "FOODON_03302379",
+      "FOODON_00003869",
       "FOODON_00003583",
-      "FOODON_03306163",
-      "FOODON_03305217"
+      "FOODON_03309928",
+      "FOODON_03306163"
     ]
   },
   "garlic powder": {
@@ -3271,7 +3724,7 @@
       "chosen_id": "FOODON_03301844",
       "confidence": "high",
       "ingredient": "garlic powder",
-      "reason": "FOODON_03301844 is the exact match for garlic powder."
+      "reason": "The candidate 'garlic powder' is an exact match for the ingredient."
     },
     "shortlist": [
       "FOODON_03301844",
@@ -3281,14 +3734,14 @@
       "FOODON_03309417",
       "FOODON_03302027",
       "FOODON_00003582",
-      "FOODON_03316174",
-      "FOODON_03307739",
       "FOODON_03309871",
+      "FOODON_03316174",
       "FOODON_00002995",
+      "FOODON_03307739",
       "FOODON_03302170",
+      "FOODON_03302379",
       "FOODON_03302030",
-      "FOODON_03301842",
-      "FOODON_03315916"
+      "FOODON_00003583"
     ]
   },
   "garlic salt": {
@@ -3304,16 +3757,16 @@
       "FOODON_00001895",
       "FOODON_03309417",
       "FOODON_03304740",
-      "FOODON_03309954",
-      "FOODON_03304738",
       "FOODON_00003582",
+      "FOODON_03309954",
       "FOODON_03316174",
+      "FOODON_03304738",
       "FOODON_03302379",
+      "FOODON_03315881",
       "FOODON_00003583",
+      "FOODON_03305008",
       "FOODON_03306163",
-      "FOODON_03305217",
-      "FOODON_03411233",
-      "FOODON_00003584"
+      "FOODON_03306222"
     ]
   },
   "germ": {
@@ -3381,14 +3834,14 @@
       "FOODON_00003256",
       "FOODON_03000173",
       "FOODON_00003717",
+      "FOODON_00003257",
       "FOODON_03307303",
+      "FOODON_03543338",
       "FOODON_03411265",
+      "FOODON_03543339",
       "FOODON_03306547",
-      "FOODON_03316170",
-      "FOODON_03305306",
-      "FOODON_03303212",
-      "FOODON_03310490",
-      "FOODON_03306373"
+      "FOODON_03543340",
+      "FOODON_03316170"
     ]
   },
   "ginger root": {
@@ -3407,13 +3860,13 @@
       "FOODON_03541351",
       "FOODON_00001901",
       "FOODON_00003741",
-      "FOODON_03309783",
-      "FOODON_03301047",
-      "FOODON_00003752",
       "FOODON_03307130",
-      "FOODON_03000104",
-      "FOODON_00002865",
-      "FOODON_00005774"
+      "FOODON_03309783",
+      "FOODON_03000173",
+      "FOODON_03301047",
+      "FOODON_03307303",
+      "FOODON_00003752",
+      "FOODON_03411265"
     ]
   },
   "golden mushroom soup": {
@@ -3421,7 +3874,7 @@
       "chosen_id": "FOODON_00002049",
       "confidence": "high",
       "ingredient": "golden mushroom soup",
-      "reason": "Golden mushroom soup is a type of mushroom soup, making mushroom soup food product the most appropriate general class."
+      "reason": "Golden mushroom soup is a variety of mushroom soup, which fits under the general mushroom soup food product category."
     },
     "shortlist": [
       "FOODON_00002049",
@@ -3429,16 +3882,16 @@
       "FOODON_03304249",
       "FOODON_03304910",
       "FOODON_03414552",
+      "FOODON_03413924",
+      "FOODON_03413501",
+      "FOODON_03414060",
       "FOODON_03310321",
+      "FOODON_03414017",
       "FOODON_03304954",
+      "FOODON_00002901",
       "FOODON_03305128",
-      "FOODON_03544011",
-      "FOODON_03543995",
-      "FOODON_00002257",
-      "FOODON_00002434",
-      "FOODON_00003162",
-      "FOODON_00002970",
-      "FOODON_03304927"
+      "FOODON_03412148",
+      "FOODON_03544011"
     ]
   },
   "gorgonzola": {
@@ -3459,7 +3912,7 @@
       "chosen_id": "FOODON_03301073",
       "confidence": "high",
       "ingredient": "granulated sugar",
-      "reason": "sugar (granulated) is an exact match for granulated sugar."
+      "reason": "sugar (granulated) directly matches the ingredient granulated sugar."
     },
     "shortlist": [
       "FOODON_03301073",
@@ -3467,16 +3920,16 @@
       "FOODON_03316271",
       "FOODON_03315024",
       "FOODON_03301348",
+      "FOODON_03304488",
+      "FOODON_03301470",
+      "FOODON_03305062",
+      "FOODON_03316163",
+      "FOODON_03317126",
       "FOODON_03301475",
+      "FOODON_03317127",
       "FOODON_03304565",
-      "FOODON_03316757",
-      "FOODON_00003412",
-      "FOODON_03316445",
-      "FOODON_03420156",
-      "FOODON_03307552",
-      "FOODON_03307193",
-      "FOODON_03315723",
-      "FOODON_03420157"
+      "FOODON_03302145",
+      "FOODON_03316757"
     ]
   },
   "grated cheese": {
@@ -3484,7 +3937,7 @@
       "chosen_id": "FOODON_03302803",
       "confidence": "high",
       "ingredient": "grated cheese",
-      "reason": "FOODON_03302803 is an exact label match for grated cheese."
+      "reason": "FOODON_03302803 is an exact match for grated cheese."
     },
     "shortlist": [
       "FOODON_03302803",
@@ -3499,8 +3952,8 @@
       "FOODON_03315748",
       "FOODON_03306790",
       "FOODON_03306224",
-      "FOODON_03000287",
       "FOODON_03000682",
+      "FOODON_03000287",
       "FOODON_00004552"
     ]
   },
@@ -3509,7 +3962,7 @@
       "chosen_id": "FOODON_00004235",
       "confidence": "high",
       "ingredient": "grated monterey",
-      "reason": "Monterey Jack cheese product is the general food product class for grated Monterey cheese."
+      "reason": "Grated monterey refers to Monterey Jack cheese, so Monterey Jack cheese product is the best matching general food class."
     },
     "shortlist": [
       "FOODON_03000682",
@@ -3517,16 +3970,16 @@
       "FOODON_03302803",
       "FOODON_03316398",
       "FOODON_03316400",
+      "FOODON_03413977",
+      "FOODON_00004235",
+      "FOODON_03302918",
+      "FOODON_03316861",
+      "FOODON_03311068",
       "FOODON_03309798",
+      "FOODON_00004706",
       "FOODON_03315591",
       "FOODON_03316345",
-      "FOODON_03302974",
-      "FOODON_03304893",
-      "FOODON_03315747",
-      "FOODON_03302978",
-      "FOODON_03413977",
-      "FOODON_03317247",
-      "FOODON_00004235"
+      "FOODON_03302974"
     ]
   },
   "green beans": {
@@ -3559,7 +4012,7 @@
       "chosen_id": "FOODON_00001935",
       "confidence": "high",
       "ingredient": "green bell pepper",
-      "reason": "FOODON_00001935 is the general food product class for green bell pepper."
+      "reason": "FOODON_00001935 is the general food product class that directly matches green bell pepper."
     },
     "shortlist": [
       "FOODON_00001935",
@@ -3567,16 +4020,16 @@
       "FOODON_00003547",
       "FOODON_03306726",
       "FOODON_00003546",
-      "FOODON_00003013",
-      "FOODON_03412628",
-      "FOODON_00004848",
-      "FOODON_00004851",
       "FOODON_03311515",
-      "FOODON_00002191",
-      "FOODON_03315874",
-      "FOODON_03412630",
-      "FOODON_00003485",
-      "FOODON_00003016"
+      "FOODON_03302934",
+      "FOODON_00003013",
+      "FOODON_03541387",
+      "FOODON_03412628",
+      "FOODON_03411250",
+      "FOODON_00004848",
+      "FOODON_03311683",
+      "FOODON_00004851",
+      "FOODON_03308491"
     ]
   },
   "green chilies": {
@@ -3609,7 +4062,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "green food coloring",
-      "reason": "No candidate corresponds to generic green food coloring; FOODON_03413112 refers specifically to Green S food dye."
+      "reason": "None of the candidate classes represent generic green food coloring."
     },
     "shortlist": [
       "FOODON_00001934",
@@ -3621,12 +4074,12 @@
       "FOODON_00001935",
       "FOODON_00002110",
       "FOODON_00005045",
+      "FOODON_03317199",
       "FOODON_00001002",
+      "FOODON_03412251",
       "FOODON_03305097",
-      "FOODON_03302645",
-      "FOODON_00002682",
-      "FOODON_03311283",
-      "FOODON_03308389"
+      "FOODON_03530280",
+      "FOODON_03302645"
     ]
   },
   "green onion": {
@@ -3634,7 +4087,7 @@
       "chosen_id": "FOODON_03540590",
       "confidence": "high",
       "ingredient": "green onion",
-      "reason": "FOODON_03540590 directly matches green onions."
+      "reason": "FOODON_03540590 directly corresponds to green onions."
     },
     "shortlist": [
       "FOODON_03540590",
@@ -3642,16 +4095,16 @@
       "FOODON_03316347",
       "FOODON_00002069",
       "FOODON_03317199",
-      "FOODON_00003516",
       "FOODON_03412251",
       "FOODON_03530280",
-      "FOODON_03306529",
-      "FOODON_03316173",
-      "FOODON_03304740",
-      "FOODON_03304821",
+      "FOODON_00003516",
       "FOODON_03412502",
+      "FOODON_03306529",
       "FOODON_03530271",
-      "FOODON_03301269"
+      "FOODON_03316173",
+      "FOODON_03301269",
+      "FOODON_03304740",
+      "FOODON_03413806"
     ]
   },
   "green onions": {
@@ -3667,16 +4120,16 @@
       "FOODON_03316347",
       "FOODON_00002069",
       "FOODON_03317199",
-      "FOODON_00003516",
       "FOODON_03412251",
       "FOODON_03530280",
-      "FOODON_03306529",
-      "FOODON_03316173",
-      "FOODON_03304740",
-      "FOODON_03304821",
+      "FOODON_00003516",
       "FOODON_03412502",
+      "FOODON_03306529",
       "FOODON_03530271",
-      "FOODON_03301269"
+      "FOODON_03316173",
+      "FOODON_03301269",
+      "FOODON_03304740",
+      "FOODON_03413806"
     ]
   },
   "green pepper": {
@@ -3684,7 +4137,7 @@
       "chosen_id": "FOODON_00001935",
       "confidence": "high",
       "ingredient": "green pepper",
-      "reason": "Green pepper in culinary contexts typically refers to green bell pepper, for which 'green bell pepper food product' is the general food product class."
+      "reason": "Green pepper in culinary contexts refers to green bell pepper, making green bell pepper food product the best match."
     },
     "shortlist": [
       "FOODON_03311515",
@@ -3701,7 +4154,7 @@
       "FOODON_03306072",
       "FOODON_03302561",
       "FOODON_03302078",
-      "FOODON_00003520"
+      "FOODON_03317199"
     ]
   },
   "green peppers": {
@@ -3709,7 +4162,7 @@
       "chosen_id": "FOODON_00001935",
       "confidence": "high",
       "ingredient": "green peppers",
-      "reason": "Chosen as the general food product class representing green bell peppers commonly used in recipes."
+      "reason": "green bell pepper food product is the general food product class for green peppers."
     },
     "shortlist": [
       "FOODON_03311515",
@@ -3726,7 +4179,7 @@
       "FOODON_03306072",
       "FOODON_03302561",
       "FOODON_03302078",
-      "FOODON_00003520"
+      "FOODON_03317199"
     ]
   },
   "ground beef": {
@@ -3759,7 +4212,7 @@
       "chosen_id": "FOODON_03306739",
       "confidence": "high",
       "ingredient": "ground black pepper",
-      "reason": "FOODON_03306739 corresponds exactly to ground black pepper."
+      "reason": "FOODON_03306739 specifically matches both the food item (black pepper) and its state (ground)."
     },
     "shortlist": [
       "FOODON_03306739",
@@ -3768,15 +4221,15 @@
       "FOODON_03411191",
       "FOODON_03317003",
       "FOODON_03311323",
-      "FOODON_03306680",
-      "FOODON_03304045",
-      "FOODON_03303364",
-      "FOODON_03310634",
       "FOODON_00001649",
+      "FOODON_03306680",
       "FOODON_03541389",
+      "FOODON_03304045",
       "FOODON_03412255",
+      "FOODON_03303364",
       "FOODON_03000242",
-      "FOODON_00003520"
+      "FOODON_03310634",
+      "FOODON_03412665"
     ]
   },
   "ground chuck": {
@@ -3884,24 +4337,24 @@
       "chosen_id": "FOODON_00002930",
       "confidence": "high",
       "ingredient": "ground round",
-      "reason": "FOODON_00002930 is the exact general match for ground round."
+      "reason": "FOODON_00002930 is an exact match for ground round."
     },
     "shortlist": [
       "FOODON_00002930",
       "FOODON_03310921",
       "FOODON_03310920",
-      "FOODON_00002713",
       "FOODON_00005422",
       "FOODON_02000000",
       "FOODON_00005431",
       "FOODON_03413936",
       "FOODON_03412481",
       "FOODON_02000445",
-      "FOODON_03311168",
-      "FOODON_00002929",
-      "FOODON_00001282",
       "FOODON_02000457",
-      "FOODON_00005186"
+      "FOODON_03413846",
+      "FOODON_00005424",
+      "FOODON_02000012",
+      "FOODON_00005432",
+      "FOODON_02000348"
     ]
   },
   "ground turkey": {
@@ -3934,7 +4387,7 @@
       "chosen_id": "FOODON_00005591",
       "confidence": "high",
       "ingredient": "ham cubes",
-      "reason": "Ham cubes are simply ham cut into diced pieces, matching the generic ham class."
+      "reason": "Ham cubes refers to ham cut into small square pieces, which maps to ham."
     },
     "shortlist": [
       "FOODON_00005591",
@@ -3942,16 +4395,16 @@
       "FOODON_03306821",
       "FOODON_03316626",
       "FOODON_03301068",
-      "FOODON_03306818",
-      "FOODON_03306822",
-      "FOODON_00005592",
-      "FOODON_03306091",
-      "FOODON_00005593",
-      "FOODON_03303022",
       "FOODON_03316445",
-      "FOODON_03310971",
-      "FOODON_00002546",
-      "FOODON_03309929"
+      "FOODON_03301469",
+      "FOODON_03304184",
+      "FOODON_03301432",
+      "FOODON_03304185",
+      "FOODON_03306818",
+      "FOODON_03301431",
+      "FOODON_03306822",
+      "FOODON_03311472",
+      "FOODON_00005592"
     ]
   },
   "hamburg": {
@@ -4017,7 +4470,7 @@
       "chosen_id": "FOODON_00003510",
       "confidence": "high",
       "ingredient": "head lettuce",
-      "reason": "FOODON_00003510 is the exact food entity match for head lettuce."
+      "reason": "FOODON_00003510 is the exact general food match for head lettuce."
     },
     "shortlist": [
       "FOODON_00003510",
@@ -4032,9 +4485,34 @@
       "FOODON_03000239",
       "FOODON_03401562",
       "FOODON_00005782",
+      "FOODON_03412476",
       "FOODON_03000446",
-      "FOODON_03315658",
-      "FOODON_03412476"
+      "FOODON_00003423"
+    ]
+  },
+  "hearts of palm": {
+    "response": {
+      "chosen_id": "FOODON_00003141",
+      "confidence": "high",
+      "ingredient": "hearts of palm",
+      "reason": "FOODON_00003141 is the general food product class for heart of palm."
+    },
+    "shortlist": [
+      "FOODON_00003141",
+      "FOODON_03306832",
+      "FOODON_03401861",
+      "FOODON_03540564",
+      "FOODON_03316666",
+      "FOODON_03540565",
+      "FOODON_03540568",
+      "FOODON_03540569",
+      "FOODON_03540566",
+      "FOODON_03540563",
+      "FOODON_00003151",
+      "FOODON_03310232",
+      "FOODON_00004410",
+      "FOODON_03307311",
+      "FOODON_02021148"
     ]
   },
   "herb stuffing": {
@@ -4042,7 +4520,7 @@
       "chosen_id": "FOODON_03302493",
       "confidence": "high",
       "ingredient": "herb stuffing",
-      "reason": "FOODON_03302493 represents bread stuffing seasoned with herbs, which matches herb stuffing."
+      "reason": "The candidate 'bread stuffing (unprepared, seasoned with herbs)' directly matches the ingredient 'herb stuffing'."
     },
     "shortlist": [
       "FOODON_03302493",
@@ -4050,16 +4528,41 @@
       "FOODON_00003814",
       "FOODON_03301333",
       "FOODON_03305543",
+      "FOODON_03310702",
+      "FOODON_03307204",
+      "FOODON_03302368",
+      "FOODON_03540173",
       "FOODON_00004547",
       "FOODON_03307701",
       "FOODON_03305484",
       "FOODON_00001242",
       "FOODON_03415138",
-      "FOODON_03301542",
-      "FOODON_00004539",
-      "FOODON_03310703",
-      "FOODON_03310702",
-      "FOODON_03304354"
+      "FOODON_03301542"
+    ]
+  },
+  "hoisin sauce": {
+    "response": {
+      "chosen_id": "FOODON_00002526",
+      "confidence": "high",
+      "ingredient": "hoisin sauce",
+      "reason": "FOODON_00002526 is an exact match for hoisin sauce."
+    },
+    "shortlist": [
+      "FOODON_00002526",
+      "FOODON_03311146",
+      "FOODON_03304132",
+      "FOODON_03304006",
+      "FOODON_03310799",
+      "FOODON_03317197",
+      "FOODON_03311870",
+      "FOODON_00004312",
+      "FOODON_03305007",
+      "FOODON_03302032",
+      "FOODON_03307297",
+      "FOODON_03304583",
+      "FOODON_03304046",
+      "FOODON_03304038",
+      "FOODON_00005513"
     ]
   },
   "honey": {
@@ -4092,7 +4595,7 @@
       "chosen_id": "FOODON_00003744",
       "confidence": "high",
       "ingredient": "hot chili",
-      "reason": "Hot chili refers to a chili pepper, represented by the chili pepper class."
+      "reason": "Hot chili refers to hot chili pepper, which matches the chili pepper class."
     },
     "shortlist": [
       "FOODON_00001009",
@@ -4101,15 +4604,15 @@
       "FOODON_00003545",
       "FOODON_03315435",
       "FOODON_03304583",
-      "FOODON_00003744",
-      "FOODON_03302030",
-      "FOODON_03317311",
       "FOODON_00004071",
-      "FOODON_03303355",
+      "FOODON_00003744",
       "FOODON_03000525",
+      "FOODON_03302030",
       "FOODON_00001956",
+      "FOODON_03317311",
       "FOODON_00001246",
-      "FOODON_00002747"
+      "FOODON_03303355",
+      "FOODON_03306935"
     ]
   },
   "hot pepper sauce": {
@@ -4117,7 +4620,7 @@
       "chosen_id": "FOODON_03304006",
       "confidence": "high",
       "ingredient": "hot pepper sauce",
-      "reason": "Hot sauce is the standard term and direct class match for hot pepper sauce."
+      "reason": "Hot pepper sauce is a standard term for hot sauce."
     },
     "shortlist": [
       "FOODON_03304006",
@@ -4125,24 +4628,24 @@
       "FOODON_03304000",
       "FOODON_00001956",
       "FOODON_03306738",
-      "FOODON_03411643",
-      "FOODON_03310079",
-      "FOODON_00001955",
       "FOODON_03304054",
-      "FOODON_03315296",
-      "FOODON_03310552",
-      "FOODON_03306728",
       "FOODON_03311146",
-      "FOODON_00003520",
-      "FOODON_03304132"
+      "FOODON_03411643",
+      "FOODON_03304132",
+      "FOODON_03310079",
+      "FOODON_03310799",
+      "FOODON_00001955",
+      "FOODON_03317197",
+      "FOODON_03315296",
+      "FOODON_03311870"
     ]
   },
   "hot rice": {
     "response": {
-      "chosen_id": "FOODON_00004327",
+      "chosen_id": "FOODON_00001185",
       "confidence": "high",
       "ingredient": "hot rice",
-      "reason": "Hot rice refers to rice served at a warm temperature, mapping directly to the general food entity rice."
+      "reason": "Hot rice refers to rice served at a high temperature, which is a rice food product."
     },
     "shortlist": [
       "FOODON_00004327",
@@ -4150,16 +4653,16 @@
       "FOODON_00001009",
       "FOODON_03310571",
       "FOODON_03304006",
+      "FOODON_00003545",
+      "FOODON_00004071",
       "FOODON_03309987",
+      "FOODON_03000525",
       "FOODON_03310386",
+      "FOODON_00001956",
       "FOODON_03306185",
+      "FOODON_00001246",
       "FOODON_03309985",
-      "FOODON_00004330",
-      "FOODON_00005796",
-      "FOODON_03310371",
-      "FOODON_03601051",
-      "FOODON_03307312",
-      "FOODON_00002849"
+      "FOODON_03306935"
     ]
   },
   "hot velveeta": {
@@ -4192,7 +4695,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "italian bread crumbs",
-      "reason": "No candidate class represents real bread crumbs or Italian bread crumbs specifically."
+      "reason": "None of the candidate classes represent bread crumbs or Italian bread crumbs."
     },
     "shortlist": [
       "FOODON_03302692",
@@ -4200,16 +4703,16 @@
       "FOODON_03304769",
       "FOODON_03000288",
       "FOODON_03312035",
+      "FOODON_03305697",
+      "FOODON_03310353",
+      "FOODON_03317294",
+      "FOODON_03303447",
+      "FOODON_00004321",
       "FOODON_00001183",
+      "FOODON_00003813",
       "FOODON_03316069",
-      "FOODON_03309771",
-      "FOODON_03302708",
-      "FOODON_03302360",
-      "FOODON_00003060",
-      "FOODON_00003056",
-      "FOODON_03316078",
-      "FOODON_03302371",
-      "FOODON_03302348"
+      "FOODON_03304830",
+      "FOODON_03309771"
     ]
   },
   "italian salad dressing": {
@@ -4217,7 +4720,7 @@
       "chosen_id": "FOODON_03303447",
       "confidence": "high",
       "ingredient": "italian salad dressing",
-      "reason": "FOODON_03303447 represents italian dressing, which matches the ingredient."
+      "reason": "italian dressing is synonymous with italian salad dressing."
     },
     "shortlist": [
       "FOODON_03303887",
@@ -4225,16 +4728,16 @@
       "FOODON_03303447",
       "FOODON_03307699",
       "FOODON_03304709",
+      "FOODON_03304720",
+      "FOODON_03540363",
+      "FOODON_03302692",
       "FOODON_03304717",
+      "FOODON_03310353",
       "FOODON_00001231",
+      "FOODON_03317294",
       "FOODON_03305072",
-      "FOODON_03306668",
-      "FOODON_03303223",
-      "FOODON_03315749",
-      "FOODON_03311660",
-      "FOODON_03302863",
-      "FOODON_03311844",
-      "FOODON_03304720"
+      "FOODON_00004321",
+      "FOODON_03306668"
     ]
   },
   "italian seasoning": {
@@ -4250,16 +4753,16 @@
       "FOODON_03302060",
       "FOODON_03302090",
       "FOODON_03310353",
-      "FOODON_03306222",
-      "FOODON_03303355",
       "FOODON_03317294",
-      "FOODON_03315326",
       "FOODON_03303447",
+      "FOODON_03306222",
+      "FOODON_00004321",
+      "FOODON_03303355",
+      "FOODON_00003813",
+      "FOODON_03315326",
+      "FOODON_03304830",
       "FOODON_03307026",
-      "FOODON_03306594",
-      "FOODON_03306501",
-      "FOODON_03316453",
-      "FOODON_03316490"
+      "FOODON_03317279"
     ]
   },
   "italian spices": {
@@ -4267,7 +4770,7 @@
       "chosen_id": "FOODON_03303380",
       "confidence": "medium",
       "ingredient": "italian spices",
-      "reason": "Italian spices is a type of spice food product, though a specific class for Italian seasoning is not present in the candidates."
+      "reason": "Italian spices is a type of spice food product, but there is no specific class for Italian seasoning/spices in the candidates."
     },
     "shortlist": [
       "FOODON_03303887",
@@ -4275,16 +4778,16 @@
       "FOODON_03303380",
       "FOODON_03302698",
       "FOODON_00002500",
-      "FOODON_00004307",
-      "FOODON_03301177",
-      "FOODON_03310076",
-      "FOODON_00003793",
       "FOODON_03302692",
-      "FOODON_03309941",
-      "FOODON_03301686",
-      "FOODON_03301184",
-      "FOODON_03302699",
-      "FOODON_03310353"
+      "FOODON_03310353",
+      "FOODON_03317294",
+      "FOODON_03303447",
+      "FOODON_00004321",
+      "FOODON_00004307",
+      "FOODON_00003813",
+      "FOODON_03301177",
+      "FOODON_03304830",
+      "FOODON_03310076"
     ]
   },
   "j.f.g. salad dressing": {
@@ -4407,6 +4910,56 @@
       "FOODON_00005254",
       "FOODON_00003587",
       "FOODON_00003586"
+    ]
+  },
+  "king oyster mushroom": {
+    "response": {
+      "chosen_id": "FOODON_03413743",
+      "confidence": "high",
+      "ingredient": "king oyster mushroom",
+      "reason": "FOODON_03413743 is an exact match for king oyster mushroom."
+    },
+    "shortlist": [
+      "FOODON_03413743",
+      "FOODON_03411632",
+      "FOODON_03414553",
+      "FOODON_03306534",
+      "FOODON_03413796",
+      "FOODON_03411498",
+      "FOODON_00002898",
+      "FOODON_03411516",
+      "FOODON_00002896",
+      "FOODON_03413457",
+      "FOODON_03414172",
+      "FOODON_00001987",
+      "FOODON_03414552",
+      "FOODON_03412211",
+      "FOODON_00004929"
+    ]
+  },
+  "king oyster mushrooms": {
+    "response": {
+      "chosen_id": "FOODON_03413743",
+      "confidence": "high",
+      "ingredient": "king oyster mushrooms",
+      "reason": "The candidate label 'king oyster mushroom' is an exact match for the ingredient."
+    },
+    "shortlist": [
+      "FOODON_03413743",
+      "FOODON_03411632",
+      "FOODON_03414553",
+      "FOODON_03306534",
+      "FOODON_03413796",
+      "FOODON_03411498",
+      "FOODON_00002898",
+      "FOODON_03411516",
+      "FOODON_00002896",
+      "FOODON_03413457",
+      "FOODON_03414172",
+      "FOODON_00001987",
+      "FOODON_03414552",
+      "FOODON_03412211",
+      "FOODON_00004929"
     ]
   },
   "large shells": {
@@ -4607,7 +5160,7 @@
       "chosen_id": "FOODON_03306143",
       "confidence": "high",
       "ingredient": "lemon peel",
-      "reason": "FOODON_03306143 is an exact match for lemon peel as a general food term."
+      "reason": "FOODON_03306143 is the exact general match for lemon peel."
     },
     "shortlist": [
       "FOODON_03306143",
@@ -4619,11 +5172,11 @@
       "FOODON_00001995",
       "FOODON_03420302",
       "FOODON_03317370",
-      "FOODON_03306679",
       "FOODON_03311637",
+      "FOODON_03306679",
       "FOODON_00005665",
-      "FOODON_00004737",
       "FOODON_03311590",
+      "FOODON_00004737",
       "FOODON_03306188"
     ]
   },
@@ -4655,9 +5208,9 @@
   "light cream cheese": {
     "response": {
       "chosen_id": "FOODON_03301889",
-      "confidence": "medium",
+      "confidence": "high",
       "ingredient": "light cream cheese",
-      "reason": "FOODON_03301889 represents cream cheese, which is the broader food category for light cream cheese."
+      "reason": "Light cream cheese is a reduced-fat variation of cream cheese, so it maps best to the general cream cheese class."
     },
     "shortlist": [
       "FOODON_03301486",
@@ -4668,13 +5221,13 @@
       "FOODON_03307279",
       "FOODON_03303509",
       "FOODON_03317227",
-      "FOODON_03420160",
       "FOODON_03302982",
       "FOODON_03315601",
       "FOODON_03542750",
-      "FOODON_03420154",
+      "FOODON_03420160",
       "FOODON_03304705",
-      "FOODON_03303679"
+      "FOODON_03303679",
+      "FOODON_03315679"
     ]
   },
   "lime": {
@@ -4707,7 +5260,7 @@
       "chosen_id": "FOODON_03460110",
       "confidence": "high",
       "ingredient": "liquid smoke",
-      "reason": "Smoke concentrate is the food ontology term corresponding to liquid smoke flavoring."
+      "reason": "Smoke concentrate is the standard food ontology term for liquid smoke."
     },
     "shortlist": [
       "FOODON_03430130",
@@ -4715,16 +5268,16 @@
       "FOODON_03316595",
       "FOODON_00003280",
       "FOODON_00004313",
+      "FOODON_03460110",
+      "FOODON_03308701",
+      "FOODON_03303858",
+      "FOODON_03460172",
+      "FOODON_03304178",
       "FOODON_00005747",
+      "FOODON_03544372",
       "FOODON_00004314",
-      "FOODON_03315552",
-      "FOODON_03304302",
-      "FOODON_03316189",
-      "FOODON_03306722",
-      "FOODON_00003202",
-      "FOODON_03301468",
-      "FOODON_03310195",
-      "FOODON_03460110"
+      "FOODON_03302115",
+      "FOODON_03315552"
     ]
   },
   "low-fat sour cream": {
@@ -4732,7 +5285,7 @@
       "chosen_id": "FOODON_03000477",
       "confidence": "high",
       "ingredient": "low-fat sour cream",
-      "reason": "Light sour cream is the standard ontology class for low-fat sour cream."
+      "reason": "Light sour cream is equivalent to low-fat sour cream."
     },
     "shortlist": [
       "FOODON_03302515",
@@ -4740,16 +5293,16 @@
       "FOODON_03305412",
       "FOODON_03305259",
       "FOODON_03315413",
+      "FOODON_03304701",
+      "FOODON_03311219",
+      "FOODON_03303902",
+      "FOODON_03307444",
       "FOODON_03307882",
+      "FOODON_03316245",
       "FOODON_03301494",
+      "FOODON_03301483",
       "FOODON_03302579",
-      "FOODON_03301491",
-      "FOODON_03302845",
-      "FOODON_03303167",
-      "FOODON_03303830",
-      "FOODON_03305399",
-      "FOODON_03304466",
-      "FOODON_03316516"
+      "FOODON_03301656"
     ]
   },
   "margarine": {
@@ -4782,7 +5335,7 @@
       "chosen_id": "FOODON_03311471",
       "confidence": "high",
       "ingredient": "marshmallow creme",
-      "reason": "Exact label match for marshmallow creme."
+      "reason": "The ingredient name 'marshmallow creme' is an exact match for FOODON_03311471."
     },
     "shortlist": [
       "FOODON_03311471",
@@ -4790,16 +5343,66 @@
       "FOODON_03310307",
       "FOODON_03303162",
       "FOODON_03304422",
-      "FOODON_03304420",
       "FOODON_03415077",
-      "FOODON_03306717",
-      "FOODON_03305130",
-      "FOODON_03301606",
-      "FOODON_03305268",
       "FOODON_03305115",
       "FOODON_03543074",
-      "FOODON_03542749",
-      "FOODON_03543645"
+      "FOODON_03304420",
+      "FOODON_03543645",
+      "FOODON_03306717",
+      "FOODON_03543522",
+      "FOODON_03305130",
+      "FOODON_03302797",
+      "FOODON_03301606"
+    ]
+  },
+  "mashed white beans": {
+    "response": {
+      "chosen_id": "FOODON_00003314",
+      "confidence": "high",
+      "ingredient": "mashed white beans",
+      "reason": "FOODON_00003314 is the general food product class representing white bean products, which encompasses mashed white beans."
+    },
+    "shortlist": [
+      "FOODON_03301232",
+      "FOODON_00003314",
+      "FOODON_03000091",
+      "FOODON_03309415",
+      "FOODON_00003757",
+      "FOODON_00005488",
+      "FOODON_03309220",
+      "FOODON_03302963",
+      "FOODON_03304884",
+      "FOODON_03305695",
+      "FOODON_03302333",
+      "FOODON_03310790",
+      "FOODON_03305694",
+      "FOODON_00005263",
+      "FOODON_03315455"
+    ]
+  },
+  "mayo": {
+    "response": {
+      "chosen_id": "FOODON_03301440",
+      "confidence": "high",
+      "ingredient": "mayo",
+      "reason": "Mayo is a common abbreviation for mayonnaise."
+    },
+    "shortlist": [
+      "FOODON_03301440",
+      "FOODON_00001234",
+      "FOODON_03306409",
+      "FOODON_03306407",
+      "FOODON_03311843",
+      "FOODON_03304425",
+      "FOODON_03306410",
+      "FOODON_03304581",
+      "FOODON_03400859",
+      "FOODON_03306136",
+      "FOODON_03544093",
+      "FOODON_03310663",
+      "FOODON_03311842",
+      "FOODON_03544094",
+      "FOODON_03401821"
     ]
   },
   "mayonnaise": {
@@ -4832,7 +5435,7 @@
       "chosen_id": "FOODON_03303354",
       "confidence": "high",
       "ingredient": "mein noodles",
-      "reason": "Mein noodles refers to Chinese wheat noodles commonly known as chow mein noodles."
+      "reason": "Mein noodles specifically refers to chow mein style Chinese wheat noodles."
     },
     "shortlist": [
       "FOODON_03303354",
@@ -4840,16 +5443,16 @@
       "FOODON_03306944",
       "FOODON_00002953",
       "FOODON_03306622",
+      "FOODON_03304232",
+      "FOODON_03303352",
       "FOODON_00005555",
+      "FOODON_03311099",
       "FOODON_03301006",
+      "FOODON_03303353",
       "FOODON_03306959",
       "FOODON_03306200",
       "FOODON_03306949",
-      "FOODON_00002940",
-      "FOODON_03306124",
-      "FOODON_03306946",
-      "FOODON_03306295",
-      "FOODON_03306962"
+      "FOODON_00002940"
     ]
   },
   "milk": {
@@ -4882,7 +5485,7 @@
       "chosen_id": "FOODON_03304096",
       "confidence": "medium",
       "ingredient": "milk chocolate chips",
-      "reason": "FOODON_03304096 represents the general class for chocolate chips, which encompasses milk chocolate chips."
+      "reason": "FOODON_03304096 (chocolate chip) is the general food class that best matches milk chocolate chips."
     },
     "shortlist": [
       "FOODON_03304096",
@@ -4891,15 +5494,65 @@
       "FOODON_00003879",
       "FOODON_03311162",
       "FOODON_03302850",
-      "FOODON_03304531",
-      "FOODON_03316770",
-      "FOODON_03302820",
-      "FOODON_03306970",
       "FOODON_03303613",
-      "FOODON_03305509",
       "FOODON_03304610",
-      "FOODON_03304793",
-      "FOODON_03000289"
+      "FOODON_03304531",
+      "FOODON_03304414",
+      "FOODON_03316770",
+      "FOODON_03305768",
+      "FOODON_03302820",
+      "FOODON_03311786",
+      "FOODON_03306970"
+    ]
+  },
+  "minced cremini mushrooms": {
+    "response": {
+      "chosen_id": "FOODON_00003463",
+      "confidence": "high",
+      "ingredient": "minced cremini mushrooms",
+      "reason": "Cremini mushroom is another name for a brown mushroom (Agaricus bisporus), matching the brown mushroom candidate."
+    },
+    "shortlist": [
+      "FOODON_00002434",
+      "FOODON_02010343",
+      "FOODON_03412074",
+      "FOODON_03412025",
+      "FOODON_00003463",
+      "FOODON_03412507",
+      "FOODON_03412023",
+      "FOODON_03414253",
+      "FOODON_03412735",
+      "FOODON_03414535",
+      "FOODON_03412076",
+      "FOODON_03412032",
+      "FOODON_03305312",
+      "FOODON_03306491",
+      "FOODON_03302590"
+    ]
+  },
+  "miso paste": {
+    "response": {
+      "chosen_id": "FOODON_00003208",
+      "confidence": "high",
+      "ingredient": "miso paste",
+      "reason": "Miso is inherently a paste, making 'miso' the direct match for 'miso paste'."
+    },
+    "shortlist": [
+      "FOODON_00003208",
+      "FOODON_03000671",
+      "FOODON_00003887",
+      "FOODON_00001070",
+      "FOODON_03301250",
+      "FOODON_03301972",
+      "FOODON_03315474",
+      "FOODON_03315362",
+      "FOODON_03301973",
+      "FOODON_03308596",
+      "FOODON_03315476",
+      "FOODON_03315435",
+      "FOODON_03302920",
+      "FOODON_03310650",
+      "FOODON_00001008"
     ]
   },
   "molasses": {
@@ -4931,7 +5584,7 @@
       "chosen_id": "FOODON_03303578",
       "confidence": "high",
       "ingredient": "mozzarella cheese",
-      "reason": "FOODON_03303578 is an exact match for mozzarella cheese."
+      "reason": "FOODON_03303578 is an exact match for general mozzarella cheese."
     },
     "shortlist": [
       "FOODON_03303578",
@@ -4943,12 +5596,37 @@
       "FOODON_03306974",
       "FOODON_03542866",
       "FOODON_03000478",
+      "FOODON_03542735",
       "FOODON_03000287",
       "FOODON_00001013",
       "FOODON_03302985",
       "FOODON_03311032",
-      "FOODON_03306768",
-      "FOODON_03316879"
+      "FOODON_03306768"
+    ]
+  },
+  "mushroom broth": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "mushroom broth",
+      "reason": "None of the candidate classes specifically represent liquid mushroom broth."
+    },
+    "shortlist": [
+      "FOODON_03420170",
+      "FOODON_03304185",
+      "FOODON_00001668",
+      "FOODON_00001695",
+      "FOODON_03309462",
+      "FOODON_00002434",
+      "FOODON_02010343",
+      "FOODON_03412074",
+      "FOODON_03412025",
+      "FOODON_03306822",
+      "FOODON_03306329",
+      "FOODON_00003463",
+      "FOODON_03302091",
+      "FOODON_03308515",
+      "FOODON_03412507"
     ]
   },
   "mushroom soup": {
@@ -4956,7 +5634,7 @@
       "chosen_id": "FOODON_00002049",
       "confidence": "high",
       "ingredient": "mushroom soup",
-      "reason": "FOODON_00002049 represents the general food product class for mushroom soup."
+      "reason": "FOODON_00002049 is the general food product class representing mushroom soup."
     },
     "shortlist": [
       "FOODON_00002049",
@@ -4967,13 +5645,13 @@
       "FOODON_03305128",
       "FOODON_03544011",
       "FOODON_03543995",
-      "FOODON_00002257",
       "FOODON_00002434",
+      "FOODON_00002257",
+      "FOODON_02010343",
       "FOODON_00003162",
+      "FOODON_03412074",
       "FOODON_00002970",
-      "FOODON_03304927",
-      "FOODON_03315571",
-      "FOODON_03311576"
+      "FOODON_03412025"
     ]
   },
   "mushroom stems": {
@@ -4981,7 +5659,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "mushroom stems",
-      "reason": "No candidate class represents generic mushroom stems without specific canned processing or referring to plant stems."
+      "reason": "None of the candidates represent fresh or general mushroom stems, as the available mushroom stem option is specifically canned."
     },
     "shortlist": [
       "FOODON_03306532",
@@ -4990,15 +5668,15 @@
       "FOODON_03000011",
       "FOODON_03000068",
       "FOODON_02010343",
-      "FOODON_00003422",
       "FOODON_03412074",
       "FOODON_03412025",
+      "FOODON_00003422",
       "FOODON_00003463",
       "FOODON_03317621",
       "FOODON_03412507",
+      "FOODON_03601034",
       "FOODON_03412023",
-      "FOODON_03414253",
-      "FOODON_03412735"
+      "FOODON_00001175"
     ]
   },
   "mushrooms": {
@@ -5056,7 +5734,7 @@
       "chosen_id": "FOODON_00003769",
       "confidence": "high",
       "ingredient": "new red potatoes",
-      "reason": "Red potato is the general food class that best matches new red potatoes."
+      "reason": "FOODON_00003769 represents red potatoes, which is the general food product class for new red potatoes."
     },
     "shortlist": [
       "FOODON_00003769",
@@ -5065,15 +5743,15 @@
       "FOODON_00003760",
       "FOODON_03540962",
       "FOODON_03412558",
+      "FOODON_03412680",
+      "FOODON_03413643",
+      "FOODON_03412911",
+      "FOODON_03413592",
       "FOODON_03301450",
+      "FOODON_03413802",
       "FOODON_03307126",
-      "FOODON_03315354",
-      "FOODON_00005738",
-      "FOODON_03317077",
-      "FOODON_00001148",
-      "FOODON_03413232",
-      "FOODON_03412179",
-      "FOODON_03414371"
+      "FOODON_00004775",
+      "FOODON_00005738"
     ]
   },
   "noodles": {
@@ -5119,6 +5797,31 @@
       "FOODON_03541314",
       "FOODON_03544331",
       "FOODON_03541313"
+    ]
+  },
+  "nutritional yeast": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "nutritional yeast",
+      "reason": "None of the candidate classes specifically represent nutritional yeast, which is a specific deactivated yeast product."
+    },
+    "shortlist": [
+      "FOODON_03411345",
+      "FOODON_00002369",
+      "FOODON_03310334",
+      "FOODON_03413798",
+      "FOODON_03315025",
+      "FOODON_00003147",
+      "FOODON_00002724",
+      "FOODON_03317089",
+      "FOODON_03315580",
+      "FOODON_03400871",
+      "FOODON_03316225",
+      "FOODON_03315426",
+      "FOODON_03310430",
+      "FOODON_03460753",
+      "FOODON_03400723"
     ]
   },
   "nuts": {
@@ -5194,6 +5897,31 @@
       "FOODON_00004818",
       "FOODON_00004817",
       "FOODON_03401803"
+    ]
+  },
+  "oleo": {
+    "response": {
+      "chosen_id": "FOODON_03301672",
+      "confidence": "high",
+      "ingredient": "oleo",
+      "reason": "Oleo is a common synonym for margarine."
+    },
+    "shortlist": [
+      "FOODON_03301672",
+      "FOODON_00002022",
+      "FOODON_03315622",
+      "FOODON_03306209",
+      "FOODON_03304322",
+      "FOODON_03302709",
+      "FOODON_03317356",
+      "FOODON_03306254",
+      "FOODON_03306207",
+      "FOODON_03306210",
+      "FOODON_03306204",
+      "FOODON_03306261",
+      "FOODON_03400231",
+      "FOODON_03311710",
+      "FOODON_03316333"
     ]
   },
   "olive oil": {
@@ -5276,7 +6004,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "onion sauce",
-      "reason": "None of the candidate classes represent onion sauce specifically."
+      "reason": "None of the candidate classes represent onion sauce."
     },
     "shortlist": [
       "FOODON_03304033",
@@ -5284,16 +6012,16 @@
       "FOODON_03311146",
       "FOODON_03304132",
       "FOODON_00002069",
-      "FOODON_03304006",
       "FOODON_00003516",
-      "FOODON_03310799",
-      "FOODON_03317197",
-      "FOODON_03311870",
-      "FOODON_00004312",
-      "FOODON_03305007",
+      "FOODON_03304006",
       "FOODON_03306529",
+      "FOODON_03310799",
       "FOODON_03316173",
-      "FOODON_03304740"
+      "FOODON_03317197",
+      "FOODON_03304740",
+      "FOODON_03311870",
+      "FOODON_03304821",
+      "FOODON_00004312"
     ]
   },
   "onion soup": {
@@ -5316,9 +6044,9 @@
       "FOODON_00002257",
       "FOODON_00002069",
       "FOODON_00003162",
+      "FOODON_00003516",
       "FOODON_00002970",
-      "FOODON_03304927",
-      "FOODON_03315571"
+      "FOODON_03306529"
     ]
   },
   "onions": {
@@ -5401,7 +6129,7 @@
       "chosen_id": "FOODON_00005736",
       "confidence": "high",
       "ingredient": "orange rind",
-      "reason": "Orange rind is synonymous with orange peel, which is used as a culinary ingredient."
+      "reason": "Orange peel is synonymous with orange rind."
     },
     "shortlist": [
       "FOODON_00002071",
@@ -5409,24 +6137,24 @@
       "FOODON_00003842",
       "FOODON_00003160",
       "FOODON_00005736",
+      "FOODON_03460398",
+      "FOODON_03530102",
+      "FOODON_03307782",
       "FOODON_03530289",
+      "FOODON_03530071",
       "FOODON_03304091",
+      "FOODON_03530073",
       "FOODON_00004198",
-      "FOODON_00003579",
-      "FOODON_03309832",
-      "FOODON_03301100",
-      "FOODON_03530290",
-      "FOODON_03301103",
-      "FOODON_03411339",
-      "FOODON_03460398"
+      "FOODON_03315939",
+      "FOODON_00003579"
     ]
   },
   "orange sections": {
     "response": {
-      "chosen_id": "FOODON_03309832",
-      "confidence": "high",
+      "chosen_id": "FOODON_00002071",
+      "confidence": "medium",
       "ingredient": "orange sections",
-      "reason": "Orange sections are raw segments of orange fruit, best represented by the general raw orange class."
+      "reason": "Orange food product is the best general class covering edible orange fruit parts such as sections."
     },
     "shortlist": [
       "FOODON_03306686",
@@ -5434,6 +6162,7 @@
       "FOODON_03305507",
       "FOODON_00003160",
       "FOODON_00005736",
+      "FOODON_03304100",
       "FOODON_03530289",
       "FOODON_03304091",
       "FOODON_00004198",
@@ -5442,8 +6171,7 @@
       "FOODON_03301100",
       "FOODON_03530290",
       "FOODON_03301103",
-      "FOODON_03411339",
-      "FOODON_03302513"
+      "FOODON_03411339"
     ]
   },
   "oregano": {
@@ -5471,12 +6199,37 @@
       "FOODON_03544335"
     ]
   },
+  "oyster mushroom": {
+    "response": {
+      "chosen_id": "FOODON_03411632",
+      "confidence": "high",
+      "ingredient": "oyster mushroom",
+      "reason": "FOODON_03411632 is an exact match for oyster mushroom."
+    },
+    "shortlist": [
+      "FOODON_03411632",
+      "FOODON_03413743",
+      "FOODON_03414553",
+      "FOODON_03306534",
+      "FOODON_03413796",
+      "FOODON_03414172",
+      "FOODON_03414552",
+      "FOODON_00004929",
+      "FOODON_03401556",
+      "FOODON_00004930",
+      "FOODON_03540793",
+      "FOODON_03411224",
+      "FOODON_00002434",
+      "FOODON_00001292",
+      "FOODON_02010343"
+    ]
+  },
   "oyster sauce": {
     "response": {
       "chosen_id": "FOODON_03317654",
       "confidence": "high",
       "ingredient": "oyster sauce",
-      "reason": "FOODON_03317654 is the exact match for oyster sauce."
+      "reason": "FOODON_03317654 is an exact match for oyster sauce."
     },
     "shortlist": [
       "FOODON_03317654",
@@ -5484,16 +6237,16 @@
       "FOODON_03544112",
       "FOODON_03311146",
       "FOODON_03411224",
-      "FOODON_03304132",
       "FOODON_00001292",
-      "FOODON_03304006",
-      "FOODON_03310799",
+      "FOODON_03304132",
       "FOODON_03414185",
+      "FOODON_03304006",
       "FOODON_02000379",
+      "FOODON_03310799",
+      "FOODON_03414802",
       "FOODON_03317197",
-      "FOODON_03311870",
-      "FOODON_00004312",
-      "FOODON_03305007"
+      "FOODON_00003522",
+      "FOODON_03311870"
     ]
   },
   "oyster soup crackers": {
@@ -5501,7 +6254,7 @@
       "chosen_id": "FOODON_00002711",
       "confidence": "medium",
       "ingredient": "oyster soup crackers",
-      "reason": "Oyster soup crackers are a specific type of cracker, so the general cracker class is the closest match."
+      "reason": "Oyster soup crackers are a specific variety of cracker, so the broader cracker class is the best match available."
     },
     "shortlist": [
       "FOODON_03304198",
@@ -5509,16 +6262,28 @@
       "FOODON_00002711",
       "FOODON_00002257",
       "FOODON_00001292",
+      "FOODON_03303213",
       "FOODON_00003162",
+      "FOODON_03302871",
+      "FOODON_03414185",
       "FOODON_00002970",
+      "FOODON_03309529",
+      "FOODON_02000379",
       "FOODON_03304927",
-      "FOODON_03315571",
-      "FOODON_03311576",
-      "FOODON_03304929",
-      "FOODON_00001856",
-      "FOODON_03309464",
-      "FOODON_03305061",
-      "FOODON_03305129"
+      "FOODON_03317675",
+      "FOODON_03414802"
+    ]
+  },
+  "paneer": {
+    "response": {
+      "chosen_id": "FOODON_03601045",
+      "confidence": "high",
+      "ingredient": "paneer",
+      "reason": "FOODON_03601045 is an exact label match for the ingredient paneer."
+    },
+    "shortlist": [
+      "FOODON_03601045",
+      "FOODON_03601043"
     ]
   },
   "paprika": {
@@ -5594,7 +6359,7 @@
       "chosen_id": "FOODON_03309943",
       "confidence": "high",
       "ingredient": "parsley flakes",
-      "reason": "FOODON_03309943 is the exact match for parsley flakes."
+      "reason": "FOODON_03309943 is the exact match for parsley flake (the singular form of parsley flakes)."
     },
     "shortlist": [
       "FOODON_03309943",
@@ -5602,16 +6367,16 @@
       "FOODON_03306272",
       "FOODON_03302904",
       "FOODON_03308602",
-      "FOODON_03308018",
-      "FOODON_03304221",
       "FOODON_00002942",
-      "FOODON_03309895",
-      "FOODON_03315540",
       "FOODON_00003644",
       "FOODON_03411550",
-      "FOODON_00002792",
-      "FOODON_00003864",
-      "FOODON_03311171"
+      "FOODON_03308018",
+      "FOODON_03301205",
+      "FOODON_03304221",
+      "FOODON_03000024",
+      "FOODON_03309895",
+      "FOODON_03540853",
+      "FOODON_03315540"
     ]
   },
   "pastry": {
@@ -5642,9 +6407,9 @@
   "pastry shell": {
     "response": {
       "chosen_id": "FOODON_03400108",
-      "confidence": "medium",
+      "confidence": "high",
       "ingredient": "pastry shell",
-      "reason": "FOODON_03400108 is the closest matching ontology class for pastry shell, though it specifies unsweetened."
+      "reason": "FOODON_03400108 directly represents a pastry shell."
     },
     "shortlist": [
       "FOODON_03400108",
@@ -5652,16 +6417,16 @@
       "FOODON_00001212",
       "FOODON_03412321",
       "FOODON_03414151",
-      "FOODON_03420249",
-      "FOODON_00002547",
-      "FOODON_03310227",
-      "FOODON_03308706",
       "FOODON_03309516",
+      "FOODON_03420249",
       "FOODON_00005805",
+      "FOODON_00002547",
       "FOODON_00003355",
-      "FOODON_03309867",
-      "FOODON_03303110",
-      "FOODON_03315272"
+      "FOODON_03310227",
+      "FOODON_03315272",
+      "FOODON_03308706",
+      "FOODON_03307479",
+      "FOODON_03309867"
     ]
   },
   "peaches": {
@@ -5780,6 +6545,31 @@
       "FOODON_03302862"
     ]
   },
+  "pectin powder": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "pectin powder",
+      "reason": "None of the candidates represent generic pectin or powdered pectin."
+    },
+    "shortlist": [
+      "FOODON_03000672",
+      "FOODON_03302027",
+      "FOODON_03309871",
+      "FOODON_00002995",
+      "FOODON_03302170",
+      "FOODON_03412994",
+      "FOODON_03316189",
+      "FOODON_03411011",
+      "FOODON_03315672",
+      "FOODON_03315659",
+      "FOODON_03315670",
+      "FOODON_03302030",
+      "FOODON_03315675",
+      "FOODON_03301842",
+      "FOODON_03302573"
+    ]
+  },
   "pepper": {
     "response": {
       "chosen_id": "FOODON_00003520",
@@ -5810,7 +6600,7 @@
       "chosen_id": "FOODON_03304000",
       "confidence": "high",
       "ingredient": "pepper sauce",
-      "reason": "FOODON_03304000 is an exact label match for pepper sauce."
+      "reason": "The ingredient name matches the ontology class label exactly."
     },
     "shortlist": [
       "FOODON_03304000",
@@ -5818,16 +6608,16 @@
       "FOODON_00003520",
       "FOODON_03304132",
       "FOODON_03304006",
-      "FOODON_03310799",
-      "FOODON_03317197",
       "FOODON_00003545",
-      "FOODON_03311870",
-      "FOODON_00004312",
-      "FOODON_03305007",
-      "FOODON_03302032",
-      "FOODON_03307297",
       "FOODON_00003546",
-      "FOODON_03304583"
+      "FOODON_00002994",
+      "FOODON_03310799",
+      "FOODON_00003744",
+      "FOODON_03317197",
+      "FOODON_00003869",
+      "FOODON_03311870",
+      "FOODON_03309928",
+      "FOODON_00004312"
     ]
   },
   "peppercorns": {
@@ -5875,7 +6665,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "pickle spice",
-      "reason": "No candidate specifically represents pickle spice or pickling spice blend."
+      "reason": "None of the candidate classes represent pickling spice, as the candidates only include generic spice classes or types of pickles."
     },
     "shortlist": [
       "FOODON_03306052",
@@ -5883,16 +6673,16 @@
       "FOODON_03302698",
       "FOODON_00002500",
       "FOODON_00004307",
-      "FOODON_03301177",
       "FOODON_03306757",
       "FOODON_03305991",
       "FOODON_03315477",
       "FOODON_03315474",
-      "FOODON_03310076",
       "FOODON_03306940",
-      "FOODON_00003793",
-      "FOODON_03309941",
-      "FOODON_03310480"
+      "FOODON_03310480",
+      "FOODON_03301177",
+      "FOODON_03304684",
+      "FOODON_03310076",
+      "FOODON_03316563"
     ]
   },
   "pimento": {
@@ -5951,7 +6741,7 @@
       "chosen_id": "FOODON_03309759",
       "confidence": "high",
       "ingredient": "pinto beans",
-      "reason": "FOODON_03309759 is the general class for pinto bean, matching the ingredient directly without specifying a particular processing state."
+      "reason": "FOODON_03309759 is the direct and general class for pinto beans."
     },
     "shortlist": [
       "FOODON_03309759",
@@ -5967,8 +6757,8 @@
       "FOODON_03000193",
       "FOODON_03000190",
       "FOODON_03303553",
-      "FOODON_00002753",
-      "FOODON_00001635"
+      "FOODON_03413545",
+      "FOODON_00002753"
     ]
   },
   "pizza sauce": {
@@ -5976,7 +6766,7 @@
       "chosen_id": "FOODON_03306786",
       "confidence": "high",
       "ingredient": "pizza sauce",
-      "reason": "FOODON_03306786 is an exact label match for pizza sauce."
+      "reason": "FOODON_03306786 is the exact match for pizza sauce."
     },
     "shortlist": [
       "FOODON_03306786",
@@ -5984,16 +6774,16 @@
       "FOODON_03311146",
       "FOODON_03304132",
       "FOODON_03310775",
+      "FOODON_00003934",
       "FOODON_03304006",
+      "FOODON_03317327",
       "FOODON_03310799",
+      "FOODON_03310587",
       "FOODON_03317197",
+      "FOODON_00003932",
       "FOODON_03311870",
-      "FOODON_00004312",
-      "FOODON_03305007",
-      "FOODON_03302032",
-      "FOODON_03307297",
-      "FOODON_03304583",
-      "FOODON_03304046"
+      "FOODON_00003931",
+      "FOODON_00004312"
     ]
   },
   "plain yogurt": {
@@ -6001,7 +6791,7 @@
       "chosen_id": "FOODON_03301502",
       "confidence": "high",
       "ingredient": "plain yogurt",
-      "reason": "FOODON_03301502 specifically represents plain yogurt, matching the ingredient exactly."
+      "reason": "FOODON_03301502 matches plain yogurt directly."
     },
     "shortlist": [
       "FOODON_03301502",
@@ -6009,16 +6799,58 @@
       "FOODON_03315409",
       "FOODON_00003193",
       "FOODON_03311579",
-      "FOODON_00004409",
-      "FOODON_03311385",
-      "FOODON_03307445",
-      "FOODON_03309602",
       "FOODON_03413187",
-      "FOODON_00003258",
-      "FOODON_03307444",
-      "FOODON_03305085",
       "FOODON_03305843",
-      "FOODON_03315408"
+      "FOODON_03414804",
+      "FOODON_03307756",
+      "FOODON_03510273",
+      "FOODON_00004409",
+      "FOODON_03510274",
+      "FOODON_03311385",
+      "FOODON_03540255",
+      "FOODON_03307445"
+    ]
+  },
+  "plant-based pepperoni": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based pepperoni",
+      "reason": "None of the candidate classes represent a plant-based or vegetarian analogue of pepperoni."
+    },
+    "shortlist": [
+      "FOODON_03311003",
+      "FOODON_03306973",
+      "FOODON_03311811",
+      "FOODON_03304112",
+      "FOODON_03311810",
+      "FOODON_03311808",
+      "FOODON_03542161"
+    ]
+  },
+  "plant-based sausage": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "plant-based sausage",
+      "reason": "None of the candidate classes represent a plant-based or vegetarian sausage product."
+    },
+    "shortlist": [
+      "FOODON_03315904",
+      "FOODON_03317646",
+      "FOODON_00001007",
+      "FOODON_03317293",
+      "FOODON_00002958",
+      "FOODON_03306331",
+      "FOODON_00002729",
+      "FOODON_03316919",
+      "FOODON_00001222",
+      "FOODON_00002306",
+      "FOODON_03530092",
+      "FOODON_00003297",
+      "FOODON_03317294",
+      "FOODON_03309492",
+      "FOODON_03306506"
     ]
   },
   "pork": {
@@ -6101,7 +6933,7 @@
       "chosen_id": "FOODON_02000306",
       "confidence": "high",
       "ingredient": "pork tenderloin",
-      "reason": "FOODON_02000306 directly matches the ingredient name 'pork tenderloin'."
+      "reason": "FOODON_02000306 is the exact general match for pork tenderloin."
     },
     "shortlist": [
       "FOODON_02000306",
@@ -6109,16 +6941,91 @@
       "FOODON_03530217",
       "FOODON_00001038",
       "FOODON_00003845",
+      "FOODON_00005423",
       "FOODON_00005450",
+      "FOODON_00003302",
       "FOODON_02000283",
+      "FOODON_00005429",
       "FOODON_00004490",
+      "FOODON_02000279",
       "FOODON_00005408",
-      "FOODON_02000344",
-      "FOODON_00005588",
-      "FOODON_00002570",
-      "FOODON_02021669",
-      "FOODON_00003270",
-      "FOODON_02021711"
+      "FOODON_02000433",
+      "FOODON_02000344"
+    ]
+  },
+  "portobello mushroom": {
+    "response": {
+      "chosen_id": "FOODON_00003464",
+      "confidence": "high",
+      "ingredient": "portobello mushroom",
+      "reason": "FOODON_00003464 is the exact general food class for portobello mushroom."
+    },
+    "shortlist": [
+      "FOODON_00003464",
+      "FOODON_00004257",
+      "FOODON_00002434",
+      "FOODON_02010343",
+      "FOODON_03412074",
+      "FOODON_03412025",
+      "FOODON_00003463",
+      "FOODON_03412507",
+      "FOODON_03412023",
+      "FOODON_03414253",
+      "FOODON_03412735",
+      "FOODON_03414535",
+      "FOODON_03412076",
+      "FOODON_03412032",
+      "FOODON_03305312"
+    ]
+  },
+  "portobello mushroom caps": {
+    "response": {
+      "chosen_id": "FOODON_00003464",
+      "confidence": "high",
+      "ingredient": "portobello mushroom caps",
+      "reason": "Chosen the general portobello mushroom class as it represents the specific mushroom variety of the ingredient."
+    },
+    "shortlist": [
+      "FOODON_02010343",
+      "FOODON_00003464",
+      "FOODON_03412022",
+      "FOODON_00004257",
+      "FOODON_03308518",
+      "FOODON_03490244",
+      "FOODON_03420258",
+      "FOODON_00002434",
+      "FOODON_03414181",
+      "FOODON_03412074",
+      "FOODON_03490425",
+      "FOODON_03412025",
+      "FOODON_03490423",
+      "FOODON_00003463",
+      "FOODON_02000336"
+    ]
+  },
+  "portobello mushrooms": {
+    "response": {
+      "chosen_id": "FOODON_00003464",
+      "confidence": "high",
+      "ingredient": "portobello mushrooms",
+      "reason": "Portobello mushroom is the exact general food match for portobello mushrooms."
+    },
+    "shortlist": [
+      "FOODON_00003464",
+      "FOODON_00004257",
+      "FOODON_00002434",
+      "FOODON_02010343",
+      "FOODON_03412074",
+      "FOODON_03412025",
+      "FOODON_00003463",
+      "FOODON_03412507",
+      "FOODON_03412023",
+      "FOODON_03414253",
+      "FOODON_03412735",
+      "FOODON_03414535",
+      "FOODON_03412076",
+      "FOODON_03412032",
+      "FOODON_03305312"
     ]
   },
   "potato chips": {
@@ -6176,7 +7083,7 @@
       "chosen_id": "FOODON_03309964",
       "confidence": "high",
       "ingredient": "poultry seasoning",
-      "reason": "The candidate poultry seasoning (dry) directly matches the common herb spice mixture known as poultry seasoning."
+      "reason": "FOODON_03309964 accurately matches poultry seasoning as a dry herb blend."
     },
     "shortlist": [
       "FOODON_03309964",
@@ -6184,16 +7091,16 @@
       "FOODON_00004298",
       "FOODON_03301189",
       "FOODON_00001283",
+      "FOODON_03302060",
       "FOODON_03315174",
+      "FOODON_03302090",
       "FOODON_00001131",
+      "FOODON_03306222",
       "FOODON_03000414",
+      "FOODON_03303355",
       "FOODON_03316046",
-      "FOODON_03530159",
-      "FOODON_02020687",
-      "FOODON_03302931",
-      "FOODON_03530295",
-      "FOODON_03530294",
-      "FOODON_03317598"
+      "FOODON_03315326",
+      "FOODON_03530159"
     ]
   },
   "powdered sugar": {
@@ -6201,7 +7108,7 @@
       "chosen_id": "FOODON_00005514",
       "confidence": "high",
       "ingredient": "powdered sugar",
-      "reason": "FOODON_00005514 specifically represents sugar in powdered form, matching the ingredient directly."
+      "reason": "FOODON_00005514 matches sugar in powdered form, which directly corresponds to powdered sugar."
     },
     "shortlist": [
       "FOODON_00005514",
@@ -6209,16 +7116,16 @@
       "FOODON_03316556",
       "FOODON_03420108",
       "FOODON_03000673",
-      "FOODON_03316271",
       "FOODON_00002976",
+      "FOODON_03316271",
+      "FOODON_03000675",
       "FOODON_03315024",
+      "FOODON_03305484",
       "FOODON_03301348",
+      "FOODON_00004207",
       "FOODON_03301475",
-      "FOODON_03304565",
-      "FOODON_03316757",
-      "FOODON_00003412",
-      "FOODON_03316445",
-      "FOODON_03420156"
+      "FOODON_03000674",
+      "FOODON_03304565"
     ]
   },
   "prepared mustard": {
@@ -6238,12 +7145,12 @@
       "FOODON_00002053",
       "FOODON_00001180",
       "FOODON_03301152",
+      "FOODON_03315795",
       "FOODON_03306360",
+      "FOODON_03315666",
       "FOODON_00003498",
-      "FOODON_00003420",
-      "FOODON_03412069",
-      "FOODON_03304110",
-      "FOODON_03309941"
+      "FOODON_03315796",
+      "FOODON_00003420"
     ]
   },
   "puffy pastry": {
@@ -6310,15 +7217,15 @@
       "FOODON_00002476",
       "FOODON_00003486",
       "FOODON_03301189",
-      "FOODON_00002114",
+      "FOODON_03302060",
+      "FOODON_03302090",
+      "FOODON_03306222",
       "FOODON_00002180",
+      "FOODON_00002114",
+      "FOODON_03303355",
+      "FOODON_00003645",
       "FOODON_03315926",
-      "FOODON_00002475",
-      "FOODON_03306778",
-      "FOODON_03307431",
-      "FOODON_03306679",
-      "FOODON_03305824",
-      "FOODON_03306759"
+      "FOODON_03315326"
     ]
   },
   "raisins": {
@@ -6376,7 +7283,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "raspberry ginger",
-      "reason": "No candidate class represents the combination of raspberry and ginger as a single food product."
+      "reason": "None of the candidate classes represent the combination ingredient 'raspberry ginger'."
     },
     "shortlist": [
       "FOODON_00003433",
@@ -6384,16 +7291,16 @@
       "FOODON_00002190",
       "FOODON_03307130",
       "FOODON_03000173",
-      "FOODON_00003717",
-      "FOODON_03307303",
-      "FOODON_03411265",
-      "FOODON_03306547",
       "FOODON_03305865",
       "FOODON_00003729",
-      "FOODON_03316170",
-      "FOODON_03305306",
-      "FOODON_03303212",
-      "FOODON_03310733"
+      "FOODON_00003717",
+      "FOODON_03310733",
+      "FOODON_03307303",
+      "FOODON_00003490",
+      "FOODON_03411265",
+      "FOODON_03307119",
+      "FOODON_03306547",
+      "FOODON_03305757"
     ]
   },
   "realemon juice": {
@@ -6426,7 +7333,7 @@
       "chosen_id": "FOODON_00002191",
       "confidence": "high",
       "ingredient": "red bell pepper",
-      "reason": "FOODON_00002191 is the general food product class for red bell pepper."
+      "reason": "FOODON_00002191 is the general food product class representing red bell pepper."
     },
     "shortlist": [
       "FOODON_00002191",
@@ -6438,12 +7345,12 @@
       "FOODON_03301382",
       "FOODON_03306723",
       "FOODON_03308489",
-      "FOODON_00003546",
-      "FOODON_00003013",
-      "FOODON_03412628",
       "FOODON_03304285",
-      "FOODON_00004848",
-      "FOODON_00004851"
+      "FOODON_00003546",
+      "FOODON_00004844",
+      "FOODON_00003013",
+      "FOODON_03315296",
+      "FOODON_03412628"
     ]
   },
   "red bell peppers": {
@@ -6451,7 +7358,7 @@
       "chosen_id": "FOODON_00002191",
       "confidence": "high",
       "ingredient": "red bell peppers",
-      "reason": "FOODON_00002191 is the general food product class matching red bell peppers."
+      "reason": "FOODON_00002191 is the general food product class representing red bell pepper."
     },
     "shortlist": [
       "FOODON_00002191",
@@ -6463,12 +7370,12 @@
       "FOODON_03301382",
       "FOODON_03306723",
       "FOODON_03308489",
-      "FOODON_00003546",
-      "FOODON_00003013",
-      "FOODON_03412628",
       "FOODON_03304285",
-      "FOODON_00004848",
-      "FOODON_00004851"
+      "FOODON_00003546",
+      "FOODON_00004844",
+      "FOODON_00003013",
+      "FOODON_03315296",
+      "FOODON_03412628"
     ]
   },
   "red kidney": {
@@ -6501,7 +7408,7 @@
       "chosen_id": "FOODON_03309779",
       "confidence": "high",
       "ingredient": "red kidney beans",
-      "reason": "FOODON_03309779 matches the general red kidney bean food item directly."
+      "reason": "FOODON_03309779 is the exact general match for red kidney bean."
     },
     "shortlist": [
       "FOODON_03309779",
@@ -6516,9 +7423,9 @@
       "FOODON_00005280",
       "FOODON_00005269",
       "FOODON_00005270",
+      "FOODON_03311285",
       "FOODON_00002761",
-      "FOODON_00001986",
-      "FOODON_03311285"
+      "FOODON_00005738"
     ]
   },
   "red pepper": {
@@ -6551,7 +7458,7 @@
       "chosen_id": "FOODON_03310272",
       "confidence": "high",
       "ingredient": "red wine",
-      "reason": "FOODON_03310272 is an exact match for red wine."
+      "reason": "FOODON_03310272 is an exact label match for red wine."
     },
     "shortlist": [
       "FOODON_03310272",
@@ -6561,14 +7468,39 @@
       "FOODON_03543351",
       "FOODON_03543355",
       "FOODON_00005738",
-      "FOODON_03413232",
-      "FOODON_03412179",
       "FOODON_03303206",
+      "FOODON_03413232",
+      "FOODON_00003188",
+      "FOODON_03412179",
+      "FOODON_03307311",
       "FOODON_03414371",
-      "FOODON_03412460",
-      "FOODON_03411442",
-      "FOODON_00003755",
-      "FOODON_03530284"
+      "FOODON_03310731",
+      "FOODON_03412460"
+    ]
+  },
+  "refined coconut oil": {
+    "response": {
+      "chosen_id": "FOODON_03310046",
+      "confidence": "high",
+      "ingredient": "refined coconut oil",
+      "reason": "Refined coconut oil is a type of coconut oil, making coconut oil the closest matching class."
+    },
+    "shortlist": [
+      "FOODON_03310046",
+      "FOODON_03316660",
+      "FOODON_03316684",
+      "FOODON_00003213",
+      "FOODON_03309846",
+      "FOODON_00001768",
+      "FOODON_03316685",
+      "FOODON_03305686",
+      "FOODON_00002078",
+      "FOODON_03543113",
+      "FOODON_00002186",
+      "FOODON_03306638",
+      "FOODON_00002065",
+      "FOODON_00003449",
+      "FOODON_00002139"
     ]
   },
   "regular strength chicken broth": {
@@ -6576,24 +7508,24 @@
       "chosen_id": "FOODON_03303004",
       "confidence": "high",
       "ingredient": "regular strength chicken broth",
-      "reason": "FOODON_03303004 is the exact match for chicken broth, which covers regular strength chicken broth."
+      "reason": "Chicken broth is the direct ontological match for regular strength chicken broth."
     },
     "shortlist": [
       "FOODON_03303004",
+      "FOODON_03420170",
+      "FOODON_00001668",
       "FOODON_03000404",
+      "FOODON_03304946",
+      "FOODON_03315691",
+      "FOODON_02000428",
+      "FOODON_03306019",
+      "FOODON_03000407",
+      "FOODON_03460234",
+      "FOODON_02010239",
+      "FOODON_03460237",
       "FOODON_03304079",
-      "FOODON_03309462",
-      "FOODON_03411457",
-      "FOODON_02020149",
-      "FOODON_00001040",
-      "FOODON_03306822",
-      "FOODON_03302091",
-      "FOODON_03307953",
-      "FOODON_03311638",
-      "FOODON_03316061",
-      "FOODON_03305091",
-      "FOODON_03411713",
-      "FOODON_02020223"
+      "FOODON_00001695",
+      "FOODON_03000405"
     ]
   },
   "reserved cake": {
@@ -6651,7 +7583,7 @@
       "chosen_id": "FOODON_03302908",
       "confidence": "high",
       "ingredient": "ricotta cheese",
-      "reason": "The ingredient name directly matches the label of FOODON_03302908."
+      "reason": "FOODON_03302908 is an exact label match for the ingredient 'ricotta cheese'."
     },
     "shortlist": [
       "FOODON_03302908",
@@ -6659,6 +7591,7 @@
       "FOODON_03542757",
       "FOODON_03000472",
       "FOODON_03542756",
+      "FOODON_03542738",
       "FOODON_03000287",
       "FOODON_00001013",
       "FOODON_03302985",
@@ -6667,8 +7600,7 @@
       "FOODON_03316879",
       "FOODON_00003863",
       "FOODON_03000652",
-      "FOODON_03303508",
-      "FOODON_00003841"
+      "FOODON_03303508"
     ]
   },
   "rosemary": {
@@ -6698,7 +7630,7 @@
       "chosen_id": "FOODON_03302780",
       "confidence": "high",
       "ingredient": "safflower oil",
-      "reason": "FOODON_03302780 is an exact label match for safflower oil."
+      "reason": "FOODON_03302780 is an exact match for safflower oil."
     },
     "shortlist": [
       "FOODON_03302780",
@@ -6706,16 +7638,16 @@
       "FOODON_03543104",
       "FOODON_03301474",
       "FOODON_03306123",
+      "FOODON_00003743",
+      "FOODON_03411548",
+      "FOODON_00002963",
       "FOODON_03420297",
+      "FOODON_00002499",
       "FOODON_03310465",
+      "FOODON_03309752",
       "FOODON_03310232",
-      "FOODON_03420302",
-      "FOODON_03310571",
-      "FOODON_03420307",
-      "FOODON_03317370",
-      "FOODON_03420301",
-      "FOODON_03315524",
-      "FOODON_03301826"
+      "FOODON_00005212",
+      "FOODON_03420302"
     ]
   },
   "sage": {
@@ -6748,7 +7680,7 @@
       "chosen_id": "FOODON_03306562",
       "confidence": "high",
       "ingredient": "salad oil",
-      "reason": "FOODON_03306562 is an exact label match for salad oil."
+      "reason": "Exact term match for salad oil in the candidate list."
     },
     "shortlist": [
       "FOODON_03306562",
@@ -6760,12 +7692,12 @@
       "FOODON_03306123",
       "FOODON_03420297",
       "FOODON_03310465",
-      "FOODON_03310232",
-      "FOODON_03420302",
-      "FOODON_03310571",
-      "FOODON_03420307",
       "FOODON_03601069",
-      "FOODON_03306091"
+      "FOODON_03310232",
+      "FOODON_03306091",
+      "FOODON_03420302",
+      "FOODON_03316277",
+      "FOODON_03310571"
     ]
   },
   "salsa": {
@@ -6873,12 +7805,37 @@
       "FOODON_03302089"
     ]
   },
+  "seitan": {
+    "response": {
+      "chosen_id": "FOODON_03310809",
+      "confidence": "high",
+      "ingredient": "seitan",
+      "reason": "Seitan is a food product made from wheat gluten, which corresponds directly to 'wheat gluten'."
+    },
+    "shortlist": [
+      "FOODON_03310809",
+      "FOODON_03544168",
+      "FOODON_03420177",
+      "FOODON_00001141",
+      "FOODON_03302804",
+      "FOODON_03310808",
+      "FOODON_03304608",
+      "FOODON_03302452",
+      "FOODON_03301595",
+      "FOODON_03302453",
+      "FOODON_03460755",
+      "FOODON_03306200",
+      "FOODON_03310360",
+      "FOODON_03460750",
+      "FOODON_03302200"
+    ]
+  },
   "semi-sweet chocolate pieces": {
     "response": {
       "chosen_id": "FOODON_03303613",
       "confidence": "high",
       "ingredient": "semi-sweet chocolate pieces",
-      "reason": "Semisweet chocolate pieces are synonymous with semisweet chocolate chips."
+      "reason": "Chocolate chip (semisweet) is the exact match for semi-sweet chocolate pieces."
     },
     "shortlist": [
       "FOODON_03303613",
@@ -6886,16 +7843,16 @@
       "FOODON_00003460",
       "FOODON_00001280",
       "FOODON_00003875",
-      "FOODON_03305417",
-      "FOODON_03304096",
-      "FOODON_03301816",
-      "FOODON_03311854",
-      "FOODON_03303588",
-      "FOODON_03302806",
       "FOODON_00004328",
-      "FOODON_03301007",
-      "FOODON_03305697",
-      "FOODON_03306569"
+      "FOODON_00004530",
+      "FOODON_02021423",
+      "FOODON_03305417",
+      "FOODON_02020105",
+      "FOODON_03304096",
+      "FOODON_02022500",
+      "FOODON_03301816",
+      "FOODON_00004493",
+      "FOODON_03311854"
     ]
   },
   "sherry": {
@@ -6925,7 +7882,7 @@
       "chosen_id": "FOODON_03310760",
       "confidence": "high",
       "ingredient": "sherry wine",
-      "reason": "Sherry is synonymous with sherry wine."
+      "reason": "FOODON_03310760 represents sherry, which is synonymous with sherry wine."
     },
     "shortlist": [
       "FOODON_03311061",
@@ -6934,15 +7891,40 @@
       "FOODON_03309466",
       "FOODON_03310760",
       "FOODON_03303206",
+      "FOODON_03307295",
       "FOODON_03310272",
+      "FOODON_03543367",
       "FOODON_00003188",
+      "FOODON_03305083",
       "FOODON_03307311",
+      "FOODON_03544370",
       "FOODON_03310731",
-      "FOODON_03311271",
-      "FOODON_03307312",
-      "FOODON_03310734",
-      "FOODON_00002609",
-      "FOODON_03310751"
+      "FOODON_03306470"
+    ]
+  },
+  "shiitake mushrooms": {
+    "response": {
+      "chosen_id": "FOODON_03411635",
+      "confidence": "high",
+      "ingredient": "shiitake mushrooms",
+      "reason": "FOODON_03411635 is the general food class matching shiitake mushroom."
+    },
+    "shortlist": [
+      "FOODON_03411635",
+      "FOODON_00004258",
+      "FOODON_00005332",
+      "FOODON_03301324",
+      "FOODON_03401557",
+      "FOODON_03540797",
+      "FOODON_00002434",
+      "FOODON_02010343",
+      "FOODON_03412074",
+      "FOODON_03412025",
+      "FOODON_00003463",
+      "FOODON_03412507",
+      "FOODON_03412023",
+      "FOODON_03414253",
+      "FOODON_03412735"
     ]
   },
   "shortening": {
@@ -6975,7 +7957,7 @@
       "chosen_id": "FOODON_03307846",
       "confidence": "high",
       "ingredient": "shredded cheese",
-      "reason": "FOODON_03307846 specifically and directly matches shredded cheese."
+      "reason": "FOODON_03307846 directly matches shredded cheese."
     },
     "shortlist": [
       "FOODON_03307846",
@@ -6983,16 +7965,16 @@
       "FOODON_00004553",
       "FOODON_00001013",
       "FOODON_03302985",
+      "FOODON_03315780",
+      "FOODON_03311280",
+      "FOODON_03308610",
       "FOODON_03311032",
+      "FOODON_03315071",
       "FOODON_03306768",
+      "FOODON_03303943",
       "FOODON_03316879",
-      "FOODON_00003863",
-      "FOODON_03000652",
-      "FOODON_03303508",
-      "FOODON_00003841",
-      "FOODON_03310352",
-      "FOODON_03303672",
-      "FOODON_00003842"
+      "FOODON_03303015",
+      "FOODON_00003863"
     ]
   },
   "shredded lettuce": {
@@ -7008,16 +7990,16 @@
       "FOODON_03412476",
       "FOODON_00003510",
       "FOODON_00003423",
-      "FOODON_03411390",
-      "FOODON_00003513",
       "FOODON_03307846",
-      "FOODON_00003508",
-      "FOODON_00003509",
       "FOODON_03315780",
       "FOODON_03308610",
-      "FOODON_00004693",
-      "FOODON_00001998",
-      "FOODON_03000018"
+      "FOODON_03411390",
+      "FOODON_03315071",
+      "FOODON_00003513",
+      "FOODON_03303943",
+      "FOODON_00003508",
+      "FOODON_03303015",
+      "FOODON_00003509"
     ]
   },
   "shredded mozzarella": {
@@ -7025,7 +8007,7 @@
       "chosen_id": "FOODON_03303578",
       "confidence": "high",
       "ingredient": "shredded mozzarella",
-      "reason": "FOODON_03303578 represents the base food product 'mozzarella cheese', ignoring the physical form 'shredded'."
+      "reason": "Chosen mozzarella cheese as the general food product class, ignoring the shredded preparation form per Rule 2."
     },
     "shortlist": [
       "FOODON_00004553",
@@ -7033,16 +8015,16 @@
       "FOODON_03303578",
       "FOODON_03315780",
       "FOODON_03311280",
-      "FOODON_03308610",
       "FOODON_03309493",
-      "FOODON_03315071",
       "FOODON_03542735",
       "FOODON_03303877",
-      "FOODON_03303943",
+      "FOODON_03308610",
       "FOODON_03316862",
+      "FOODON_03315071",
       "FOODON_03303579",
-      "FOODON_03303015",
-      "FOODON_03301788"
+      "FOODON_03303943",
+      "FOODON_03301788",
+      "FOODON_03303015"
     ]
   },
   "shredded red cabbage": {
@@ -7050,7 +8032,7 @@
       "chosen_id": "FOODON_00002922",
       "confidence": "high",
       "ingredient": "shredded red cabbage",
-      "reason": "red cabbage head is the general food product class representing red cabbage."
+      "reason": "Shredded red cabbage is red cabbage head that has been cut into shreds."
     },
     "shortlist": [
       "FOODON_00002922",
@@ -7058,16 +8040,16 @@
       "FOODON_03304685",
       "FOODON_03401467",
       "FOODON_03540476",
-      "FOODON_00005738",
       "FOODON_00004553",
+      "FOODON_03307846",
+      "FOODON_03315780",
+      "FOODON_03311280",
+      "FOODON_03308610",
+      "FOODON_03315071",
+      "FOODON_00005738",
       "FOODON_00001016",
-      "FOODON_03413232",
-      "FOODON_03412179",
-      "FOODON_03414371",
-      "FOODON_03412460",
-      "FOODON_03411442",
-      "FOODON_00003755",
-      "FOODON_03530284"
+      "FOODON_03303943",
+      "FOODON_03413232"
     ]
   },
   "shrimp": {
@@ -7118,6 +8100,106 @@
       "FOODON_02000161",
       "FOODON_02000468",
       "FOODON_02000169"
+    ]
+  },
+  "smoked gouda cheese": {
+    "response": {
+      "chosen_id": "FOODON_03311407",
+      "confidence": "high",
+      "ingredient": "smoked gouda cheese",
+      "reason": "FOODON_03311407 directly matches smoked gouda cheese."
+    },
+    "shortlist": [
+      "FOODON_03311407",
+      "FOODON_03542851",
+      "FOODON_03303514",
+      "FOODON_03303860",
+      "FOODON_00001029",
+      "FOODON_03303688",
+      "FOODON_03303654",
+      "FOODON_03303580",
+      "FOODON_03542825",
+      "FOODON_03542818",
+      "FOODON_03309581",
+      "FOODON_03542792",
+      "FOODON_03310311",
+      "FOODON_00003858",
+      "FOODON_03316652"
+    ]
+  },
+  "smoked paprika": {
+    "response": {
+      "chosen_id": "NONE",
+      "confidence": "high",
+      "ingredient": "smoked paprika",
+      "reason": "None of the candidate classes specifically represent smoked paprika."
+    },
+    "shortlist": [
+      "FOODON_03309581",
+      "FOODON_03310311",
+      "FOODON_03316652",
+      "FOODON_00001225",
+      "FOODON_03311164",
+      "FOODON_03316348",
+      "FOODON_03301223",
+      "FOODON_03306674",
+      "FOODON_03306758",
+      "FOODON_03541406",
+      "FOODON_03308066",
+      "FOODON_03544338",
+      "FOODON_03302180",
+      "FOODON_03306933",
+      "FOODON_03315367"
+    ]
+  },
+  "smoked seitan": {
+    "response": {
+      "chosen_id": "FOODON_03310809",
+      "confidence": "medium",
+      "ingredient": "smoked seitan",
+      "reason": "Seitan is made from wheat gluten, which represents the core base food candidate."
+    },
+    "shortlist": [
+      "FOODON_03310809",
+      "FOODON_03544168",
+      "FOODON_03420177",
+      "FOODON_03309581",
+      "FOODON_03310311",
+      "FOODON_03316652",
+      "FOODON_00001141",
+      "FOODON_00001225",
+      "FOODON_03302804",
+      "FOODON_03310808",
+      "FOODON_03311164",
+      "FOODON_03304608",
+      "FOODON_03302452",
+      "FOODON_03308066",
+      "FOODON_03301595"
+    ]
+  },
+  "smoked tofu": {
+    "response": {
+      "chosen_id": "FOODON_00004697",
+      "confidence": "medium",
+      "ingredient": "smoked tofu",
+      "reason": "FOODON_00004697 represents tofu as a general food product, which encompasses smoked tofu when a specific smoked tofu class is unavailable."
+    },
+    "shortlist": [
+      "FOODON_00004697",
+      "FOODON_03309581",
+      "FOODON_03310311",
+      "FOODON_03309664",
+      "FOODON_03316652",
+      "FOODON_00005540",
+      "FOODON_00001225",
+      "FOODON_00005539",
+      "FOODON_03311164",
+      "FOODON_00005438",
+      "FOODON_03308066",
+      "FOODON_00005541",
+      "FOODON_03302180",
+      "FOODON_03301839",
+      "FOODON_03315367"
     ]
   },
   "soda": {
@@ -7175,7 +8257,7 @@
       "chosen_id": "FOODON_00001235",
       "confidence": "high",
       "ingredient": "soy sauce",
-      "reason": "FOODON_00001235 represents the general food product class for soy sauce."
+      "reason": "FOODON_00001235 is the general food product class representing soy sauce."
     },
     "shortlist": [
       "FOODON_00001235",
@@ -7184,15 +8266,15 @@
       "FOODON_03544111",
       "FOODON_03301115",
       "FOODON_03311464",
-      "FOODON_03311146",
-      "FOODON_03304132",
-      "FOODON_03304006",
       "FOODON_00003200",
+      "FOODON_03311146",
+      "FOODON_03310808",
+      "FOODON_03304132",
+      "FOODON_00003193",
+      "FOODON_03304006",
+      "FOODON_03310368",
       "FOODON_03310799",
-      "FOODON_03317197",
-      "FOODON_03311870",
-      "FOODON_00004312",
-      "FOODON_03305007"
+      "FOODON_00003854"
     ]
   },
   "spaghetti sauce": {
@@ -7200,7 +8282,7 @@
       "chosen_id": "FOODON_03303886",
       "confidence": "high",
       "ingredient": "spaghetti sauce",
-      "reason": "FOODON_03303886 is an exact string match for spaghetti sauce."
+      "reason": "FOODON_03303886 is an exact label match for 'spaghetti sauce'."
     },
     "shortlist": [
       "FOODON_03303886",
@@ -7214,10 +8296,10 @@
       "FOODON_03304267",
       "FOODON_03307609",
       "FOODON_03303437",
+      "FOODON_03316826",
       "FOODON_03311146",
-      "FOODON_03304132",
-      "FOODON_03304006",
-      "FOODON_03310799"
+      "FOODON_03316808",
+      "FOODON_03304132"
     ]
   },
   "spanish olive oil": {
@@ -7225,7 +8307,7 @@
       "chosen_id": "FOODON_03301826",
       "confidence": "high",
       "ingredient": "spanish olive oil",
-      "reason": "Spanish olive oil is a geographical variety of olive oil, which maps best to the general olive oil class."
+      "reason": "Spanish olive oil is a variety of olive oil based on origin, so it matches the general olive oil class."
     },
     "shortlist": [
       "FOODON_03301826",
@@ -7233,16 +8315,16 @@
       "FOODON_03306636",
       "FOODON_03304729",
       "FOODON_03306633",
-      "FOODON_03306635",
-      "FOODON_03316684",
       "FOODON_03307139",
+      "FOODON_03307135",
+      "FOODON_03304475",
+      "FOODON_03307144",
+      "FOODON_03306635",
+      "FOODON_03308501",
+      "FOODON_03316684",
+      "FOODON_03307213",
       "FOODON_03480038",
-      "FOODON_03302307",
-      "FOODON_03310383",
-      "FOODON_00002808",
-      "FOODON_03311456",
-      "FOODON_03543094",
-      "FOODON_03310652"
+      "FOODON_00003700"
     ]
   },
   "spinach": {
@@ -7275,7 +8357,7 @@
       "chosen_id": "FOODON_00003411",
       "confidence": "high",
       "ingredient": "stalks celery",
-      "reason": "FOODON_00003411 represents the generic celery stalk which matches the ingredient."
+      "reason": "celery stalk directly matches the ingredient without imposing additional processing or state conditions."
     },
     "shortlist": [
       "FOODON_00003411",
@@ -7283,16 +8365,16 @@
       "FOODON_03301727",
       "FOODON_03311578",
       "FOODON_00004132",
-      "FOODON_00001704",
-      "FOODON_00003635",
-      "FOODON_03304738",
       "FOODON_00005778",
-      "FOODON_00003636",
-      "FOODON_00003589",
-      "FOODON_03411282",
+      "FOODON_00001704",
       "FOODON_03000049",
-      "FOODON_03309895",
-      "FOODON_03315875"
+      "FOODON_00003635",
+      "FOODON_00003432",
+      "FOODON_03304738",
+      "FOODON_03000047",
+      "FOODON_00003636",
+      "FOODON_00004115",
+      "FOODON_00003589"
     ]
   },
   "steak sauce": {
@@ -7300,7 +8382,7 @@
       "chosen_id": "FOODON_03544109",
       "confidence": "high",
       "ingredient": "steak sauce",
-      "reason": "FOODON_03544109 explicitly covers barbecue or steak sauces."
+      "reason": "FOODON_03544109 directly covers steak sauces in its label."
     },
     "shortlist": [
       "FOODON_03544109",
@@ -7309,15 +8391,15 @@
       "FOODON_00005593",
       "FOODON_03304006",
       "FOODON_00003029",
-      "FOODON_03310799",
-      "FOODON_03317197",
       "FOODON_00002986",
       "FOODON_02021243",
-      "FOODON_03311870",
-      "FOODON_00004312",
-      "FOODON_03305007",
+      "FOODON_03310799",
       "FOODON_02021757",
-      "FOODON_03302032"
+      "FOODON_03317197",
+      "FOODON_00002987",
+      "FOODON_03311870",
+      "FOODON_02021381",
+      "FOODON_00004312"
     ]
   },
   "steamed rice": {
@@ -7325,7 +8407,7 @@
       "chosen_id": "FOODON_03304585",
       "confidence": "high",
       "ingredient": "steamed rice",
-      "reason": "FOODON_03304585 represents rice (steamed), which directly matches the ingredient."
+      "reason": "FOODON_03304585 ('rice (steamed)') directly matches the specified ingredient 'steamed rice'."
     },
     "shortlist": [
       "FOODON_03304585",
@@ -7333,16 +8415,16 @@
       "FOODON_03000587",
       "FOODON_00002657",
       "FOODON_00001185",
+      "FOODON_03308047",
       "FOODON_03310571",
+      "FOODON_03307615",
       "FOODON_03309987",
+      "FOODON_03311814",
       "FOODON_03310386",
+      "FOODON_03310885",
       "FOODON_03306185",
-      "FOODON_03309985",
-      "FOODON_00004330",
-      "FOODON_00005796",
-      "FOODON_03310371",
-      "FOODON_03601051",
-      "FOODON_03307312"
+      "FOODON_03310902",
+      "FOODON_03309985"
     ]
   },
   "stew meat": {
@@ -7350,7 +8432,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "stew meat",
-      "reason": "None of the candidates represent generic stew meat; they are either specific animal stew meats (like beef or elk) or prepared stew dishes."
+      "reason": "No candidate represents generic stew meat without specifying a particular animal or referring to a prepared stew dish."
     },
     "shortlist": [
       "FOODON_00004696",
@@ -7366,8 +8448,8 @@
       "FOODON_03317597",
       "FOODON_00003140",
       "FOODON_03310671",
-      "FOODON_00005738",
-      "FOODON_03304779"
+      "FOODON_03304779",
+      "FOODON_00005738"
     ]
   },
   "sticks": {
@@ -7400,7 +8482,7 @@
       "chosen_id": "FOODON_03301124",
       "confidence": "high",
       "ingredient": "strawberry jam",
-      "reason": "FOODON_03301124 is an exact match for strawberry jam."
+      "reason": "FOODON_03301124 is the exact match for strawberry jam."
     },
     "shortlist": [
       "FOODON_03301124",
@@ -7408,16 +8490,16 @@
       "FOODON_03305864",
       "FOODON_00002283",
       "FOODON_03541806",
-      "FOODON_03309973",
       "FOODON_00003443",
-      "FOODON_00001227",
       "FOODON_00002282",
+      "FOODON_03309973",
+      "FOODON_03307643",
+      "FOODON_00001227",
+      "FOODON_03412761",
       "FOODON_03305786",
+      "FOODON_03302416",
       "FOODON_03301295",
-      "FOODON_03305862",
-      "FOODON_03306384",
-      "FOODON_03301108",
-      "FOODON_03302176"
+      "FOODON_03301722"
     ]
   },
   "strawberry jell-o": {
@@ -7450,7 +8532,7 @@
       "chosen_id": "FOODON_03310702",
       "confidence": "high",
       "ingredient": "stuffing mix",
-      "reason": "Bread stuffing mix is the exact match for stuffing mix commonly used in recipes."
+      "reason": "bread stuffing mix is the direct food product class matching stuffing mix."
     },
     "shortlist": [
       "FOODON_03310702",
@@ -7458,16 +8540,16 @@
       "FOODON_03304621",
       "FOODON_03530090",
       "FOODON_03305786",
+      "FOODON_03307204",
+      "FOODON_03302368",
+      "FOODON_03540173",
+      "FOODON_03302493",
       "FOODON_03317068",
       "FOODON_03315571",
       "FOODON_03303776",
       "FOODON_03305222",
       "FOODON_03302837",
-      "FOODON_03304170",
-      "FOODON_00003054",
-      "FOODON_03311630",
-      "FOODON_03315887",
-      "FOODON_03303128"
+      "FOODON_03304170"
     ]
   },
   "sugar": {
@@ -7495,12 +8577,37 @@
       "FOODON_03301065"
     ]
   },
+  "sun-dried tomatoes": {
+    "response": {
+      "chosen_id": "FOODON_03301453",
+      "confidence": "medium",
+      "ingredient": "sun-dried tomatoes",
+      "reason": "Sun-dried tomatoes are a dried preparation of tomato, so the generic tomato class is selected."
+    },
+    "shortlist": [
+      "FOODON_03544384",
+      "FOODON_03301453",
+      "FOODON_00001164",
+      "FOODON_00004950",
+      "FOODON_00003570",
+      "FOODON_00003756",
+      "FOODON_03305005",
+      "FOODON_03304909",
+      "FOODON_00003580",
+      "FOODON_00003765",
+      "FOODON_03309927",
+      "FOODON_03311479",
+      "FOODON_03301454",
+      "FOODON_03301455",
+      "FOODON_03411276"
+    ]
+  },
   "sweet italian sausage": {
     "response": {
       "chosen_id": "FOODON_03317294",
-      "confidence": "high",
+      "confidence": "medium",
       "ingredient": "sweet italian sausage",
-      "reason": "Italian sausage is the closest general food category matching sweet italian sausage."
+      "reason": "'italian sausage' is the closest matching general food product class for sweet Italian sausage."
     },
     "shortlist": [
       "FOODON_03317294",
@@ -7511,12 +8618,12 @@
       "FOODON_00004842",
       "FOODON_00004840",
       "FOODON_03316428",
-      "FOODON_03315904",
-      "FOODON_03317646",
-      "FOODON_00001007",
       "FOODON_00003561",
+      "FOODON_03315904",
       "FOODON_03316299",
+      "FOODON_03317646",
       "FOODON_03311405",
+      "FOODON_00001007",
       "FOODON_00005580"
     ]
   },
@@ -7525,7 +8632,7 @@
       "chosen_id": "FOODON_03306940",
       "confidence": "high",
       "ingredient": "sweet pickles",
-      "reason": "FOODON_03306940 is the exact match for sweet pickle."
+      "reason": "FOODON_03306940 is an exact match for sweet pickles."
     },
     "shortlist": [
       "FOODON_03306940",
@@ -7533,16 +8640,41 @@
       "FOODON_03316428",
       "FOODON_00003561",
       "FOODON_03316299",
-      "FOODON_03311405",
-      "FOODON_00005580",
-      "FOODON_00004047",
       "FOODON_03306757",
       "FOODON_03305991",
       "FOODON_03315477",
-      "FOODON_03316605",
+      "FOODON_03311405",
       "FOODON_03315474",
-      "FOODON_03317016",
-      "FOODON_00003714"
+      "FOODON_00005580",
+      "FOODON_03310480",
+      "FOODON_00004047",
+      "FOODON_03304684",
+      "FOODON_03316605"
+    ]
+  },
+  "sweet soy sauce": {
+    "response": {
+      "chosen_id": "FOODON_00001235",
+      "confidence": "medium",
+      "ingredient": "sweet soy sauce",
+      "reason": "Soy sauce food product is the general food class for soy sauce, which encompasses sweet soy sauce varieties."
+    },
+    "shortlist": [
+      "FOODON_03315016",
+      "FOODON_00001235",
+      "FOODON_03315495",
+      "FOODON_03311463",
+      "FOODON_03544111",
+      "FOODON_00002299",
+      "FOODON_03544151",
+      "FOODON_03304041",
+      "FOODON_03400287",
+      "FOODON_03301115",
+      "FOODON_03544116",
+      "FOODON_03311464",
+      "FOODON_03304144",
+      "FOODON_00003200",
+      "FOODON_03316428"
     ]
   },
   "swiss cheese": {
@@ -7550,7 +8682,7 @@
       "chosen_id": "FOODON_03303659",
       "confidence": "high",
       "ingredient": "swiss cheese",
-      "reason": "FOODON_03303659 is an exact label match for swiss cheese."
+      "reason": "FOODON_03303659 is the exact match for swiss cheese."
     },
     "shortlist": [
       "FOODON_03303659",
@@ -7560,14 +8692,14 @@
       "FOODON_03302991",
       "FOODON_03316874",
       "FOODON_03303000",
+      "FOODON_03304754",
       "FOODON_03000287",
+      "FOODON_00003631",
       "FOODON_00001013",
+      "FOODON_03415029",
       "FOODON_03302985",
-      "FOODON_03311032",
-      "FOODON_03306768",
-      "FOODON_03316879",
-      "FOODON_00003863",
-      "FOODON_03000652"
+      "FOODON_00003632",
+      "FOODON_03311032"
     ]
   },
   "tabasco sauce": {
@@ -7575,7 +8707,7 @@
       "chosen_id": "FOODON_03544120",
       "confidence": "high",
       "ingredient": "tabasco sauce",
-      "reason": "The candidate is an exact match for tabasco sauce."
+      "reason": "Exact match for tabasco sauce."
     },
     "shortlist": [
       "FOODON_03544120",
@@ -7583,6 +8715,8 @@
       "FOODON_03304132",
       "FOODON_03304006",
       "FOODON_03310799",
+      "FOODON_03412636",
+      "FOODON_03540655",
       "FOODON_03317197",
       "FOODON_03311870",
       "FOODON_00004312",
@@ -7590,9 +8724,7 @@
       "FOODON_03302032",
       "FOODON_03307297",
       "FOODON_03304583",
-      "FOODON_03304046",
-      "FOODON_03304038",
-      "FOODON_00005513"
+      "FOODON_03304046"
     ]
   },
   "taco mix": {
@@ -7600,7 +8732,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "taco mix",
-      "reason": "None of the candidates specifically represent taco mix or taco seasoning mix."
+      "reason": "None of the candidate classes represent taco mix or taco seasoning mix specifically."
     },
     "shortlist": [
       "FOODON_03307744",
@@ -7608,6 +8740,8 @@
       "FOODON_03304621",
       "FOODON_03530090",
       "FOODON_03305786",
+      "FOODON_03302032",
+      "FOODON_03310227",
       "FOODON_03317068",
       "FOODON_03315571",
       "FOODON_03303776",
@@ -7615,9 +8749,7 @@
       "FOODON_03302837",
       "FOODON_03304170",
       "FOODON_00003054",
-      "FOODON_03311630",
-      "FOODON_03315887",
-      "FOODON_03303128"
+      "FOODON_03311630"
     ]
   },
   "tapioca": {
@@ -7650,6 +8782,20 @@
       "FOODON_03311863"
     ]
   },
+  "tempeh": {
+    "response": {
+      "chosen_id": "FOODON_03304999",
+      "confidence": "high",
+      "ingredient": "tempeh",
+      "reason": "FOODON_03304999 is the direct exact match for tempeh."
+    },
+    "shortlist": [
+      "FOODON_03304999",
+      "FOODON_00001050",
+      "FOODON_03307802",
+      "FOODON_03543829"
+    ]
+  },
   "tenderizer": {
     "response": {
       "chosen_id": "FOODON_03301313",
@@ -7663,12 +8809,37 @@
       "FOODON_03304744"
     ]
   },
+  "textured vegetable protein": {
+    "response": {
+      "chosen_id": "FOODON_03311469",
+      "confidence": "high",
+      "ingredient": "textured vegetable protein",
+      "reason": "FOODON_03311469 represents vegetable protein (textured), which is an exact match for textured vegetable protein."
+    },
+    "shortlist": [
+      "FOODON_03311469",
+      "FOODON_03302996",
+      "FOODON_03316074",
+      "FOODON_03317475",
+      "FOODON_03316242",
+      "FOODON_03543827",
+      "FOODON_03543828",
+      "FOODON_03304119",
+      "FOODON_00002658",
+      "FOODON_03315720",
+      "FOODON_03540160",
+      "FOODON_03301435",
+      "FOODON_03540161",
+      "FOODON_03316106",
+      "FOODON_03540159"
+    ]
+  },
   "thin sliced potatoes": {
     "response": {
-      "chosen_id": "FOODON_03307631",
+      "chosen_id": "FOODON_03315354",
       "confidence": "high",
       "ingredient": "thin sliced potatoes",
-      "reason": "FOODON_03307631 matches raw sliced potatoes, which accurately represents the ingredient."
+      "reason": "FOODON_03315354 represents the general food class for potato, which is preferred over specific preparations like raw or sliced."
     },
     "shortlist": [
       "FOODON_03307631",
@@ -7676,16 +8847,16 @@
       "FOODON_03305758",
       "FOODON_03317507",
       "FOODON_03430145",
+      "FOODON_03400243",
+      "FOODON_03414828",
       "FOODON_03311712",
+      "FOODON_03301472",
       "FOODON_03315354",
+      "FOODON_03303359",
       "FOODON_03317077",
+      "FOODON_03304415",
       "FOODON_00001148",
-      "FOODON_03303394",
-      "FOODON_00003769",
-      "FOODON_03414704",
-      "FOODON_03301833",
-      "FOODON_03309707",
-      "FOODON_03302312"
+      "FOODON_03303751"
     ]
   },
   "thin slices ginger": {
@@ -7693,7 +8864,7 @@
       "chosen_id": "FOODON_00001901",
       "confidence": "high",
       "ingredient": "thin slices ginger",
-      "reason": "FOODON_00001901 is the general food product class for ginger."
+      "reason": "Ginger food product is the general food class for ginger ingredients."
     },
     "shortlist": [
       "FOODON_00001901",
@@ -7701,16 +8872,16 @@
       "FOODON_03000173",
       "FOODON_00003717",
       "FOODON_03307303",
-      "FOODON_03411265",
-      "FOODON_03306547",
-      "FOODON_03316170",
-      "FOODON_03305306",
-      "FOODON_03303212",
-      "FOODON_03310490",
-      "FOODON_03306373",
-      "FOODON_03316386",
-      "FOODON_03414689",
-      "FOODON_03309840"
+      "FOODON_03400243",
+      "FOODON_03311122",
+      "FOODON_03414828",
+      "FOODON_02000317",
+      "FOODON_03305758",
+      "FOODON_02000318",
+      "FOODON_03301472",
+      "FOODON_03305077",
+      "FOODON_03303359",
+      "FOODON_02000319"
     ]
   },
   "thyme": {
@@ -7793,7 +8964,7 @@
       "chosen_id": "FOODON_03301455",
       "confidence": "high",
       "ingredient": "tomato paste",
-      "reason": "FOODON_03301455 is the exact match for tomato paste as a general food product."
+      "reason": "FOODON_03301455 is the exact match for tomato paste."
     },
     "shortlist": [
       "FOODON_03301455",
@@ -7802,15 +8973,15 @@
       "FOODON_03311462",
       "FOODON_03000671",
       "FOODON_03301453",
-      "FOODON_00003887",
       "FOODON_00001164",
-      "FOODON_03301250",
-      "FOODON_03315362",
-      "FOODON_03308596",
-      "FOODON_03315476",
+      "FOODON_00003887",
       "FOODON_00004950",
-      "FOODON_03315435",
-      "FOODON_03302920"
+      "FOODON_03301250",
+      "FOODON_00003570",
+      "FOODON_03315362",
+      "FOODON_00003756",
+      "FOODON_03308596",
+      "FOODON_03305005"
     ]
   },
   "tomato sauce": {
@@ -7843,7 +9014,7 @@
       "chosen_id": "FOODON_00002317",
       "confidence": "high",
       "ingredient": "tomato soup",
-      "reason": "FOODON_00002317 is the general food product class for tomato soup."
+      "reason": "FOODON_00002317 is the general food product class matching tomato soup."
     },
     "shortlist": [
       "FOODON_03304909",
@@ -7856,11 +9027,11 @@
       "FOODON_00002257",
       "FOODON_00001164",
       "FOODON_00003162",
+      "FOODON_00004950",
       "FOODON_00002970",
+      "FOODON_00003570",
       "FOODON_03304927",
-      "FOODON_03315571",
-      "FOODON_03311576",
-      "FOODON_03304929"
+      "FOODON_00003756"
     ]
   },
   "tomatoes": {
@@ -7893,7 +9064,7 @@
       "chosen_id": "FOODON_00003302",
       "confidence": "high",
       "ingredient": "trimmed beef tenderloin",
-      "reason": "'beef tenderloin' is the general food product class that matches trimmed beef tenderloin."
+      "reason": "FOODON_00003302 represents the general food product beef tenderloin."
     },
     "shortlist": [
       "FOODON_00003302",
@@ -7901,16 +9072,16 @@
       "FOODON_02000141",
       "FOODON_02000143",
       "FOODON_02000139",
+      "FOODON_03530040",
+      "FOODON_03530106",
+      "FOODON_03530104",
+      "FOODON_03530105",
+      "FOODON_03530252",
       "FOODON_02000135",
       "FOODON_02000142",
       "FOODON_02000144",
       "FOODON_02000140",
-      "FOODON_02000136",
-      "FOODON_02000137",
-      "FOODON_02000138",
-      "FOODON_03530217",
-      "FOODON_03302092",
-      "FOODON_03316626"
+      "FOODON_02000136"
     ]
   },
   "tuna fish": {
@@ -7918,7 +9089,7 @@
       "chosen_id": "FOODON_00002320",
       "confidence": "high",
       "ingredient": "tuna fish",
-      "reason": "Tuna food product directly represents tuna used as a food ingredient."
+      "reason": "FOODON_00002320 represents the general tuna food product class corresponding to the ingredient."
     },
     "shortlist": [
       "FOODON_03411269",
@@ -7926,16 +9097,16 @@
       "FOODON_00003594",
       "FOODON_00001248",
       "FOODON_00002320",
+      "FOODON_03308731",
+      "FOODON_03601059",
       "FOODON_00004319",
+      "FOODON_03305444",
       "FOODON_03306123",
+      "FOODON_03308735",
       "FOODON_03414077",
+      "FOODON_00002987",
       "FOODON_03411365",
-      "FOODON_03317647",
-      "FOODON_00002678",
-      "FOODON_03301620",
-      "FOODON_03305254",
-      "FOODON_03308045",
-      "FOODON_00001856"
+      "FOODON_03411069"
     ]
   },
   "turkey": {
@@ -7968,7 +9139,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "turkey gravy",
-      "reason": "None of the candidate classes specifically represent turkey gravy."
+      "reason": "None of the candidates represent turkey gravy specifically, though general gravy and other specific gravy types are listed."
     },
     "shortlist": [
       "FOODON_03310820",
@@ -7976,16 +9147,16 @@
       "FOODON_02020403",
       "FOODON_00001286",
       "FOODON_03310598",
-      "FOODON_02020406",
-      "FOODON_02020434",
-      "FOODON_03310971",
-      "FOODON_00003327",
-      "FOODON_03307578",
       "FOODON_03305313",
-      "FOODON_02020419",
-      "FOODON_02020481",
-      "FOODON_02020479",
-      "FOODON_02020480"
+      "FOODON_02020406",
+      "FOODON_03302442",
+      "FOODON_02020434",
+      "FOODON_03316464",
+      "FOODON_03310971",
+      "FOODON_03303038",
+      "FOODON_00003327",
+      "FOODON_03305312",
+      "FOODON_03307578"
     ]
   },
   "turkey stuffing": {
@@ -7993,7 +9164,7 @@
       "chosen_id": "FOODON_03307204",
       "confidence": "high",
       "ingredient": "turkey stuffing",
-      "reason": "FOODON_03307204 specifically represents stuffing for turkey, which matches turkey stuffing."
+      "reason": "Turkey stuffing refers to stuffing intended for or prepared with turkey, which matches stuffing for turkey."
     },
     "shortlist": [
       "FOODON_03307204",
@@ -8001,16 +9172,16 @@
       "FOODON_02020403",
       "FOODON_00001286",
       "FOODON_02020406",
+      "FOODON_03310702",
+      "FOODON_03302368",
+      "FOODON_03540173",
+      "FOODON_03302493",
       "FOODON_02020434",
       "FOODON_03310971",
       "FOODON_00003327",
       "FOODON_03307578",
       "FOODON_02020419",
-      "FOODON_02020481",
-      "FOODON_02020479",
-      "FOODON_02020480",
-      "FOODON_02020478",
-      "FOODON_00002979"
+      "FOODON_02020481"
     ]
   },
   "unflavored gelatin": {
@@ -8018,7 +9189,7 @@
       "chosen_id": "FOODON_03304765",
       "confidence": "high",
       "ingredient": "unflavored gelatin",
-      "reason": "FOODON_03304765 is an exact match for unflavored gelatin."
+      "reason": "FOODON_03304765 directly matches the ingredient name unflavored gelatin."
     },
     "shortlist": [
       "FOODON_03304765",
@@ -8026,6 +9197,8 @@
       "FOODON_03307885",
       "FOODON_03315647",
       "FOODON_03305342",
+      "FOODON_03317412",
+      "FOODON_03306983",
       "FOODON_03305375",
       "FOODON_03305344",
       "FOODON_03305347",
@@ -8033,9 +9206,7 @@
       "FOODON_00001900",
       "FOODON_03302999",
       "FOODON_03480035",
-      "FOODON_03316408",
-      "FOODON_03315323",
-      "FOODON_03305373"
+      "FOODON_03316408"
     ]
   },
   "vanilla": {
@@ -8068,7 +9239,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "vanilla flavoring",
-      "reason": "No candidate specifically represents vanilla flavoring."
+      "reason": "No candidate specifically matches vanilla flavoring."
     },
     "shortlist": [
       "FOODON_00003738",
@@ -8076,16 +9247,16 @@
       "FOODON_03411355",
       "FOODON_03307273",
       "FOODON_03307348",
-      "FOODON_03316761",
       "FOODON_03301131",
       "FOODON_00002374",
       "FOODON_03302532",
       "FOODON_03306145",
       "FOODON_03315094",
+      "FOODON_03316761",
       "FOODON_03317664",
+      "FOODON_00002328",
       "FOODON_03306236",
-      "FOODON_03306144",
-      "FOODON_03307111"
+      "FOODON_03305800"
     ]
   },
   "veal shanks": {
@@ -8093,7 +9264,7 @@
       "chosen_id": "FOODON_00005414",
       "confidence": "high",
       "ingredient": "veal shanks",
-      "reason": "FOODON_00005414 matches 'veal shank' directly as the general food product class."
+      "reason": "FOODON_00005414 is the exact match for veal shank in its general form."
     },
     "shortlist": [
       "FOODON_00005414",
@@ -8101,16 +9272,66 @@
       "FOODON_00003083",
       "FOODON_03530293",
       "FOODON_02021288",
+      "FOODON_02000197",
       "FOODON_00003910",
+      "FOODON_03530025",
       "FOODON_02021294",
+      "FOODON_03414179",
       "FOODON_02000346",
+      "FOODON_00005405",
       "FOODON_02000354",
-      "FOODON_02021290",
-      "FOODON_02021386",
-      "FOODON_02000352",
-      "FOODON_02021302",
-      "FOODON_03309968",
-      "FOODON_02000197"
+      "FOODON_02000256",
+      "FOODON_02021290"
+    ]
+  },
+  "vegetable bouillon cube": {
+    "response": {
+      "chosen_id": "FOODON_03301435",
+      "confidence": "high",
+      "ingredient": "vegetable bouillon cube",
+      "reason": "FOODON_03301435 represents vegetable protein bouillon cube, which matches the ingredient."
+    },
+    "shortlist": [
+      "FOODON_03301435",
+      "FOODON_03301469",
+      "FOODON_03301432",
+      "FOODON_03301431",
+      "FOODON_03301434",
+      "FOODON_03302115",
+      "FOODON_03544076",
+      "FOODON_00003816",
+      "FOODON_00001261",
+      "FOODON_03316610",
+      "FOODON_03301433",
+      "FOODON_03305263",
+      "FOODON_00003572",
+      "FOODON_03544072",
+      "FOODON_00003650"
+    ]
+  },
+  "vegetable broth": {
+    "response": {
+      "chosen_id": "FOODON_03315835",
+      "confidence": "high",
+      "ingredient": "vegetable broth",
+      "reason": "Vegetable stock is synonymous with vegetable broth."
+    },
+    "shortlist": [
+      "FOODON_03315835",
+      "FOODON_03420170",
+      "FOODON_00001668",
+      "FOODON_00001695",
+      "FOODON_03544076",
+      "FOODON_00003816",
+      "FOODON_00001261",
+      "FOODON_03309462",
+      "FOODON_03316610",
+      "FOODON_03306822",
+      "FOODON_03305263",
+      "FOODON_03302091",
+      "FOODON_03306329",
+      "FOODON_00003572",
+      "FOODON_03307953"
     ]
   },
   "vegetable oil": {
@@ -8138,6 +9359,31 @@
       "FOODON_03306559"
     ]
   },
+  "vegetable shortening": {
+    "response": {
+      "chosen_id": "FOODON_03302604",
+      "confidence": "high",
+      "ingredient": "vegetable shortening",
+      "reason": "FOODON_03302604 is an exact match for vegetable shortening."
+    },
+    "shortlist": [
+      "FOODON_03302604",
+      "FOODON_03306216",
+      "FOODON_03302642",
+      "FOODON_00003816",
+      "FOODON_03301314",
+      "FOODON_00001261",
+      "FOODON_03311474",
+      "FOODON_03316610",
+      "FOODON_03304175",
+      "FOODON_03305263",
+      "FOODON_03304165",
+      "FOODON_00003572",
+      "FOODON_03304162",
+      "FOODON_00003650",
+      "FOODON_03315165"
+    ]
+  },
   "vegetables": {
     "response": {
       "chosen_id": "FOODON_00003816",
@@ -8161,6 +9407,31 @@
       "FOODON_03316892",
       "FOODON_03307695",
       "FOODON_03316513"
+    ]
+  },
+  "vegetarian oyster sauce": {
+    "response": {
+      "chosen_id": "FOODON_03307060",
+      "confidence": "medium",
+      "ingredient": "vegetarian oyster sauce",
+      "reason": "Vegetarian oyster sauce is an oyster-flavored sauce typically made from mushrooms rather than actual oysters."
+    },
+    "shortlist": [
+      "FOODON_03317654",
+      "FOODON_03307060",
+      "FOODON_03544112",
+      "FOODON_03311146",
+      "FOODON_03411224",
+      "FOODON_00003177",
+      "FOODON_00002133",
+      "FOODON_00003194",
+      "FOODON_00003936",
+      "FOODON_03306435",
+      "FOODON_00001292",
+      "FOODON_03304132",
+      "FOODON_03317304",
+      "FOODON_03414185",
+      "FOODON_03304006"
     ]
   },
   "velveeta cheese": {
@@ -8218,7 +9489,7 @@
       "chosen_id": "FOODON_03301705",
       "confidence": "medium",
       "ingredient": "vinegar from pickles",
-      "reason": "'Vinegar' is the closest matching food entity for vinegar derived from pickles."
+      "reason": "Vinegar from pickles is a type of vinegar, so it maps to the general vinegar class."
     },
     "shortlist": [
       "FOODON_03315497",
@@ -8227,15 +9498,15 @@
       "FOODON_03301705",
       "FOODON_00001073",
       "FOODON_03306757",
+      "FOODON_03315430",
       "FOODON_03305991",
+      "FOODON_03302999",
       "FOODON_03315477",
+      "FOODON_03310281",
       "FOODON_03315474",
       "FOODON_03301229",
-      "FOODON_03306940",
-      "FOODON_03301228",
-      "FOODON_03307916",
-      "FOODON_03307366",
-      "FOODON_03307365"
+      "FOODON_03309991",
+      "FOODON_03306940"
     ]
   },
   "walnuts": {
@@ -8293,7 +9564,7 @@
       "chosen_id": "FOODON_00002342",
       "confidence": "high",
       "ingredient": "water chestnuts",
-      "reason": "FOODON_00002342 represents the general food product class for water chestnuts."
+      "reason": "FOODON_00002342 is the general food product class for water chestnut, matching the ingredient best according to the rule."
     },
     "shortlist": [
       "FOODON_00002342",
@@ -8303,14 +9574,14 @@
       "FOODON_03307002",
       "FOODON_03401832",
       "FOODON_03540990",
-      "FOODON_00003563",
       "FOODON_00002340",
-      "FOODON_00001722",
+      "FOODON_00003563",
       "FOODON_03302269",
+      "FOODON_00001722",
       "FOODON_03307660",
+      "FOODON_03411544",
       "FOODON_03411135",
-      "FOODON_03307813",
-      "FOODON_03414621"
+      "FOODON_03310978"
     ]
   },
   "whipping cream": {
@@ -8318,7 +9589,7 @@
       "chosen_id": "NONE",
       "confidence": "high",
       "ingredient": "whipping cream",
-      "reason": "None of the candidate classes represent generic whipping cream without specific modifications such as light or sterilized."
+      "reason": "No candidate specifically represents generic whipping cream without added modifiers such as 'light' or '(sterilized)'."
     },
     "shortlist": [
       "FOODON_03301796",
@@ -8326,6 +9597,8 @@
       "FOODON_03302840",
       "FOODON_03420154",
       "FOODON_00001216",
+      "FOODON_03460358",
+      "FOODON_03304736",
       "FOODON_03306778",
       "FOODON_00004500",
       "FOODON_00003200",
@@ -8333,9 +9606,7 @@
       "FOODON_03311177",
       "FOODON_00002846",
       "FOODON_03305129",
-      "FOODON_03305258",
-      "FOODON_03302515",
-      "FOODON_03315098"
+      "FOODON_03305258"
     ]
   },
   "white": {
@@ -8376,16 +9647,41 @@
       "FOODON_03310833",
       "FOODON_03309775",
       "FOODON_03305430",
-      "FOODON_03411577",
-      "FOODON_03411597",
-      "FOODON_00003783",
       "FOODON_03315149",
+      "FOODON_03411577",
       "FOODON_03543008",
-      "FOODON_00005529",
-      "FOODON_03303201",
+      "FOODON_03411597",
       "FOODON_00001841",
-      "FOODON_03302344",
-      "FOODON_03303225"
+      "FOODON_00003783",
+      "FOODON_03303225",
+      "FOODON_00005529",
+      "FOODON_03301847",
+      "FOODON_03303201"
+    ]
+  },
+  "white miso paste": {
+    "response": {
+      "chosen_id": "FOODON_00003208",
+      "confidence": "high",
+      "ingredient": "white miso paste",
+      "reason": "Miso is the general food class for miso paste, including white miso paste."
+    },
+    "shortlist": [
+      "FOODON_00003208",
+      "FOODON_03000671",
+      "FOODON_00003887",
+      "FOODON_00001070",
+      "FOODON_03301250",
+      "FOODON_03411764",
+      "FOODON_03301232",
+      "FOODON_03411840",
+      "FOODON_03301972",
+      "FOODON_00003787",
+      "FOODON_03315474",
+      "FOODON_03315362",
+      "FOODON_03303181",
+      "FOODON_03301973",
+      "FOODON_03308596"
     ]
   },
   "white wine": {
@@ -8401,16 +9697,16 @@
       "FOODON_03543350",
       "FOODON_03303206",
       "FOODON_03310272",
+      "FOODON_03411764",
+      "FOODON_03301232",
+      "FOODON_03411840",
       "FOODON_00003188",
+      "FOODON_00003787",
       "FOODON_03307311",
+      "FOODON_03303181",
       "FOODON_03310731",
-      "FOODON_03311271",
-      "FOODON_03307312",
-      "FOODON_03310734",
-      "FOODON_00002609",
-      "FOODON_03310751",
-      "FOODON_00002612",
-      "FOODON_03301134"
+      "FOODON_03530283",
+      "FOODON_03311271"
     ]
   },
   "white wine vinegar": {
@@ -8418,7 +9714,7 @@
       "chosen_id": "FOODON_03301228",
       "confidence": "medium",
       "ingredient": "white wine vinegar",
-      "reason": "Wine vinegar is the closest available class covering white wine vinegar as no specific term for white wine vinegar is in the candidates."
+      "reason": "Wine vinegar is the closest available broad category for white wine vinegar."
     },
     "shortlist": [
       "FOODON_03310273",
@@ -8426,16 +9722,16 @@
       "FOODON_00004052",
       "FOODON_03307370",
       "FOODON_03307926",
-      "FOODON_03307372",
-      "FOODON_03309579",
       "FOODON_03543350",
+      "FOODON_03411764",
+      "FOODON_03307372",
+      "FOODON_03301232",
+      "FOODON_03309579",
+      "FOODON_03411840",
       "FOODON_03544088",
+      "FOODON_00003787",
       "FOODON_03401198",
-      "FOODON_03401201",
-      "FOODON_03301705",
-      "FOODON_00001073",
-      "FOODON_03303206",
-      "FOODON_03310272"
+      "FOODON_03303181"
     ]
   },
   "whole kernel corn": {
@@ -8493,7 +9789,7 @@
       "chosen_id": "FOODON_03301228",
       "confidence": "high",
       "ingredient": "wine vinegar",
-      "reason": "FOODON_03301228 is an exact label match for wine vinegar."
+      "reason": "FOODON_03301228 is an exact match for wine vinegar."
     },
     "shortlist": [
       "FOODON_03301228",
@@ -8504,13 +9800,13 @@
       "FOODON_03544088",
       "FOODON_03401198",
       "FOODON_03401201",
-      "FOODON_03301705",
-      "FOODON_00001073",
       "FOODON_03303206",
+      "FOODON_03301705",
       "FOODON_03310272",
+      "FOODON_00001073",
       "FOODON_00003188",
-      "FOODON_03307311",
-      "FOODON_03310731"
+      "FOODON_03301229",
+      "FOODON_03307311"
     ]
   },
   "worcestershire": {
@@ -8574,12 +9870,37 @@
       "FOODON_03310554"
     ]
   },
+  "yeast extract paste": {
+    "response": {
+      "chosen_id": "FOODON_03315426",
+      "confidence": "high",
+      "ingredient": "yeast extract paste",
+      "reason": "Yeast extract paste is a preparation of yeast extract."
+    },
+    "shortlist": [
+      "FOODON_03315426",
+      "FOODON_03544084",
+      "FOODON_03316520",
+      "FOODON_03000671",
+      "FOODON_03411345",
+      "FOODON_00003887",
+      "FOODON_00002369",
+      "FOODON_03315424",
+      "FOODON_03301250",
+      "FOODON_03310334",
+      "FOODON_03315756",
+      "FOODON_03315362",
+      "FOODON_03413798",
+      "FOODON_03316065",
+      "FOODON_03308596"
+    ]
+  },
   "yellow cake": {
     "response": {
       "chosen_id": "FOODON_03311632",
       "confidence": "high",
       "ingredient": "yellow cake",
-      "reason": "FOODON_03311632 directly corresponds to yellow cake as a general food class."
+      "reason": "FOODON_03311632 corresponds to yellow cake as a general food product."
     },
     "shortlist": [
       "FOODON_03311632",
@@ -8587,16 +9908,16 @@
       "FOODON_03302322",
       "FOODON_00001278",
       "FOODON_03317068",
+      "FOODON_03000093",
+      "FOODON_03414542",
+      "FOODON_00002909",
       "FOODON_03304529",
+      "FOODON_03412384",
       "FOODON_03305365",
+      "FOODON_00003754",
       "FOODON_00002678",
-      "FOODON_03309985",
-      "FOODON_03311511",
-      "FOODON_03311390",
-      "FOODON_03302859",
-      "FOODON_03307581",
-      "FOODON_03301527",
-      "FOODON_03311590"
+      "FOODON_03530282",
+      "FOODON_03309985"
     ]
   },
   "yellow onions": {
@@ -8604,7 +9925,7 @@
       "chosen_id": "FOODON_00003517",
       "confidence": "high",
       "ingredient": "yellow onions",
-      "reason": "FOODON_00003517 represents the general food entity for yellow onion without restricting to a specific raw or cooked state."
+      "reason": "FOODON_00003517 is the general food class for yellow onions, matching the ingredient directly without specifying a preparation."
     },
     "shortlist": [
       "FOODON_00003517",
@@ -8612,16 +9933,16 @@
       "FOODON_03414314",
       "FOODON_03311124",
       "FOODON_03316347",
-      "FOODON_00002069",
-      "FOODON_00003516",
-      "FOODON_03306529",
-      "FOODON_03316173",
-      "FOODON_03304740",
-      "FOODON_03304821",
       "FOODON_03311632",
-      "FOODON_03301704",
-      "FOODON_03411300",
-      "FOODON_00003714"
+      "FOODON_03000093",
+      "FOODON_00002069",
+      "FOODON_03414542",
+      "FOODON_00003516",
+      "FOODON_00002909",
+      "FOODON_03306529",
+      "FOODON_03412384",
+      "FOODON_03316173",
+      "FOODON_00003754"
     ]
   },
   "yellow rice": {
@@ -8629,7 +9950,7 @@
       "chosen_id": "FOODON_03307145",
       "confidence": "medium",
       "ingredient": "yellow rice",
-      "reason": "Yellow rice mix is the most specific candidate matching yellow rice as a food product or ingredient."
+      "reason": "Yellow rice mix is the closest candidate representing yellow rice food products."
     },
     "shortlist": [
       "FOODON_03307145",
@@ -8637,16 +9958,41 @@
       "FOODON_00001185",
       "FOODON_03310571",
       "FOODON_03309987",
+      "FOODON_03311632",
+      "FOODON_03000093",
+      "FOODON_03414542",
+      "FOODON_00002909",
+      "FOODON_03412384",
       "FOODON_03310386",
+      "FOODON_00003754",
       "FOODON_03306185",
-      "FOODON_03309985",
-      "FOODON_00004330",
-      "FOODON_00005796",
-      "FOODON_03310371",
-      "FOODON_03601051",
-      "FOODON_03307312",
-      "FOODON_00002849",
-      "FOODON_00003056"
+      "FOODON_03530282",
+      "FOODON_03309985"
+    ]
+  },
+  "young green jackfruit": {
+    "response": {
+      "chosen_id": "FOODON_00003086",
+      "confidence": "high",
+      "ingredient": "young green jackfruit",
+      "reason": "Young jackfruit directly corresponds to young green jackfruit, which is unripe jackfruit used as a vegetable."
+    },
+    "shortlist": [
+      "FOODON_00003086",
+      "FOODON_00003457",
+      "FOODON_00003456",
+      "FOODON_03317199",
+      "FOODON_03412251",
+      "FOODON_00003858",
+      "FOODON_03317423",
+      "FOODON_03530280",
+      "FOODON_03540629",
+      "FOODON_03412502",
+      "FOODON_03411545",
+      "FOODON_03540616",
+      "FOODON_03530271",
+      "FOODON_00003087",
+      "FOODON_03540617"
     ]
   },
   "zucchini": {
