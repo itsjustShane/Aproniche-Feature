@@ -14,7 +14,7 @@ It is a standalone prototype of a feature that will later go into the larger Apr
 | Milestone | Contents | Status |
 |---|---|---|
 | 1 | Skeleton, `config.py`, notebooks 00 (setup check) and 01 (explore FoodOn) | ✅ done |
-| 2 | Notebooks 02 (recipe sample) and 03 (ingredient linking) | 🟡 02 done; 03 waiting on Gemini billing |
+| 2 | Notebooks 02 (recipe sample) and 03 (ingredient linking) | ✅ done (92.2% of ingredient occurrences linked) |
 | 3 | Notebooks 04–06, `core.py`, hidden-ingredient facts | not started |
 | 4 | Notebook 07 (evaluation), Streamlit app, `HOW_IT_WORKS.md`, `PRESENTATION_NOTES.md` | not started |
 
